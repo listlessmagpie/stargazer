@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "horizon_trading_days": 5,
   "markets": {
     "bitcoin": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.15,
-      "price_at_forecast": 59912.75,
-      "price_date": "2026-11-28",
+      "forecast_vs_usual_pct": -0.16,
+      "price_at_forecast": 59977.57,
+      "price_date": "2026-11-30",
       "why": [
         {
           "factor": "sun_tri_saturn",
@@ -34,9 +34,9 @@
     "ethereum": {
       "reading": "sky",
       "expects": "up",
-      "forecast_vs_usual_pct": 0.85,
-      "price_at_forecast": 1663.79,
-      "price_date": "2026-11-28",
+      "forecast_vs_usual_pct": 0.82,
+      "price_at_forecast": 1656.79,
+      "price_date": "2026-11-30",
       "why": [
         {
           "factor": "sun_tri_saturn",
@@ -63,7 +63,7 @@
     "sp500": {
       "reading": "sky_and_chart",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.04,
+      "forecast_vs_usual_pct": -0.07,
       "price_at_forecast": 7297.49,
       "price_date": "2026-11-27",
       "why": [
@@ -93,8 +93,8 @@
       "reading": "sky",
       "expects": "down",
       "forecast_vs_usual_pct": -0.1,
-      "price_at_forecast": 3668.5,
-      "price_date": "2026-11-27",
+      "price_at_forecast": 3708.3,
+      "price_date": "2026-11-30",
       "why": [
         {
           "factor": "mars_in_virgo",
@@ -122,8 +122,8 @@
       "reading": "sky",
       "expects": "down",
       "forecast_vs_usual_pct": -0.22,
-      "price_at_forecast": 83.08,
-      "price_date": "2026-11-27",
+      "price_at_forecast": 83.3,
+      "price_date": "2026-11-30",
       "why": [
         {
           "factor": "sun_tri_saturn",
@@ -197,6 +197,13 @@
       "factor": "sun_tri_saturn",
       "expects": "down",
       "record": "28 of 42",
+      "paper_eligible": false
+    },
+    {
+      "market": "bitcoin",
+      "factor": "t_coinbase_mercury_tri_neptune",
+      "expects": "up",
+      "record": "18 of 30",
       "paper_eligible": false
     },
     {
