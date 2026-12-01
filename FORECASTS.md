@@ -24,6 +24,12 @@ following each forecast for five days, long on up and short on down, fees ignore
 
 | written | market | expects | price then | five days on | move | right |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | bitcoin | down (-0.17% vs usual) | 59,977.57 | pending | | |
+| 2026-12-01 | ethereum | up (+0.41% vs usual) | 1,656.79 | pending | | |
+| 2026-12-01 | sp500 | down (-0.04% vs usual) | 7,297.49 | pending | | |
+| 2026-12-01 | gold | down (-0.10% vs usual) | 3,708.3 | pending | | |
+| 2026-12-01 | oil | down (-0.16% vs usual) | 83.3 | pending | | |
+| 2026-12-01 | vix | down (-0.23% vs usual) | 23.81 | pending | | |
 | 2026-11-30 | bitcoin | down (-0.16% vs usual) | 59,977.57 | pending | | |
 | 2026-11-30 | ethereum | up (+0.82% vs usual) | 1,656.79 | pending | | |
 | 2026-11-30 | sp500 | down (-0.07% vs usual) | 7,297.49 | pending | | |
