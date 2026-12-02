@@ -528,6 +528,10 @@
       {
         "from": "2027-05-19",
         "to": "2027-05-19"
+      },
+      {
+        "from": "2027-11-28",
+        "to": "2027-11-28"
       }
     ]
   },
@@ -2066,174 +2070,6 @@
   },
   {
     "market": "gold",
-    "factor": "sun_opp_uranus",
-    "block": "sky",
-    "horizon_days": 5,
-    "expects": "up",
-    "effect_pct": 2.351,
-    "occasions": 21,
-    "as_predicted": 16,
-    "as_predicted_since_split": 5,
-    "occasions_since_split": 5,
-    "paper_eligible": true,
-    "list": [
-      {
-        "from": "2005-08-29",
-        "to": "2005-09-02",
-        "days": 5,
-        "avg_move_pct": 2.12,
-        "as_predicted": true
-      },
-      {
-        "from": "2006-09-04",
-        "to": "2006-09-07",
-        "days": 4,
-        "avg_move_pct": -6.68,
-        "as_predicted": false
-      },
-      {
-        "from": "2007-09-07",
-        "to": "2007-09-12",
-        "days": 4,
-        "avg_move_pct": 1.24,
-        "as_predicted": true
-      },
-      {
-        "from": "2008-09-10",
-        "to": "2008-09-15",
-        "days": 4,
-        "avg_move_pct": 15.19,
-        "as_predicted": true
-      },
-      {
-        "from": "2009-09-14",
-        "to": "2009-09-18",
-        "days": 5,
-        "avg_move_pct": -0.53,
-        "as_predicted": false
-      },
-      {
-        "from": "2010-09-20",
-        "to": "2010-09-24",
-        "days": 5,
-        "avg_move_pct": 1.62,
-        "as_predicted": true
-      },
-      {
-        "from": "2011-09-23",
-        "to": "2011-09-28",
-        "days": 4,
-        "avg_move_pct": 0.56,
-        "as_predicted": true
-      },
-      {
-        "from": "2012-09-26",
-        "to": "2012-10-01",
-        "days": 4,
-        "avg_move_pct": 0.62,
-        "as_predicted": true
-      },
-      {
-        "from": "2013-10-01",
-        "to": "2013-10-04",
-        "days": 4,
-        "avg_move_pct": -0.71,
-        "as_predicted": false
-      },
-      {
-        "from": "2014-10-06",
-        "to": "2014-10-10",
-        "days": 5,
-        "avg_move_pct": 1.92,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-10-09",
-        "to": "2015-10-14",
-        "days": 4,
-        "avg_move_pct": 0.77,
-        "as_predicted": true
-      },
-      {
-        "from": "2016-10-13",
-        "to": "2016-10-17",
-        "days": 3,
-        "avg_move_pct": 0.82,
-        "as_predicted": true
-      },
-      {
-        "from": "2017-10-17",
-        "to": "2017-10-20",
-        "days": 4,
-        "avg_move_pct": -0.82,
-        "as_predicted": false
-      },
-      {
-        "from": "2018-10-22",
-        "to": "2018-10-26",
-        "days": 5,
-        "avg_move_pct": -0.29,
-        "as_predicted": false
-      },
-      {
-        "from": "2019-10-25",
-        "to": "2019-10-30",
-        "days": 4,
-        "avg_move_pct": 0.29,
-        "as_predicted": true
-      },
-      {
-        "from": "2020-10-29",
-        "to": "2020-11-03",
-        "days": 4,
-        "avg_move_pct": 1.06,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-11-02",
-        "to": "2021-11-05",
-        "days": 4,
-        "avg_move_pct": 3.47,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-11-07",
-        "to": "2022-11-11",
-        "days": 5,
-        "avg_move_pct": 2.52,
-        "as_predicted": true
-      },
-      {
-        "from": "2023-11-13",
-        "to": "2023-11-16",
-        "days": 4,
-        "avg_move_pct": 1.27,
-        "as_predicted": true
-      },
-      {
-        "from": "2024-11-14",
-        "to": "2024-11-19",
-        "days": 4,
-        "avg_move_pct": 2.32,
-        "as_predicted": true
-      },
-      {
-        "from": "2025-11-19",
-        "to": "2025-11-21",
-        "days": 3,
-        "avg_move_pct": 3.87,
-        "as_predicted": true
-      }
-    ],
-    "next": [
-      {
-        "from": "2026-11-24",
-        "to": "2026-11-28"
-      }
-    ]
-  },
-  {
-    "market": "gold",
     "factor": "t_federal_reserve_mars_sq_mercury",
     "block": "federal_reserve",
     "horizon_days": 5,
@@ -2625,6 +2461,206 @@
     ]
   },
   {
+    "market": "vix",
+    "factor": "t_federal_reserve_mars_sext_pluto",
+    "block": "federal_reserve",
+    "horizon_days": 5,
+    "expects": "down",
+    "effect_pct": -6.745,
+    "occasions": 25,
+    "as_predicted": 19,
+    "as_predicted_since_split": 8,
+    "occasions_since_split": 8,
+    "paper_eligible": true,
+    "list": [
+      {
+        "from": "2005-07-25",
+        "to": "2005-07-29",
+        "days": 5,
+        "avg_move_pct": 11.36,
+        "as_predicted": false
+      },
+      {
+        "from": "2006-07-20",
+        "to": "2006-07-25",
+        "days": 4,
+        "avg_move_pct": -6.08,
+        "as_predicted": true
+      },
+      {
+        "from": "2007-06-22",
+        "to": "2007-06-27",
+        "days": 4,
+        "avg_move_pct": -6.45,
+        "as_predicted": true
+      },
+      {
+        "from": "2008-06-30",
+        "to": "2008-07-03",
+        "days": 4,
+        "avg_move_pct": 3.25,
+        "as_predicted": false
+      },
+      {
+        "from": "2009-05-29",
+        "to": "2009-06-03",
+        "days": 4,
+        "avg_move_pct": -2.83,
+        "as_predicted": true
+      },
+      {
+        "from": "2010-06-04",
+        "to": "2010-06-10",
+        "days": 5,
+        "avg_move_pct": -21.03,
+        "as_predicted": true
+      },
+      {
+        "from": "2011-05-09",
+        "to": "2011-05-13",
+        "days": 5,
+        "avg_move_pct": 2.26,
+        "as_predicted": false
+      },
+      {
+        "from": "2011-11-07",
+        "to": "2011-11-14",
+        "days": 6,
+        "avg_move_pct": 4.67,
+        "as_predicted": false
+      },
+      {
+        "from": "2013-04-18",
+        "to": "2013-04-22",
+        "days": 3,
+        "avg_move_pct": -12.08,
+        "as_predicted": true
+      },
+      {
+        "from": "2013-10-14",
+        "to": "2013-10-18",
+        "days": 5,
+        "avg_move_pct": -11.43,
+        "as_predicted": true
+      },
+      {
+        "from": "2015-03-30",
+        "to": "2015-04-02",
+        "days": 4,
+        "avg_move_pct": -8.58,
+        "as_predicted": true
+      },
+      {
+        "from": "2015-09-22",
+        "to": "2015-09-25",
+        "days": 4,
+        "avg_move_pct": 3.75,
+        "as_predicted": false
+      },
+      {
+        "from": "2017-03-07",
+        "to": "2017-03-10",
+        "days": 4,
+        "avg_move_pct": -1.66,
+        "as_predicted": true
+      },
+      {
+        "from": "2017-09-05",
+        "to": "2017-09-08",
+        "days": 4,
+        "avg_move_pct": -12.23,
+        "as_predicted": true
+      },
+      {
+        "from": "2019-02-12",
+        "to": "2019-02-15",
+        "days": 4,
+        "avg_move_pct": -8.46,
+        "as_predicted": true
+      },
+      {
+        "from": "2019-08-15",
+        "to": "2019-08-21",
+        "days": 5,
+        "avg_move_pct": 7.86,
+        "as_predicted": false
+      },
+      {
+        "from": "2020-09-08",
+        "to": "2020-09-11",
+        "days": 4,
+        "avg_move_pct": -10.77,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-01-04",
+        "to": "2021-01-08",
+        "days": 5,
+        "avg_move_pct": -2.65,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-07-27",
+        "to": "2021-07-30",
+        "days": 4,
+        "avg_move_pct": -5.63,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-07-05",
+        "to": "2022-07-07",
+        "days": 3,
+        "avg_move_pct": 0.22,
+        "as_predicted": true
+      },
+      {
+        "from": "2023-07-07",
+        "to": "2023-07-13",
+        "days": 5,
+        "avg_move_pct": -5.31,
+        "as_predicted": true
+      },
+      {
+        "from": "2024-06-07",
+        "to": "2024-06-11",
+        "days": 3,
+        "avg_move_pct": -0.2,
+        "as_predicted": true
+      },
+      {
+        "from": "2025-06-16",
+        "to": "2025-06-20",
+        "days": 4,
+        "avg_move_pct": -17.35,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-05-18",
+        "to": "2026-05-21",
+        "days": 4,
+        "avg_move_pct": -6.35,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-11-23",
+        "to": "2026-11-24",
+        "days": 2,
+        "avg_move_pct": -22.22,
+        "as_predicted": true
+      }
+    ],
+    "next": [
+      {
+        "from": "2027-02-16",
+        "to": "2027-02-25"
+      },
+      {
+        "from": "2027-05-09",
+        "to": "2027-05-19"
+      }
+    ]
+  },
+  {
     "market": "bitcoin",
     "factor": "t_musk_elon_mercury_sesq_mercury",
     "block": "musk_elon",
@@ -2858,36 +2894,36 @@
   },
   {
     "market": "vix",
-    "factor": "t_federal_reserve_mars_sext_pluto",
+    "factor": "t_federal_reserve_mars_tri_sun",
     "block": "federal_reserve",
     "horizon_days": 5,
     "expects": "down",
-    "effect_pct": -6.745,
+    "effect_pct": -5.815,
     "occasions": 24,
     "as_predicted": 18,
     "as_predicted_since_split": 7,
-    "occasions_since_split": 7,
+    "occasions_since_split": 8,
     "paper_eligible": true,
     "list": [
       {
-        "from": "2005-07-25",
-        "to": "2005-07-29",
+        "from": "2005-07-27",
+        "to": "2005-08-02",
         "days": 5,
-        "avg_move_pct": 11.36,
+        "avg_move_pct": 11.19,
         "as_predicted": false
       },
       {
-        "from": "2006-07-20",
-        "to": "2006-07-25",
+        "from": "2006-07-24",
+        "to": "2006-07-27",
         "days": 4,
-        "avg_move_pct": -6.08,
+        "avg_move_pct": -1.0,
         "as_predicted": true
       },
       {
-        "from": "2007-06-22",
-        "to": "2007-06-27",
+        "from": "2007-06-25",
+        "to": "2007-06-28",
         "days": 4,
-        "avg_move_pct": -6.45,
+        "avg_move_pct": -8.53,
         "as_predicted": true
       },
       {
@@ -2898,38 +2934,38 @@
         "as_predicted": false
       },
       {
-        "from": "2009-05-29",
-        "to": "2009-06-03",
+        "from": "2009-06-01",
+        "to": "2009-06-04",
         "days": 4,
-        "avg_move_pct": -2.83,
+        "avg_move_pct": -5.15,
         "as_predicted": true
       },
       {
-        "from": "2010-06-04",
-        "to": "2010-06-10",
+        "from": "2010-06-07",
+        "to": "2010-06-11",
         "days": 5,
-        "avg_move_pct": -21.03,
+        "avg_move_pct": -20.62,
         "as_predicted": true
       },
       {
-        "from": "2011-05-09",
+        "from": "2011-05-10",
         "to": "2011-05-13",
-        "days": 5,
-        "avg_move_pct": 2.26,
+        "days": 4,
+        "avg_move_pct": 1.25,
         "as_predicted": false
       },
       {
-        "from": "2011-11-07",
-        "to": "2011-11-14",
+        "from": "2011-11-10",
+        "to": "2011-11-17",
         "days": 6,
-        "avg_move_pct": 4.67,
+        "avg_move_pct": 3.52,
         "as_predicted": false
       },
       {
-        "from": "2013-04-18",
-        "to": "2013-04-22",
+        "from": "2013-04-22",
+        "to": "2013-04-24",
         "days": 3,
-        "avg_move_pct": -12.08,
+        "avg_move_pct": 0.68,
         "as_predicted": true
       },
       {
@@ -2940,24 +2976,24 @@
         "as_predicted": true
       },
       {
-        "from": "2015-03-30",
+        "from": "2015-03-31",
         "to": "2015-04-02",
-        "days": 4,
-        "avg_move_pct": -8.58,
+        "days": 3,
+        "avg_move_pct": -12.06,
         "as_predicted": true
       },
       {
-        "from": "2015-09-22",
-        "to": "2015-09-25",
+        "from": "2015-09-24",
+        "to": "2015-09-29",
         "days": 4,
-        "avg_move_pct": 3.75,
-        "as_predicted": false
+        "avg_move_pct": -18.06,
+        "as_predicted": true
       },
       {
-        "from": "2017-03-07",
-        "to": "2017-03-10",
+        "from": "2017-03-09",
+        "to": "2017-03-14",
         "days": 4,
-        "avg_move_pct": -1.66,
+        "avg_move_pct": -2.71,
         "as_predicted": true
       },
       {
@@ -2968,60 +3004,53 @@
         "as_predicted": true
       },
       {
-        "from": "2019-02-12",
+        "from": "2019-02-13",
         "to": "2019-02-15",
-        "days": 4,
-        "avg_move_pct": -8.46,
+        "days": 3,
+        "avg_move_pct": -8.24,
         "as_predicted": true
       },
       {
-        "from": "2019-08-15",
-        "to": "2019-08-21",
-        "days": 5,
-        "avg_move_pct": 7.86,
+        "from": "2019-08-19",
+        "to": "2019-08-22",
+        "days": 4,
+        "avg_move_pct": 15.04,
         "as_predicted": false
       },
       {
-        "from": "2020-09-08",
-        "to": "2020-09-11",
-        "days": 4,
-        "avg_move_pct": -10.77,
+        "from": "2021-01-05",
+        "to": "2021-01-13",
+        "days": 7,
+        "avg_move_pct": -2.5,
         "as_predicted": true
       },
       {
-        "from": "2021-01-04",
-        "to": "2021-01-08",
-        "days": 5,
-        "avg_move_pct": -2.65,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-07-27",
-        "to": "2021-07-30",
+        "from": "2021-07-29",
+        "to": "2021-08-03",
         "days": 4,
-        "avg_move_pct": -5.63,
+        "avg_move_pct": -8.71,
         "as_predicted": true
       },
       {
         "from": "2022-07-05",
-        "to": "2022-07-07",
-        "days": 3,
-        "avg_move_pct": 0.22,
+        "to": "2022-07-08",
+        "days": 4,
+        "avg_move_pct": -0.25,
         "as_predicted": true
       },
       {
-        "from": "2023-07-07",
-        "to": "2023-07-13",
+        "from": "2023-07-10",
+        "to": "2023-07-14",
         "days": 5,
-        "avg_move_pct": -5.31,
+        "avg_move_pct": -2.91,
         "as_predicted": true
       },
       {
-        "from": "2024-06-07",
-        "to": "2024-06-11",
-        "days": 3,
-        "avg_move_pct": -0.2,
-        "as_predicted": true
+        "from": "2024-06-10",
+        "to": "2024-06-13",
+        "days": 4,
+        "avg_move_pct": 4.16,
+        "as_predicted": false
       },
       {
         "from": "2025-06-16",
@@ -3032,24 +3061,31 @@
       },
       {
         "from": "2026-05-18",
-        "to": "2026-05-21",
-        "days": 4,
-        "avg_move_pct": -6.35,
+        "to": "2026-05-22",
+        "days": 5,
+        "avg_move_pct": -6.73,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-11-24",
+        "to": "2026-11-24",
+        "days": 1,
+        "avg_move_pct": -26.93,
         "as_predicted": true
       }
     ],
     "next": [
       {
-        "from": "2026-11-24",
-        "to": "2026-11-30"
+        "from": "2026-12-02",
+        "to": "2026-12-04"
       },
       {
-        "from": "2027-02-16",
-        "to": "2027-02-25"
+        "from": "2027-02-13",
+        "to": "2027-02-22"
       },
       {
-        "from": "2027-05-09",
-        "to": "2027-05-19"
+        "from": "2027-05-13",
+        "to": "2027-05-22"
       }
     ]
   },
@@ -3718,192 +3754,177 @@
     ]
   },
   {
-    "market": "vix",
-    "factor": "t_federal_reserve_mars_tri_sun",
-    "block": "federal_reserve",
+    "market": "gold",
+    "factor": "sun_opp_uranus",
+    "block": "sky",
     "horizon_days": 5,
-    "expects": "down",
-    "effect_pct": -5.815,
-    "occasions": 23,
-    "as_predicted": 17,
-    "as_predicted_since_split": 6,
-    "occasions_since_split": 7,
+    "expects": "up",
+    "effect_pct": 2.351,
+    "occasions": 22,
+    "as_predicted": 16,
+    "as_predicted_since_split": 5,
+    "occasions_since_split": 6,
     "paper_eligible": true,
     "list": [
       {
-        "from": "2005-07-27",
-        "to": "2005-08-02",
+        "from": "2005-08-29",
+        "to": "2005-09-02",
         "days": 5,
-        "avg_move_pct": 11.19,
+        "avg_move_pct": 2.12,
+        "as_predicted": true
+      },
+      {
+        "from": "2006-09-04",
+        "to": "2006-09-07",
+        "days": 4,
+        "avg_move_pct": -6.68,
         "as_predicted": false
       },
       {
-        "from": "2006-07-24",
-        "to": "2006-07-27",
+        "from": "2007-09-07",
+        "to": "2007-09-12",
         "days": 4,
-        "avg_move_pct": -1.0,
+        "avg_move_pct": 1.24,
         "as_predicted": true
       },
       {
-        "from": "2007-06-25",
-        "to": "2007-06-28",
+        "from": "2008-09-10",
+        "to": "2008-09-15",
         "days": 4,
-        "avg_move_pct": -8.53,
+        "avg_move_pct": 15.19,
         "as_predicted": true
       },
       {
-        "from": "2008-06-30",
-        "to": "2008-07-03",
-        "days": 4,
-        "avg_move_pct": 3.25,
-        "as_predicted": false
-      },
-      {
-        "from": "2009-06-01",
-        "to": "2009-06-04",
-        "days": 4,
-        "avg_move_pct": -5.15,
-        "as_predicted": true
-      },
-      {
-        "from": "2010-06-07",
-        "to": "2010-06-11",
+        "from": "2009-09-14",
+        "to": "2009-09-18",
         "days": 5,
-        "avg_move_pct": -20.62,
+        "avg_move_pct": -0.53,
+        "as_predicted": false
+      },
+      {
+        "from": "2010-09-20",
+        "to": "2010-09-24",
+        "days": 5,
+        "avg_move_pct": 1.62,
         "as_predicted": true
       },
       {
-        "from": "2011-05-10",
-        "to": "2011-05-13",
+        "from": "2011-09-23",
+        "to": "2011-09-28",
         "days": 4,
-        "avg_move_pct": 1.25,
+        "avg_move_pct": 0.56,
+        "as_predicted": true
+      },
+      {
+        "from": "2012-09-26",
+        "to": "2012-10-01",
+        "days": 4,
+        "avg_move_pct": 0.62,
+        "as_predicted": true
+      },
+      {
+        "from": "2013-10-01",
+        "to": "2013-10-04",
+        "days": 4,
+        "avg_move_pct": -0.71,
         "as_predicted": false
       },
       {
-        "from": "2011-11-10",
-        "to": "2011-11-17",
-        "days": 6,
-        "avg_move_pct": 3.52,
-        "as_predicted": false
+        "from": "2014-10-06",
+        "to": "2014-10-10",
+        "days": 5,
+        "avg_move_pct": 1.92,
+        "as_predicted": true
       },
       {
-        "from": "2013-04-22",
-        "to": "2013-04-24",
+        "from": "2015-10-09",
+        "to": "2015-10-14",
+        "days": 4,
+        "avg_move_pct": 0.77,
+        "as_predicted": true
+      },
+      {
+        "from": "2016-10-13",
+        "to": "2016-10-17",
         "days": 3,
-        "avg_move_pct": 0.68,
+        "avg_move_pct": 0.82,
         "as_predicted": true
       },
       {
-        "from": "2013-10-14",
-        "to": "2013-10-18",
-        "days": 5,
-        "avg_move_pct": -11.43,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-03-31",
-        "to": "2015-04-02",
-        "days": 3,
-        "avg_move_pct": -12.06,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-09-24",
-        "to": "2015-09-29",
+        "from": "2017-10-17",
+        "to": "2017-10-20",
         "days": 4,
-        "avg_move_pct": -18.06,
-        "as_predicted": true
-      },
-      {
-        "from": "2017-03-09",
-        "to": "2017-03-14",
-        "days": 4,
-        "avg_move_pct": -2.71,
-        "as_predicted": true
-      },
-      {
-        "from": "2017-09-05",
-        "to": "2017-09-08",
-        "days": 4,
-        "avg_move_pct": -12.23,
-        "as_predicted": true
-      },
-      {
-        "from": "2019-02-13",
-        "to": "2019-02-15",
-        "days": 3,
-        "avg_move_pct": -8.24,
-        "as_predicted": true
-      },
-      {
-        "from": "2019-08-19",
-        "to": "2019-08-22",
-        "days": 4,
-        "avg_move_pct": 15.04,
+        "avg_move_pct": -0.82,
         "as_predicted": false
       },
       {
-        "from": "2021-01-05",
-        "to": "2021-01-13",
-        "days": 7,
-        "avg_move_pct": -2.5,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-07-29",
-        "to": "2021-08-03",
-        "days": 4,
-        "avg_move_pct": -8.71,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-07-05",
-        "to": "2022-07-08",
-        "days": 4,
-        "avg_move_pct": -0.25,
-        "as_predicted": true
-      },
-      {
-        "from": "2023-07-10",
-        "to": "2023-07-14",
+        "from": "2018-10-22",
+        "to": "2018-10-26",
         "days": 5,
-        "avg_move_pct": -2.91,
-        "as_predicted": true
-      },
-      {
-        "from": "2024-06-10",
-        "to": "2024-06-13",
-        "days": 4,
-        "avg_move_pct": 4.16,
+        "avg_move_pct": -0.29,
         "as_predicted": false
       },
       {
-        "from": "2025-06-16",
-        "to": "2025-06-20",
+        "from": "2019-10-25",
+        "to": "2019-10-30",
         "days": 4,
-        "avg_move_pct": -17.35,
+        "avg_move_pct": 0.29,
         "as_predicted": true
       },
       {
-        "from": "2026-05-18",
-        "to": "2026-05-22",
-        "days": 5,
-        "avg_move_pct": -6.73,
+        "from": "2020-10-29",
+        "to": "2020-11-03",
+        "days": 4,
+        "avg_move_pct": 1.06,
         "as_predicted": true
+      },
+      {
+        "from": "2021-11-02",
+        "to": "2021-11-05",
+        "days": 4,
+        "avg_move_pct": 3.47,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-11-07",
+        "to": "2022-11-11",
+        "days": 5,
+        "avg_move_pct": 2.52,
+        "as_predicted": true
+      },
+      {
+        "from": "2023-11-13",
+        "to": "2023-11-16",
+        "days": 4,
+        "avg_move_pct": 1.27,
+        "as_predicted": true
+      },
+      {
+        "from": "2024-11-14",
+        "to": "2024-11-19",
+        "days": 4,
+        "avg_move_pct": 2.32,
+        "as_predicted": true
+      },
+      {
+        "from": "2025-11-19",
+        "to": "2025-11-21",
+        "days": 3,
+        "avg_move_pct": 3.87,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-11-23",
+        "to": "2026-11-23",
+        "days": 1,
+        "avg_move_pct": -0.74,
+        "as_predicted": false
       }
     ],
     "next": [
       {
-        "from": "2026-11-24",
-        "to": "2026-12-04"
-      },
-      {
-        "from": "2027-02-13",
-        "to": "2027-02-22"
-      },
-      {
-        "from": "2027-05-13",
-        "to": "2027-05-22"
+        "from": "2027-11-28",
+        "to": "2027-12-02"
       }
     ]
   },
@@ -4244,9 +4265,9 @@
       },
       {
         "from": "2026-10-23",
-        "to": "2026-11-16",
-        "days": 17,
-        "avg_move_pct": 17.82,
+        "to": "2026-11-20",
+        "days": 21,
+        "avg_move_pct": 13.44,
         "as_predicted": false
       }
     ],
@@ -6880,7 +6901,7 @@
     ],
     "next": [
       {
-        "from": "2026-11-27",
+        "from": "2026-12-02",
         "to": "2026-12-02"
       },
       {
@@ -9890,6 +9911,10 @@
       {
         "from": "2027-08-27",
         "to": "2027-08-29"
+      },
+      {
+        "from": "2027-12-02",
+        "to": "2027-12-02"
       }
     ]
   },
@@ -10419,6 +10444,339 @@
       {
         "from": "2027-09-17",
         "to": "2027-09-20"
+      }
+    ]
+  },
+  {
+    "market": "sp500",
+    "factor": "t_trump_donald_sun_sq_asc",
+    "block": "trump_donald",
+    "horizon_days": 5,
+    "expects": "up",
+    "effect_pct": 0.759,
+    "occasions": 44,
+    "as_predicted": 28,
+    "as_predicted_since_split": 9,
+    "occasions_since_split": 12,
+    "paper_eligible": false,
+    "list": [
+      {
+        "from": "2005-05-19",
+        "to": "2005-05-20",
+        "days": 2,
+        "avg_move_pct": 0.67,
+        "as_predicted": true
+      },
+      {
+        "from": "2005-11-21",
+        "to": "2005-11-23",
+        "days": 3,
+        "avg_move_pct": -0.27,
+        "as_predicted": false
+      },
+      {
+        "from": "2006-05-19",
+        "to": "2006-05-22",
+        "days": 2,
+        "avg_move_pct": 0.43,
+        "as_predicted": true
+      },
+      {
+        "from": "2006-11-20",
+        "to": "2006-11-22",
+        "days": 3,
+        "avg_move_pct": -0.54,
+        "as_predicted": false
+      },
+      {
+        "from": "2007-05-21",
+        "to": "2007-05-22",
+        "days": 2,
+        "avg_move_pct": -0.03,
+        "as_predicted": false
+      },
+      {
+        "from": "2007-11-21",
+        "to": "2007-11-23",
+        "days": 2,
+        "avg_move_pct": 3.27,
+        "as_predicted": true
+      },
+      {
+        "from": "2008-05-19",
+        "to": "2008-05-22",
+        "days": 4,
+        "avg_move_pct": -0.88,
+        "as_predicted": false
+      },
+      {
+        "from": "2008-11-20",
+        "to": "2008-11-21",
+        "days": 2,
+        "avg_move_pct": 10.57,
+        "as_predicted": true
+      },
+      {
+        "from": "2009-05-19",
+        "to": "2009-05-22",
+        "days": 4,
+        "avg_move_pct": 2.12,
+        "as_predicted": true
+      },
+      {
+        "from": "2009-11-20",
+        "to": "2009-11-23",
+        "days": 2,
+        "avg_move_pct": 0.31,
+        "as_predicted": true
+      },
+      {
+        "from": "2010-05-19",
+        "to": "2010-05-21",
+        "days": 3,
+        "avg_move_pct": -0.38,
+        "as_predicted": false
+      },
+      {
+        "from": "2010-11-22",
+        "to": "2010-11-23",
+        "days": 2,
+        "avg_move_pct": 0.35,
+        "as_predicted": true
+      },
+      {
+        "from": "2011-05-19",
+        "to": "2011-05-20",
+        "days": 2,
+        "avg_move_pct": -0.75,
+        "as_predicted": false
+      },
+      {
+        "from": "2011-11-21",
+        "to": "2011-11-23",
+        "days": 3,
+        "avg_move_pct": 4.09,
+        "as_predicted": true
+      },
+      {
+        "from": "2012-05-21",
+        "to": "2012-05-22",
+        "days": 2,
+        "avg_move_pct": 0.5,
+        "as_predicted": true
+      },
+      {
+        "from": "2012-11-20",
+        "to": "2012-11-23",
+        "days": 3,
+        "avg_move_pct": 1.29,
+        "as_predicted": true
+      },
+      {
+        "from": "2013-05-20",
+        "to": "2013-05-22",
+        "days": 3,
+        "avg_move_pct": -0.56,
+        "as_predicted": false
+      },
+      {
+        "from": "2013-11-20",
+        "to": "2013-11-22",
+        "days": 3,
+        "avg_move_pct": 0.6,
+        "as_predicted": true
+      },
+      {
+        "from": "2014-05-19",
+        "to": "2014-05-22",
+        "days": 4,
+        "avg_move_pct": 1.68,
+        "as_predicted": true
+      },
+      {
+        "from": "2014-11-20",
+        "to": "2014-11-21",
+        "days": 2,
+        "avg_move_pct": 0.12,
+        "as_predicted": false
+      },
+      {
+        "from": "2015-05-19",
+        "to": "2015-05-22",
+        "days": 4,
+        "avg_move_pct": -0.55,
+        "as_predicted": false
+      },
+      {
+        "from": "2015-11-23",
+        "to": "2015-11-24",
+        "days": 2,
+        "avg_move_pct": 0.15,
+        "as_predicted": false
+      },
+      {
+        "from": "2016-05-18",
+        "to": "2016-05-20",
+        "days": 3,
+        "avg_move_pct": 2.28,
+        "as_predicted": true
+      },
+      {
+        "from": "2016-11-21",
+        "to": "2016-11-23",
+        "days": 3,
+        "avg_move_pct": -0.17,
+        "as_predicted": false
+      },
+      {
+        "from": "2017-05-19",
+        "to": "2017-05-22",
+        "days": 2,
+        "avg_move_pct": 1.11,
+        "as_predicted": true
+      },
+      {
+        "from": "2017-11-20",
+        "to": "2017-11-22",
+        "days": 3,
+        "avg_move_pct": 1.57,
+        "as_predicted": true
+      },
+      {
+        "from": "2018-05-21",
+        "to": "2018-05-22",
+        "days": 2,
+        "avg_move_pct": -0.8,
+        "as_predicted": false
+      },
+      {
+        "from": "2018-11-20",
+        "to": "2018-11-23",
+        "days": 3,
+        "avg_move_pct": 4.01,
+        "as_predicted": true
+      },
+      {
+        "from": "2019-05-20",
+        "to": "2019-05-22",
+        "days": 3,
+        "avg_move_pct": -2.18,
+        "as_predicted": false
+      },
+      {
+        "from": "2019-11-21",
+        "to": "2019-11-22",
+        "days": 2,
+        "avg_move_pct": 0.66,
+        "as_predicted": true
+      },
+      {
+        "from": "2020-05-18",
+        "to": "2020-05-22",
+        "days": 5,
+        "avg_move_pct": 2.75,
+        "as_predicted": true
+      },
+      {
+        "from": "2020-11-20",
+        "to": "2020-11-23",
+        "days": 2,
+        "avg_move_pct": 2.09,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-05-19",
+        "to": "2021-05-21",
+        "days": 3,
+        "avg_move_pct": 1.37,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-11-22",
+        "to": "2021-11-23",
+        "days": 2,
+        "avg_move_pct": -3.13,
+        "as_predicted": false
+      },
+      {
+        "from": "2022-05-19",
+        "to": "2022-05-20",
+        "days": 2,
+        "avg_move_pct": 5.31,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-11-21",
+        "to": "2022-11-23",
+        "days": 3,
+        "avg_move_pct": 1.11,
+        "as_predicted": true
+      },
+      {
+        "from": "2023-05-19",
+        "to": "2023-05-22",
+        "days": 2,
+        "avg_move_pct": 0.31,
+        "as_predicted": true
+      },
+      {
+        "from": "2023-11-21",
+        "to": "2023-11-24",
+        "days": 3,
+        "avg_move_pct": 0.43,
+        "as_predicted": true
+      },
+      {
+        "from": "2024-05-20",
+        "to": "2024-05-22",
+        "days": 3,
+        "avg_move_pct": -0.8,
+        "as_predicted": false
+      },
+      {
+        "from": "2024-11-20",
+        "to": "2024-11-22",
+        "days": 3,
+        "avg_move_pct": 1.36,
+        "as_predicted": true
+      },
+      {
+        "from": "2025-05-19",
+        "to": "2025-05-22",
+        "days": 4,
+        "avg_move_pct": 0.19,
+        "as_predicted": false
+      },
+      {
+        "from": "2025-11-20",
+        "to": "2025-11-21",
+        "days": 2,
+        "avg_move_pct": 3.96,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-05-19",
+        "to": "2026-05-22",
+        "days": 4,
+        "avg_move_pct": 1.88,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-11-20",
+        "to": "2026-11-23",
+        "days": 2,
+        "avg_move_pct": 4.3,
+        "as_predicted": true
+      }
+    ],
+    "next": [
+      {
+        "from": "2027-05-19",
+        "to": "2027-05-22"
+      },
+      {
+        "from": "2027-11-21",
+        "to": "2027-11-23"
       }
     ]
   },
@@ -11259,637 +11617,6 @@
       {
         "from": "2027-08-01",
         "to": "2027-08-02"
-      }
-    ]
-  },
-  {
-    "market": "sp500",
-    "factor": "t_trump_donald_sun_sq_asc",
-    "block": "trump_donald",
-    "horizon_days": 5,
-    "expects": "up",
-    "effect_pct": 0.759,
-    "occasions": 43,
-    "as_predicted": 27,
-    "as_predicted_since_split": 8,
-    "occasions_since_split": 11,
-    "paper_eligible": false,
-    "list": [
-      {
-        "from": "2005-05-19",
-        "to": "2005-05-20",
-        "days": 2,
-        "avg_move_pct": 0.67,
-        "as_predicted": true
-      },
-      {
-        "from": "2005-11-21",
-        "to": "2005-11-23",
-        "days": 3,
-        "avg_move_pct": -0.27,
-        "as_predicted": false
-      },
-      {
-        "from": "2006-05-19",
-        "to": "2006-05-22",
-        "days": 2,
-        "avg_move_pct": 0.43,
-        "as_predicted": true
-      },
-      {
-        "from": "2006-11-20",
-        "to": "2006-11-22",
-        "days": 3,
-        "avg_move_pct": -0.54,
-        "as_predicted": false
-      },
-      {
-        "from": "2007-05-21",
-        "to": "2007-05-22",
-        "days": 2,
-        "avg_move_pct": -0.03,
-        "as_predicted": false
-      },
-      {
-        "from": "2007-11-21",
-        "to": "2007-11-23",
-        "days": 2,
-        "avg_move_pct": 3.27,
-        "as_predicted": true
-      },
-      {
-        "from": "2008-05-19",
-        "to": "2008-05-22",
-        "days": 4,
-        "avg_move_pct": -0.88,
-        "as_predicted": false
-      },
-      {
-        "from": "2008-11-20",
-        "to": "2008-11-21",
-        "days": 2,
-        "avg_move_pct": 10.57,
-        "as_predicted": true
-      },
-      {
-        "from": "2009-05-19",
-        "to": "2009-05-22",
-        "days": 4,
-        "avg_move_pct": 2.12,
-        "as_predicted": true
-      },
-      {
-        "from": "2009-11-20",
-        "to": "2009-11-23",
-        "days": 2,
-        "avg_move_pct": 0.31,
-        "as_predicted": true
-      },
-      {
-        "from": "2010-05-19",
-        "to": "2010-05-21",
-        "days": 3,
-        "avg_move_pct": -0.38,
-        "as_predicted": false
-      },
-      {
-        "from": "2010-11-22",
-        "to": "2010-11-23",
-        "days": 2,
-        "avg_move_pct": 0.35,
-        "as_predicted": true
-      },
-      {
-        "from": "2011-05-19",
-        "to": "2011-05-20",
-        "days": 2,
-        "avg_move_pct": -0.75,
-        "as_predicted": false
-      },
-      {
-        "from": "2011-11-21",
-        "to": "2011-11-23",
-        "days": 3,
-        "avg_move_pct": 4.09,
-        "as_predicted": true
-      },
-      {
-        "from": "2012-05-21",
-        "to": "2012-05-22",
-        "days": 2,
-        "avg_move_pct": 0.5,
-        "as_predicted": true
-      },
-      {
-        "from": "2012-11-20",
-        "to": "2012-11-23",
-        "days": 3,
-        "avg_move_pct": 1.29,
-        "as_predicted": true
-      },
-      {
-        "from": "2013-05-20",
-        "to": "2013-05-22",
-        "days": 3,
-        "avg_move_pct": -0.56,
-        "as_predicted": false
-      },
-      {
-        "from": "2013-11-20",
-        "to": "2013-11-22",
-        "days": 3,
-        "avg_move_pct": 0.6,
-        "as_predicted": true
-      },
-      {
-        "from": "2014-05-19",
-        "to": "2014-05-22",
-        "days": 4,
-        "avg_move_pct": 1.68,
-        "as_predicted": true
-      },
-      {
-        "from": "2014-11-20",
-        "to": "2014-11-21",
-        "days": 2,
-        "avg_move_pct": 0.12,
-        "as_predicted": false
-      },
-      {
-        "from": "2015-05-19",
-        "to": "2015-05-22",
-        "days": 4,
-        "avg_move_pct": -0.55,
-        "as_predicted": false
-      },
-      {
-        "from": "2015-11-23",
-        "to": "2015-11-24",
-        "days": 2,
-        "avg_move_pct": 0.15,
-        "as_predicted": false
-      },
-      {
-        "from": "2016-05-18",
-        "to": "2016-05-20",
-        "days": 3,
-        "avg_move_pct": 2.28,
-        "as_predicted": true
-      },
-      {
-        "from": "2016-11-21",
-        "to": "2016-11-23",
-        "days": 3,
-        "avg_move_pct": -0.17,
-        "as_predicted": false
-      },
-      {
-        "from": "2017-05-19",
-        "to": "2017-05-22",
-        "days": 2,
-        "avg_move_pct": 1.11,
-        "as_predicted": true
-      },
-      {
-        "from": "2017-11-20",
-        "to": "2017-11-22",
-        "days": 3,
-        "avg_move_pct": 1.57,
-        "as_predicted": true
-      },
-      {
-        "from": "2018-05-21",
-        "to": "2018-05-22",
-        "days": 2,
-        "avg_move_pct": -0.8,
-        "as_predicted": false
-      },
-      {
-        "from": "2018-11-20",
-        "to": "2018-11-23",
-        "days": 3,
-        "avg_move_pct": 4.01,
-        "as_predicted": true
-      },
-      {
-        "from": "2019-05-20",
-        "to": "2019-05-22",
-        "days": 3,
-        "avg_move_pct": -2.18,
-        "as_predicted": false
-      },
-      {
-        "from": "2019-11-21",
-        "to": "2019-11-22",
-        "days": 2,
-        "avg_move_pct": 0.66,
-        "as_predicted": true
-      },
-      {
-        "from": "2020-05-18",
-        "to": "2020-05-22",
-        "days": 5,
-        "avg_move_pct": 2.75,
-        "as_predicted": true
-      },
-      {
-        "from": "2020-11-20",
-        "to": "2020-11-23",
-        "days": 2,
-        "avg_move_pct": 2.09,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-05-19",
-        "to": "2021-05-21",
-        "days": 3,
-        "avg_move_pct": 1.37,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-11-22",
-        "to": "2021-11-23",
-        "days": 2,
-        "avg_move_pct": -3.13,
-        "as_predicted": false
-      },
-      {
-        "from": "2022-05-19",
-        "to": "2022-05-20",
-        "days": 2,
-        "avg_move_pct": 5.31,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-11-21",
-        "to": "2022-11-23",
-        "days": 3,
-        "avg_move_pct": 1.11,
-        "as_predicted": true
-      },
-      {
-        "from": "2023-05-19",
-        "to": "2023-05-22",
-        "days": 2,
-        "avg_move_pct": 0.31,
-        "as_predicted": true
-      },
-      {
-        "from": "2023-11-21",
-        "to": "2023-11-24",
-        "days": 3,
-        "avg_move_pct": 0.43,
-        "as_predicted": true
-      },
-      {
-        "from": "2024-05-20",
-        "to": "2024-05-22",
-        "days": 3,
-        "avg_move_pct": -0.8,
-        "as_predicted": false
-      },
-      {
-        "from": "2024-11-20",
-        "to": "2024-11-22",
-        "days": 3,
-        "avg_move_pct": 1.36,
-        "as_predicted": true
-      },
-      {
-        "from": "2025-05-19",
-        "to": "2025-05-22",
-        "days": 4,
-        "avg_move_pct": 0.19,
-        "as_predicted": false
-      },
-      {
-        "from": "2025-11-20",
-        "to": "2025-11-21",
-        "days": 2,
-        "avg_move_pct": 3.96,
-        "as_predicted": true
-      },
-      {
-        "from": "2026-05-19",
-        "to": "2026-05-22",
-        "days": 4,
-        "avg_move_pct": 1.88,
-        "as_predicted": true
-      }
-    ],
-    "next": [
-      {
-        "from": "2027-05-19",
-        "to": "2027-05-22"
-      },
-      {
-        "from": "2027-11-21",
-        "to": "2027-11-23"
-      }
-    ]
-  },
-  {
-    "market": "gold",
-    "factor": "t_federal_reserve_mercury_sesq_uranus",
-    "block": "federal_reserve",
-    "horizon_days": 5,
-    "expects": "down",
-    "effect_pct": -0.977,
-    "occasions": 40,
-    "as_predicted": 25,
-    "as_predicted_since_split": 7,
-    "occasions_since_split": 13,
-    "paper_eligible": false,
-    "list": [
-      {
-        "from": "2005-06-06",
-        "to": "2005-06-06",
-        "days": 1,
-        "avg_move_pct": 0.66,
-        "as_predicted": false
-      },
-      {
-        "from": "2005-09-15",
-        "to": "2005-09-15",
-        "days": 1,
-        "avg_move_pct": 2.44,
-        "as_predicted": false
-      },
-      {
-        "from": "2006-09-07",
-        "to": "2006-09-07",
-        "days": 1,
-        "avg_move_pct": -6.11,
-        "as_predicted": true
-      },
-      {
-        "from": "2007-05-22",
-        "to": "2007-05-22",
-        "days": 1,
-        "avg_move_pct": -0.91,
-        "as_predicted": true
-      },
-      {
-        "from": "2007-08-30",
-        "to": "2007-08-30",
-        "days": 1,
-        "avg_move_pct": 5.38,
-        "as_predicted": false
-      },
-      {
-        "from": "2008-05-20",
-        "to": "2008-06-02",
-        "days": 9,
-        "avg_move_pct": -2.12,
-        "as_predicted": true
-      },
-      {
-        "from": "2008-07-03",
-        "to": "2008-07-03",
-        "days": 1,
-        "avg_move_pct": 2.96,
-        "as_predicted": false
-      },
-      {
-        "from": "2008-08-22",
-        "to": "2008-08-22",
-        "days": 1,
-        "avg_move_pct": 0.23,
-        "as_predicted": true
-      },
-      {
-        "from": "2009-08-17",
-        "to": "2009-08-17",
-        "days": 1,
-        "avg_move_pct": 0.86,
-        "as_predicted": false
-      },
-      {
-        "from": "2010-06-21",
-        "to": "2010-06-21",
-        "days": 1,
-        "avg_move_pct": -0.12,
-        "as_predicted": true
-      },
-      {
-        "from": "2010-09-28",
-        "to": "2010-09-28",
-        "days": 1,
-        "avg_move_pct": 2.47,
-        "as_predicted": false
-      },
-      {
-        "from": "2011-09-20",
-        "to": "2011-09-20",
-        "days": 1,
-        "avg_move_pct": -8.64,
-        "as_predicted": true
-      },
-      {
-        "from": "2012-09-11",
-        "to": "2012-09-11",
-        "days": 1,
-        "avg_move_pct": 2.11,
-        "as_predicted": false
-      },
-      {
-        "from": "2013-09-03",
-        "to": "2013-09-03",
-        "days": 1,
-        "avg_move_pct": -3.39,
-        "as_predicted": true
-      },
-      {
-        "from": "2014-05-19",
-        "to": "2014-05-20",
-        "days": 2,
-        "avg_move_pct": -2.45,
-        "as_predicted": true
-      },
-      {
-        "from": "2014-08-27",
-        "to": "2014-08-27",
-        "days": 1,
-        "avg_move_pct": -1.31,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-07-02",
-        "to": "2015-07-02",
-        "days": 1,
-        "avg_move_pct": -0.46,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-08-20",
-        "to": "2015-08-20",
-        "days": 1,
-        "avg_move_pct": -2.65,
-        "as_predicted": true
-      },
-      {
-        "from": "2016-08-15",
-        "to": "2016-08-16",
-        "days": 2,
-        "avg_move_pct": -0.46,
-        "as_predicted": true
-      },
-      {
-        "from": "2016-09-12",
-        "to": "2016-09-13",
-        "days": 2,
-        "avg_move_pct": -0.48,
-        "as_predicted": true
-      },
-      {
-        "from": "2016-09-30",
-        "to": "2016-09-30",
-        "days": 1,
-        "avg_move_pct": -4.9,
-        "as_predicted": true
-      },
-      {
-        "from": "2018-06-08",
-        "to": "2018-06-08",
-        "days": 1,
-        "avg_move_pct": -1.81,
-        "as_predicted": true
-      },
-      {
-        "from": "2018-09-17",
-        "to": "2018-09-17",
-        "days": 1,
-        "avg_move_pct": -0.03,
-        "as_predicted": true
-      },
-      {
-        "from": "2019-05-31",
-        "to": "2019-05-31",
-        "days": 1,
-        "avg_move_pct": 2.71,
-        "as_predicted": false
-      },
-      {
-        "from": "2019-09-09",
-        "to": "2019-09-09",
-        "days": 1,
-        "avg_move_pct": 0.06,
-        "as_predicted": true
-      },
-      {
-        "from": "2020-05-22",
-        "to": "2020-05-22",
-        "days": 1,
-        "avg_move_pct": 0.91,
-        "as_predicted": false
-      },
-      {
-        "from": "2020-08-31",
-        "to": "2020-08-31",
-        "days": 1,
-        "avg_move_pct": -1.79,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-05-18",
-        "to": "2021-05-20",
-        "days": 3,
-        "avg_move_pct": 1.13,
-        "as_predicted": false
-      },
-      {
-        "from": "2021-06-09",
-        "to": "2021-06-11",
-        "days": 3,
-        "avg_move_pct": -4.7,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-07-02",
-        "to": "2021-07-02",
-        "days": 1,
-        "avg_move_pct": 1.27,
-        "as_predicted": false
-      },
-      {
-        "from": "2021-08-23",
-        "to": "2021-08-24",
-        "days": 2,
-        "avg_move_pct": 0.43,
-        "as_predicted": false
-      },
-      {
-        "from": "2022-06-30",
-        "to": "2022-06-30",
-        "days": 1,
-        "avg_move_pct": -3.6,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-08-17",
-        "to": "2022-08-18",
-        "days": 2,
-        "avg_move_pct": -0.42,
-        "as_predicted": true
-      },
-      {
-        "from": "2023-06-22",
-        "to": "2023-06-22",
-        "days": 1,
-        "avg_move_pct": -0.3,
-        "as_predicted": true
-      },
-      {
-        "from": "2023-08-17",
-        "to": "2023-08-18",
-        "days": 2,
-        "avg_move_pct": 1.44,
-        "as_predicted": false
-      },
-      {
-        "from": "2023-08-28",
-        "to": "2023-08-30",
-        "days": 3,
-        "avg_move_pct": -0.77,
-        "as_predicted": true
-      },
-      {
-        "from": "2023-09-29",
-        "to": "2023-09-29",
-        "days": 1,
-        "avg_move_pct": -1.12,
-        "as_predicted": true
-      },
-      {
-        "from": "2024-06-13",
-        "to": "2024-06-13",
-        "days": 1,
-        "avg_move_pct": 0.57,
-        "as_predicted": false
-      },
-      {
-        "from": "2025-06-04",
-        "to": "2025-06-04",
-        "days": 1,
-        "avg_move_pct": -1.63,
-        "as_predicted": true
-      },
-      {
-        "from": "2026-05-27",
-        "to": "2026-05-27",
-        "days": 1,
-        "avg_move_pct": 0.42,
-        "as_predicted": false
-      }
-    ],
-    "next": [
-      {
-        "from": "2027-05-20",
-        "to": "2027-05-21"
-      },
-      {
-        "from": "2027-08-28",
-        "to": "2027-08-28"
       }
     ]
   },
@@ -14038,17 +13765,13 @@
       },
       {
         "from": "2026-11-02",
-        "to": "2026-11-16",
-        "days": 11,
-        "avg_move_pct": -1.84,
+        "to": "2026-11-23",
+        "days": 16,
+        "avg_move_pct": -0.86,
         "as_predicted": false
       }
     ],
     "next": [
-      {
-        "from": "2026-11-24",
-        "to": "2026-11-26"
-      },
       {
         "from": "2027-05-08",
         "to": "2027-05-10"
@@ -14056,6 +13779,311 @@
       {
         "from": "2027-10-02",
         "to": "2027-10-04"
+      }
+    ]
+  },
+  {
+    "market": "gold",
+    "factor": "t_federal_reserve_mercury_sesq_uranus",
+    "block": "federal_reserve",
+    "horizon_days": 5,
+    "expects": "down",
+    "effect_pct": -0.977,
+    "occasions": 40,
+    "as_predicted": 24,
+    "as_predicted_since_split": 7,
+    "occasions_since_split": 13,
+    "paper_eligible": false,
+    "list": [
+      {
+        "from": "2005-06-06",
+        "to": "2005-06-06",
+        "days": 1,
+        "avg_move_pct": 0.66,
+        "as_predicted": false
+      },
+      {
+        "from": "2005-09-15",
+        "to": "2005-09-15",
+        "days": 1,
+        "avg_move_pct": 2.44,
+        "as_predicted": false
+      },
+      {
+        "from": "2006-09-07",
+        "to": "2006-09-07",
+        "days": 1,
+        "avg_move_pct": -6.11,
+        "as_predicted": true
+      },
+      {
+        "from": "2007-05-22",
+        "to": "2007-05-22",
+        "days": 1,
+        "avg_move_pct": -0.91,
+        "as_predicted": true
+      },
+      {
+        "from": "2007-08-30",
+        "to": "2007-08-30",
+        "days": 1,
+        "avg_move_pct": 5.38,
+        "as_predicted": false
+      },
+      {
+        "from": "2008-05-20",
+        "to": "2008-06-02",
+        "days": 9,
+        "avg_move_pct": -2.12,
+        "as_predicted": true
+      },
+      {
+        "from": "2008-07-03",
+        "to": "2008-07-03",
+        "days": 1,
+        "avg_move_pct": 2.96,
+        "as_predicted": false
+      },
+      {
+        "from": "2008-08-22",
+        "to": "2008-08-22",
+        "days": 1,
+        "avg_move_pct": 0.23,
+        "as_predicted": false
+      },
+      {
+        "from": "2009-08-17",
+        "to": "2009-08-17",
+        "days": 1,
+        "avg_move_pct": 0.86,
+        "as_predicted": false
+      },
+      {
+        "from": "2010-06-21",
+        "to": "2010-06-21",
+        "days": 1,
+        "avg_move_pct": -0.12,
+        "as_predicted": true
+      },
+      {
+        "from": "2010-09-28",
+        "to": "2010-09-28",
+        "days": 1,
+        "avg_move_pct": 2.47,
+        "as_predicted": false
+      },
+      {
+        "from": "2011-09-20",
+        "to": "2011-09-20",
+        "days": 1,
+        "avg_move_pct": -8.64,
+        "as_predicted": true
+      },
+      {
+        "from": "2012-09-11",
+        "to": "2012-09-11",
+        "days": 1,
+        "avg_move_pct": 2.11,
+        "as_predicted": false
+      },
+      {
+        "from": "2013-09-03",
+        "to": "2013-09-03",
+        "days": 1,
+        "avg_move_pct": -3.39,
+        "as_predicted": true
+      },
+      {
+        "from": "2014-05-19",
+        "to": "2014-05-20",
+        "days": 2,
+        "avg_move_pct": -2.45,
+        "as_predicted": true
+      },
+      {
+        "from": "2014-08-27",
+        "to": "2014-08-27",
+        "days": 1,
+        "avg_move_pct": -1.31,
+        "as_predicted": true
+      },
+      {
+        "from": "2015-07-02",
+        "to": "2015-07-02",
+        "days": 1,
+        "avg_move_pct": -0.46,
+        "as_predicted": true
+      },
+      {
+        "from": "2015-08-20",
+        "to": "2015-08-20",
+        "days": 1,
+        "avg_move_pct": -2.65,
+        "as_predicted": true
+      },
+      {
+        "from": "2016-08-15",
+        "to": "2016-08-16",
+        "days": 2,
+        "avg_move_pct": -0.46,
+        "as_predicted": true
+      },
+      {
+        "from": "2016-09-12",
+        "to": "2016-09-13",
+        "days": 2,
+        "avg_move_pct": -0.48,
+        "as_predicted": true
+      },
+      {
+        "from": "2016-09-30",
+        "to": "2016-09-30",
+        "days": 1,
+        "avg_move_pct": -4.9,
+        "as_predicted": true
+      },
+      {
+        "from": "2018-06-08",
+        "to": "2018-06-08",
+        "days": 1,
+        "avg_move_pct": -1.81,
+        "as_predicted": true
+      },
+      {
+        "from": "2018-09-17",
+        "to": "2018-09-17",
+        "days": 1,
+        "avg_move_pct": -0.03,
+        "as_predicted": true
+      },
+      {
+        "from": "2019-05-31",
+        "to": "2019-05-31",
+        "days": 1,
+        "avg_move_pct": 2.71,
+        "as_predicted": false
+      },
+      {
+        "from": "2019-09-09",
+        "to": "2019-09-09",
+        "days": 1,
+        "avg_move_pct": 0.06,
+        "as_predicted": true
+      },
+      {
+        "from": "2020-05-22",
+        "to": "2020-05-22",
+        "days": 1,
+        "avg_move_pct": 0.91,
+        "as_predicted": false
+      },
+      {
+        "from": "2020-08-31",
+        "to": "2020-08-31",
+        "days": 1,
+        "avg_move_pct": -1.79,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-05-18",
+        "to": "2021-05-20",
+        "days": 3,
+        "avg_move_pct": 1.13,
+        "as_predicted": false
+      },
+      {
+        "from": "2021-06-09",
+        "to": "2021-06-11",
+        "days": 3,
+        "avg_move_pct": -4.7,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-07-02",
+        "to": "2021-07-02",
+        "days": 1,
+        "avg_move_pct": 1.27,
+        "as_predicted": false
+      },
+      {
+        "from": "2021-08-23",
+        "to": "2021-08-24",
+        "days": 2,
+        "avg_move_pct": 0.43,
+        "as_predicted": false
+      },
+      {
+        "from": "2022-06-30",
+        "to": "2022-06-30",
+        "days": 1,
+        "avg_move_pct": -3.6,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-08-17",
+        "to": "2022-08-18",
+        "days": 2,
+        "avg_move_pct": -0.42,
+        "as_predicted": true
+      },
+      {
+        "from": "2023-06-22",
+        "to": "2023-06-22",
+        "days": 1,
+        "avg_move_pct": -0.3,
+        "as_predicted": true
+      },
+      {
+        "from": "2023-08-17",
+        "to": "2023-08-18",
+        "days": 2,
+        "avg_move_pct": 1.44,
+        "as_predicted": false
+      },
+      {
+        "from": "2023-08-28",
+        "to": "2023-08-30",
+        "days": 3,
+        "avg_move_pct": -0.77,
+        "as_predicted": true
+      },
+      {
+        "from": "2023-09-29",
+        "to": "2023-09-29",
+        "days": 1,
+        "avg_move_pct": -1.12,
+        "as_predicted": true
+      },
+      {
+        "from": "2024-06-13",
+        "to": "2024-06-13",
+        "days": 1,
+        "avg_move_pct": 0.57,
+        "as_predicted": false
+      },
+      {
+        "from": "2025-06-04",
+        "to": "2025-06-04",
+        "days": 1,
+        "avg_move_pct": -1.63,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-05-27",
+        "to": "2026-05-27",
+        "days": 1,
+        "avg_move_pct": 0.42,
+        "as_predicted": false
+      }
+    ],
+    "next": [
+      {
+        "from": "2027-05-20",
+        "to": "2027-05-21"
+      },
+      {
+        "from": "2027-08-28",
+        "to": "2027-08-28"
       }
     ]
   },
@@ -14285,16 +14313,12 @@
     ],
     "next": [
       {
-        "from": "2026-11-30",
-        "to": "2026-12-01"
-      },
-      {
         "from": "2027-07-28",
         "to": "2027-07-29"
       },
       {
         "from": "2027-11-23",
-        "to": "2027-11-24"
+        "to": "2027-11-25"
       }
     ]
   },
@@ -15079,6 +15103,259 @@
       {
         "from": "2027-10-17",
         "to": "2027-10-20"
+      }
+    ]
+  },
+  {
+    "market": "bitcoin",
+    "factor": "t_coinbase_mercury_biquintile_neptune",
+    "block": "coinbase",
+    "horizon_days": 5,
+    "expects": "up",
+    "effect_pct": 3.656,
+    "occasions": 32,
+    "as_predicted": 19,
+    "as_predicted_since_split": 8,
+    "occasions_since_split": 13,
+    "paper_eligible": false,
+    "list": [
+      {
+        "from": "2014-09-24",
+        "to": "2014-09-25",
+        "days": 2,
+        "avg_move_pct": -8.63,
+        "as_predicted": false
+      },
+      {
+        "from": "2014-10-12",
+        "to": "2014-10-13",
+        "days": 2,
+        "avg_move_pct": 0.82,
+        "as_predicted": false
+      },
+      {
+        "from": "2014-11-07",
+        "to": "2014-11-07",
+        "days": 1,
+        "avg_move_pct": 23.7,
+        "as_predicted": true
+      },
+      {
+        "from": "2015-07-31",
+        "to": "2015-07-31",
+        "days": 1,
+        "avg_move_pct": -0.97,
+        "as_predicted": false
+      },
+      {
+        "from": "2015-10-31",
+        "to": "2015-11-01",
+        "days": 2,
+        "avg_move_pct": 19.02,
+        "as_predicted": true
+      },
+      {
+        "from": "2016-07-22",
+        "to": "2016-07-22",
+        "days": 1,
+        "avg_move_pct": 0.57,
+        "as_predicted": false
+      },
+      {
+        "from": "2016-10-23",
+        "to": "2016-10-23",
+        "days": 1,
+        "avg_move_pct": 4.96,
+        "as_predicted": true
+      },
+      {
+        "from": "2017-07-15",
+        "to": "2017-07-15",
+        "days": 1,
+        "avg_move_pct": 40.96,
+        "as_predicted": true
+      },
+      {
+        "from": "2017-10-15",
+        "to": "2017-10-16",
+        "days": 2,
+        "avg_move_pct": 5.61,
+        "as_predicted": true
+      },
+      {
+        "from": "2018-07-11",
+        "to": "2018-07-12",
+        "days": 2,
+        "avg_move_pct": 11.48,
+        "as_predicted": true
+      },
+      {
+        "from": "2018-08-09",
+        "to": "2018-08-10",
+        "days": 2,
+        "avg_move_pct": -1.8,
+        "as_predicted": false
+      },
+      {
+        "from": "2018-08-26",
+        "to": "2018-08-27",
+        "days": 2,
+        "avg_move_pct": 4.7,
+        "as_predicted": true
+      },
+      {
+        "from": "2018-10-08",
+        "to": "2018-10-08",
+        "days": 1,
+        "avg_move_pct": -5.51,
+        "as_predicted": false
+      },
+      {
+        "from": "2019-08-22",
+        "to": "2019-08-22",
+        "days": 1,
+        "avg_move_pct": 0.54,
+        "as_predicted": false
+      },
+      {
+        "from": "2019-10-01",
+        "to": "2019-10-02",
+        "days": 2,
+        "avg_move_pct": -3.01,
+        "as_predicted": false
+      },
+      {
+        "from": "2020-08-13",
+        "to": "2020-08-13",
+        "days": 1,
+        "avg_move_pct": 1.76,
+        "as_predicted": true
+      },
+      {
+        "from": "2020-09-25",
+        "to": "2020-09-25",
+        "days": 1,
+        "avg_move_pct": 0.86,
+        "as_predicted": true
+      },
+      {
+        "from": "2020-10-29",
+        "to": "2020-10-31",
+        "days": 3,
+        "avg_move_pct": 7.07,
+        "as_predicted": true
+      },
+      {
+        "from": "2020-11-07",
+        "to": "2020-11-09",
+        "days": 3,
+        "avg_move_pct": 6.65,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-08-04",
+        "to": "2021-08-04",
+        "days": 1,
+        "avg_move_pct": 16.65,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-11-04",
+        "to": "2021-11-04",
+        "days": 1,
+        "avg_move_pct": 8.98,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-07-27",
+        "to": "2022-07-27",
+        "days": 1,
+        "avg_move_pct": 1.67,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-10-28",
+        "to": "2022-10-28",
+        "days": 1,
+        "avg_move_pct": -2.12,
+        "as_predicted": false
+      },
+      {
+        "from": "2023-07-19",
+        "to": "2023-07-19",
+        "days": 1,
+        "avg_move_pct": -2.46,
+        "as_predicted": false
+      },
+      {
+        "from": "2023-10-20",
+        "to": "2023-10-21",
+        "days": 2,
+        "avg_move_pct": 15.2,
+        "as_predicted": true
+      },
+      {
+        "from": "2024-07-12",
+        "to": "2024-07-13",
+        "days": 2,
+        "avg_move_pct": 9.37,
+        "as_predicted": true
+      },
+      {
+        "from": "2024-10-12",
+        "to": "2024-10-12",
+        "days": 1,
+        "avg_move_pct": 6.66,
+        "as_predicted": true
+      },
+      {
+        "from": "2025-07-14",
+        "to": "2025-07-21",
+        "days": 8,
+        "avg_move_pct": -0.1,
+        "as_predicted": false
+      },
+      {
+        "from": "2025-08-25",
+        "to": "2025-08-25",
+        "days": 1,
+        "avg_move_pct": -1.2,
+        "as_predicted": false
+      },
+      {
+        "from": "2025-10-05",
+        "to": "2025-10-05",
+        "days": 1,
+        "avg_move_pct": -8.34,
+        "as_predicted": false
+      },
+      {
+        "from": "2026-08-18",
+        "to": "2026-08-18",
+        "days": 1,
+        "avg_move_pct": 20.21,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-09-28",
+        "to": "2026-09-29",
+        "days": 2,
+        "avg_move_pct": 2.46,
+        "as_predicted": true
+      }
+    ],
+    "next": [
+      {
+        "from": "2027-08-10",
+        "to": "2027-08-10"
+      },
+      {
+        "from": "2027-09-24",
+        "to": "2027-09-25"
+      },
+      {
+        "from": "2027-10-17",
+        "to": "2027-10-18"
       }
     ]
   },
@@ -15953,6 +16230,339 @@
     ]
   },
   {
+    "market": "sp500",
+    "factor": "t_dalio_ray_sun_sq_mercury",
+    "block": "dalio_ray",
+    "horizon_days": 5,
+    "expects": "up",
+    "effect_pct": 0.967,
+    "occasions": 44,
+    "as_predicted": 26,
+    "as_predicted_since_split": 8,
+    "occasions_since_split": 12,
+    "paper_eligible": false,
+    "list": [
+      {
+        "from": "2005-05-18",
+        "to": "2005-05-20",
+        "days": 3,
+        "avg_move_pct": 0.57,
+        "as_predicted": true
+      },
+      {
+        "from": "2005-11-21",
+        "to": "2005-11-22",
+        "days": 2,
+        "avg_move_pct": -0.36,
+        "as_predicted": false
+      },
+      {
+        "from": "2006-05-18",
+        "to": "2006-05-19",
+        "days": 2,
+        "avg_move_pct": 0.96,
+        "as_predicted": true
+      },
+      {
+        "from": "2006-11-20",
+        "to": "2006-11-22",
+        "days": 3,
+        "avg_move_pct": -0.54,
+        "as_predicted": false
+      },
+      {
+        "from": "2007-05-18",
+        "to": "2007-05-21",
+        "days": 2,
+        "avg_move_pct": -0.46,
+        "as_predicted": false
+      },
+      {
+        "from": "2007-11-20",
+        "to": "2007-11-21",
+        "days": 2,
+        "avg_move_pct": 2.89,
+        "as_predicted": true
+      },
+      {
+        "from": "2008-05-19",
+        "to": "2008-05-20",
+        "days": 2,
+        "avg_move_pct": -2.24,
+        "as_predicted": false
+      },
+      {
+        "from": "2008-11-19",
+        "to": "2008-11-21",
+        "days": 3,
+        "avg_move_pct": 10.4,
+        "as_predicted": true
+      },
+      {
+        "from": "2009-05-18",
+        "to": "2009-05-21",
+        "days": 4,
+        "avg_move_pct": 0.56,
+        "as_predicted": true
+      },
+      {
+        "from": "2009-11-19",
+        "to": "2009-11-20",
+        "days": 2,
+        "avg_move_pct": 0.04,
+        "as_predicted": false
+      },
+      {
+        "from": "2010-05-18",
+        "to": "2010-05-21",
+        "days": 4,
+        "avg_move_pct": -1.33,
+        "as_predicted": false
+      },
+      {
+        "from": "2010-11-19",
+        "to": "2010-11-22",
+        "days": 2,
+        "avg_move_pct": -1.22,
+        "as_predicted": false
+      },
+      {
+        "from": "2011-05-18",
+        "to": "2011-05-20",
+        "days": 3,
+        "avg_move_pct": -1.0,
+        "as_predicted": false
+      },
+      {
+        "from": "2011-11-21",
+        "to": "2011-11-22",
+        "days": 2,
+        "avg_move_pct": 2.57,
+        "as_predicted": true
+      },
+      {
+        "from": "2012-05-17",
+        "to": "2012-05-18",
+        "days": 2,
+        "avg_move_pct": 1.48,
+        "as_predicted": true
+      },
+      {
+        "from": "2012-11-19",
+        "to": "2012-11-21",
+        "days": 3,
+        "avg_move_pct": 1.42,
+        "as_predicted": true
+      },
+      {
+        "from": "2013-05-20",
+        "to": "2013-05-21",
+        "days": 2,
+        "avg_move_pct": -0.81,
+        "as_predicted": false
+      },
+      {
+        "from": "2013-11-19",
+        "to": "2013-11-22",
+        "days": 4,
+        "avg_move_pct": 0.66,
+        "as_predicted": true
+      },
+      {
+        "from": "2014-05-19",
+        "to": "2014-05-21",
+        "days": 3,
+        "avg_move_pct": 1.7,
+        "as_predicted": true
+      },
+      {
+        "from": "2014-11-19",
+        "to": "2014-11-21",
+        "days": 3,
+        "avg_move_pct": 0.47,
+        "as_predicted": true
+      },
+      {
+        "from": "2015-05-18",
+        "to": "2015-05-21",
+        "days": 4,
+        "avg_move_pct": -0.68,
+        "as_predicted": false
+      },
+      {
+        "from": "2015-11-19",
+        "to": "2015-11-20",
+        "days": 2,
+        "avg_move_pct": 0.0,
+        "as_predicted": false
+      },
+      {
+        "from": "2016-05-17",
+        "to": "2016-05-20",
+        "days": 4,
+        "avg_move_pct": 2.06,
+        "as_predicted": true
+      },
+      {
+        "from": "2016-11-21",
+        "to": "2016-11-22",
+        "days": 2,
+        "avg_move_pct": 0.05,
+        "as_predicted": false
+      },
+      {
+        "from": "2017-05-18",
+        "to": "2017-05-19",
+        "days": 2,
+        "avg_move_pct": 1.76,
+        "as_predicted": true
+      },
+      {
+        "from": "2017-11-20",
+        "to": "2017-11-22",
+        "days": 3,
+        "avg_move_pct": 1.57,
+        "as_predicted": true
+      },
+      {
+        "from": "2018-05-18",
+        "to": "2018-05-21",
+        "days": 2,
+        "avg_move_pct": -0.64,
+        "as_predicted": false
+      },
+      {
+        "from": "2018-11-19",
+        "to": "2018-11-21",
+        "days": 3,
+        "avg_move_pct": 2.28,
+        "as_predicted": true
+      },
+      {
+        "from": "2019-05-20",
+        "to": "2019-05-21",
+        "days": 2,
+        "avg_move_pct": -2.09,
+        "as_predicted": false
+      },
+      {
+        "from": "2019-11-19",
+        "to": "2019-11-22",
+        "days": 4,
+        "avg_move_pct": 0.86,
+        "as_predicted": true
+      },
+      {
+        "from": "2020-05-18",
+        "to": "2020-05-20",
+        "days": 3,
+        "avg_move_pct": 2.37,
+        "as_predicted": true
+      },
+      {
+        "from": "2020-11-19",
+        "to": "2020-11-20",
+        "days": 2,
+        "avg_move_pct": 1.69,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-05-17",
+        "to": "2021-05-21",
+        "days": 5,
+        "avg_move_pct": 1.28,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-11-19",
+        "to": "2021-11-22",
+        "days": 2,
+        "avg_move_pct": -1.69,
+        "as_predicted": false
+      },
+      {
+        "from": "2022-05-18",
+        "to": "2022-05-20",
+        "days": 3,
+        "avg_move_pct": 4.0,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-11-21",
+        "to": "2022-11-22",
+        "days": 2,
+        "avg_move_pct": 1.05,
+        "as_predicted": true
+      },
+      {
+        "from": "2023-05-18",
+        "to": "2023-05-19",
+        "days": 2,
+        "avg_move_pct": -0.4,
+        "as_predicted": false
+      },
+      {
+        "from": "2023-11-20",
+        "to": "2023-11-22",
+        "days": 3,
+        "avg_move_pct": 0.23,
+        "as_predicted": true
+      },
+      {
+        "from": "2024-05-17",
+        "to": "2024-05-20",
+        "days": 2,
+        "avg_move_pct": -0.01,
+        "as_predicted": false
+      },
+      {
+        "from": "2024-11-19",
+        "to": "2024-11-22",
+        "days": 4,
+        "avg_move_pct": 1.46,
+        "as_predicted": true
+      },
+      {
+        "from": "2025-05-19",
+        "to": "2025-05-21",
+        "days": 3,
+        "avg_move_pct": -0.14,
+        "as_predicted": false
+      },
+      {
+        "from": "2025-11-19",
+        "to": "2025-11-21",
+        "days": 3,
+        "avg_move_pct": 3.5,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-05-18",
+        "to": "2026-05-21",
+        "days": 4,
+        "avg_move_pct": 1.85,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-11-19",
+        "to": "2026-11-20",
+        "days": 2,
+        "avg_move_pct": 3.99,
+        "as_predicted": true
+      }
+    ],
+    "next": [
+      {
+        "from": "2027-05-18",
+        "to": "2027-05-21"
+      },
+      {
+        "from": "2027-11-19",
+        "to": "2027-11-22"
+      }
+    ]
+  },
+  {
     "market": "gold",
     "factor": "t_federal_reserve_mercury_semisq_jupiter",
     "block": "federal_reserve",
@@ -16420,7 +17030,7 @@
     ],
     "next": [
       {
-        "from": "2026-11-27",
+        "from": "2026-12-02",
         "to": "2026-12-02"
       },
       {
@@ -16759,17 +17369,13 @@
       },
       {
         "from": "2026-11-03",
-        "to": "2026-11-16",
-        "days": 10,
-        "avg_move_pct": -2.03,
+        "to": "2026-11-23",
+        "days": 15,
+        "avg_move_pct": -0.93,
         "as_predicted": false
       }
     ],
     "next": [
-      {
-        "from": "2026-11-24",
-        "to": "2026-11-24"
-      },
       {
         "from": "2027-05-08",
         "to": "2027-05-10"
@@ -17503,332 +18109,6 @@
       {
         "from": "2027-08-06",
         "to": "2027-08-08"
-      }
-    ]
-  },
-  {
-    "market": "sp500",
-    "factor": "t_dalio_ray_sun_sq_mercury",
-    "block": "dalio_ray",
-    "horizon_days": 5,
-    "expects": "up",
-    "effect_pct": 0.967,
-    "occasions": 43,
-    "as_predicted": 25,
-    "as_predicted_since_split": 7,
-    "occasions_since_split": 11,
-    "paper_eligible": false,
-    "list": [
-      {
-        "from": "2005-05-18",
-        "to": "2005-05-20",
-        "days": 3,
-        "avg_move_pct": 0.57,
-        "as_predicted": true
-      },
-      {
-        "from": "2005-11-21",
-        "to": "2005-11-22",
-        "days": 2,
-        "avg_move_pct": -0.36,
-        "as_predicted": false
-      },
-      {
-        "from": "2006-05-18",
-        "to": "2006-05-19",
-        "days": 2,
-        "avg_move_pct": 0.96,
-        "as_predicted": true
-      },
-      {
-        "from": "2006-11-20",
-        "to": "2006-11-22",
-        "days": 3,
-        "avg_move_pct": -0.54,
-        "as_predicted": false
-      },
-      {
-        "from": "2007-05-18",
-        "to": "2007-05-21",
-        "days": 2,
-        "avg_move_pct": -0.46,
-        "as_predicted": false
-      },
-      {
-        "from": "2007-11-20",
-        "to": "2007-11-21",
-        "days": 2,
-        "avg_move_pct": 2.89,
-        "as_predicted": true
-      },
-      {
-        "from": "2008-05-19",
-        "to": "2008-05-20",
-        "days": 2,
-        "avg_move_pct": -2.24,
-        "as_predicted": false
-      },
-      {
-        "from": "2008-11-19",
-        "to": "2008-11-21",
-        "days": 3,
-        "avg_move_pct": 10.4,
-        "as_predicted": true
-      },
-      {
-        "from": "2009-05-18",
-        "to": "2009-05-21",
-        "days": 4,
-        "avg_move_pct": 0.56,
-        "as_predicted": true
-      },
-      {
-        "from": "2009-11-19",
-        "to": "2009-11-20",
-        "days": 2,
-        "avg_move_pct": 0.04,
-        "as_predicted": false
-      },
-      {
-        "from": "2010-05-18",
-        "to": "2010-05-21",
-        "days": 4,
-        "avg_move_pct": -1.33,
-        "as_predicted": false
-      },
-      {
-        "from": "2010-11-19",
-        "to": "2010-11-22",
-        "days": 2,
-        "avg_move_pct": -1.22,
-        "as_predicted": false
-      },
-      {
-        "from": "2011-05-18",
-        "to": "2011-05-20",
-        "days": 3,
-        "avg_move_pct": -1.0,
-        "as_predicted": false
-      },
-      {
-        "from": "2011-11-21",
-        "to": "2011-11-22",
-        "days": 2,
-        "avg_move_pct": 2.57,
-        "as_predicted": true
-      },
-      {
-        "from": "2012-05-17",
-        "to": "2012-05-18",
-        "days": 2,
-        "avg_move_pct": 1.48,
-        "as_predicted": true
-      },
-      {
-        "from": "2012-11-19",
-        "to": "2012-11-21",
-        "days": 3,
-        "avg_move_pct": 1.42,
-        "as_predicted": true
-      },
-      {
-        "from": "2013-05-20",
-        "to": "2013-05-21",
-        "days": 2,
-        "avg_move_pct": -0.81,
-        "as_predicted": false
-      },
-      {
-        "from": "2013-11-19",
-        "to": "2013-11-22",
-        "days": 4,
-        "avg_move_pct": 0.66,
-        "as_predicted": true
-      },
-      {
-        "from": "2014-05-19",
-        "to": "2014-05-21",
-        "days": 3,
-        "avg_move_pct": 1.7,
-        "as_predicted": true
-      },
-      {
-        "from": "2014-11-19",
-        "to": "2014-11-21",
-        "days": 3,
-        "avg_move_pct": 0.47,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-05-18",
-        "to": "2015-05-21",
-        "days": 4,
-        "avg_move_pct": -0.68,
-        "as_predicted": false
-      },
-      {
-        "from": "2015-11-19",
-        "to": "2015-11-20",
-        "days": 2,
-        "avg_move_pct": 0.0,
-        "as_predicted": false
-      },
-      {
-        "from": "2016-05-17",
-        "to": "2016-05-20",
-        "days": 4,
-        "avg_move_pct": 2.06,
-        "as_predicted": true
-      },
-      {
-        "from": "2016-11-21",
-        "to": "2016-11-22",
-        "days": 2,
-        "avg_move_pct": 0.05,
-        "as_predicted": false
-      },
-      {
-        "from": "2017-05-18",
-        "to": "2017-05-19",
-        "days": 2,
-        "avg_move_pct": 1.76,
-        "as_predicted": true
-      },
-      {
-        "from": "2017-11-20",
-        "to": "2017-11-22",
-        "days": 3,
-        "avg_move_pct": 1.57,
-        "as_predicted": true
-      },
-      {
-        "from": "2018-05-18",
-        "to": "2018-05-21",
-        "days": 2,
-        "avg_move_pct": -0.64,
-        "as_predicted": false
-      },
-      {
-        "from": "2018-11-19",
-        "to": "2018-11-21",
-        "days": 3,
-        "avg_move_pct": 2.28,
-        "as_predicted": true
-      },
-      {
-        "from": "2019-05-20",
-        "to": "2019-05-21",
-        "days": 2,
-        "avg_move_pct": -2.09,
-        "as_predicted": false
-      },
-      {
-        "from": "2019-11-19",
-        "to": "2019-11-22",
-        "days": 4,
-        "avg_move_pct": 0.86,
-        "as_predicted": true
-      },
-      {
-        "from": "2020-05-18",
-        "to": "2020-05-20",
-        "days": 3,
-        "avg_move_pct": 2.37,
-        "as_predicted": true
-      },
-      {
-        "from": "2020-11-19",
-        "to": "2020-11-20",
-        "days": 2,
-        "avg_move_pct": 1.69,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-05-17",
-        "to": "2021-05-21",
-        "days": 5,
-        "avg_move_pct": 1.28,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-11-19",
-        "to": "2021-11-22",
-        "days": 2,
-        "avg_move_pct": -1.69,
-        "as_predicted": false
-      },
-      {
-        "from": "2022-05-18",
-        "to": "2022-05-20",
-        "days": 3,
-        "avg_move_pct": 4.0,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-11-21",
-        "to": "2022-11-22",
-        "days": 2,
-        "avg_move_pct": 1.05,
-        "as_predicted": true
-      },
-      {
-        "from": "2023-05-18",
-        "to": "2023-05-19",
-        "days": 2,
-        "avg_move_pct": -0.4,
-        "as_predicted": false
-      },
-      {
-        "from": "2023-11-20",
-        "to": "2023-11-22",
-        "days": 3,
-        "avg_move_pct": 0.23,
-        "as_predicted": true
-      },
-      {
-        "from": "2024-05-17",
-        "to": "2024-05-20",
-        "days": 2,
-        "avg_move_pct": -0.01,
-        "as_predicted": false
-      },
-      {
-        "from": "2024-11-19",
-        "to": "2024-11-22",
-        "days": 4,
-        "avg_move_pct": 1.46,
-        "as_predicted": true
-      },
-      {
-        "from": "2025-05-19",
-        "to": "2025-05-21",
-        "days": 3,
-        "avg_move_pct": -0.14,
-        "as_predicted": false
-      },
-      {
-        "from": "2025-11-19",
-        "to": "2025-11-21",
-        "days": 3,
-        "avg_move_pct": 3.5,
-        "as_predicted": true
-      },
-      {
-        "from": "2026-05-18",
-        "to": "2026-05-21",
-        "days": 4,
-        "avg_move_pct": 1.85,
-        "as_predicted": true
-      }
-    ],
-    "next": [
-      {
-        "from": "2027-05-18",
-        "to": "2027-05-21"
-      },
-      {
-        "from": "2027-11-19",
-        "to": "2027-11-22"
       }
     ]
   },
@@ -18778,6 +19058,227 @@
     ]
   },
   {
+    "market": "bitcoin",
+    "factor": "t_strategy_venus_quintile_mercury",
+    "block": "strategy",
+    "horizon_days": 5,
+    "expects": "down",
+    "effect_pct": -2.209,
+    "occasions": 28,
+    "as_predicted": 16,
+    "as_predicted_since_split": 10,
+    "occasions_since_split": 14,
+    "paper_eligible": false,
+    "list": [
+      {
+        "from": "2014-10-19",
+        "to": "2014-10-20",
+        "days": 2,
+        "avg_move_pct": -8.65,
+        "as_predicted": true
+      },
+      {
+        "from": "2015-04-12",
+        "to": "2015-04-12",
+        "days": 1,
+        "avg_move_pct": -5.62,
+        "as_predicted": true
+      },
+      {
+        "from": "2015-11-30",
+        "to": "2015-12-01",
+        "days": 2,
+        "avg_move_pct": 5.17,
+        "as_predicted": false
+      },
+      {
+        "from": "2016-05-24",
+        "to": "2016-05-25",
+        "days": 2,
+        "avg_move_pct": 18.37,
+        "as_predicted": false
+      },
+      {
+        "from": "2016-09-19",
+        "to": "2016-09-19",
+        "days": 1,
+        "avg_move_pct": -1.08,
+        "as_predicted": true
+      },
+      {
+        "from": "2017-07-05",
+        "to": "2017-07-06",
+        "days": 2,
+        "avg_move_pct": -9.6,
+        "as_predicted": true
+      },
+      {
+        "from": "2017-11-03",
+        "to": "2017-11-03",
+        "days": 1,
+        "avg_move_pct": 3.5,
+        "as_predicted": false
+      },
+      {
+        "from": "2018-04-25",
+        "to": "2018-04-25",
+        "days": 1,
+        "avg_move_pct": 4.46,
+        "as_predicted": false
+      },
+      {
+        "from": "2018-09-02",
+        "to": "2018-09-03",
+        "days": 2,
+        "avg_move_pct": -12.66,
+        "as_predicted": true
+      },
+      {
+        "from": "2018-11-10",
+        "to": "2018-11-22",
+        "days": 13,
+        "avg_move_pct": -15.98,
+        "as_predicted": true
+      },
+      {
+        "from": "2019-06-09",
+        "to": "2019-06-10",
+        "days": 2,
+        "avg_move_pct": 11.78,
+        "as_predicted": false
+      },
+      {
+        "from": "2019-10-04",
+        "to": "2019-10-05",
+        "days": 2,
+        "avg_move_pct": 5.04,
+        "as_predicted": false
+      },
+      {
+        "from": "2020-04-04",
+        "to": "2020-04-05",
+        "days": 2,
+        "avg_move_pct": 3.71,
+        "as_predicted": false
+      },
+      {
+        "from": "2020-11-17",
+        "to": "2020-11-17",
+        "days": 1,
+        "avg_move_pct": 4.11,
+        "as_predicted": false
+      },
+      {
+        "from": "2021-05-09",
+        "to": "2021-05-10",
+        "days": 2,
+        "avg_move_pct": -15.32,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-09-06",
+        "to": "2021-09-06",
+        "days": 1,
+        "avg_move_pct": -14.12,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-06-23",
+        "to": "2022-06-24",
+        "days": 2,
+        "avg_move_pct": -4.56,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-10-19",
+        "to": "2022-10-19",
+        "days": 1,
+        "avg_move_pct": 1.08,
+        "as_predicted": false
+      },
+      {
+        "from": "2023-04-11",
+        "to": "2023-04-12",
+        "days": 2,
+        "avg_move_pct": -1.02,
+        "as_predicted": true
+      },
+      {
+        "from": "2023-11-30",
+        "to": "2023-11-30",
+        "days": 1,
+        "avg_move_pct": 16.89,
+        "as_predicted": false
+      },
+      {
+        "from": "2024-05-24",
+        "to": "2024-05-25",
+        "days": 2,
+        "avg_move_pct": -1.34,
+        "as_predicted": true
+      },
+      {
+        "from": "2024-09-18",
+        "to": "2024-09-19",
+        "days": 2,
+        "avg_move_pct": 2.44,
+        "as_predicted": false
+      },
+      {
+        "from": "2025-07-05",
+        "to": "2025-07-06",
+        "days": 2,
+        "avg_move_pct": 7.38,
+        "as_predicted": false
+      },
+      {
+        "from": "2025-11-02",
+        "to": "2025-11-03",
+        "days": 2,
+        "avg_move_pct": -5.29,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-04-24",
+        "to": "2026-04-25",
+        "days": 2,
+        "avg_move_pct": -1.93,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-09-02",
+        "to": "2026-09-04",
+        "days": 3,
+        "avg_move_pct": -0.97,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-11-01",
+        "to": "2026-11-05",
+        "days": 5,
+        "avg_move_pct": -3.47,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-11-22",
+        "to": "2026-11-25",
+        "days": 4,
+        "avg_move_pct": -1.59,
+        "as_predicted": true
+      }
+    ],
+    "next": [
+      {
+        "from": "2027-06-09",
+        "to": "2027-06-09"
+      },
+      {
+        "from": "2027-10-03",
+        "to": "2027-10-04"
+      }
+    ]
+  },
+  {
     "market": "oil",
     "factor": "sun_sq_pluto",
     "block": "sky",
@@ -19107,259 +19608,6 @@
       {
         "from": "2027-10-25",
         "to": "2027-10-30"
-      }
-    ]
-  },
-  {
-    "market": "bitcoin",
-    "factor": "t_coinbase_mercury_biquintile_neptune",
-    "block": "coinbase",
-    "horizon_days": 5,
-    "expects": "up",
-    "effect_pct": 3.656,
-    "occasions": 32,
-    "as_predicted": 18,
-    "as_predicted_since_split": 8,
-    "occasions_since_split": 13,
-    "paper_eligible": false,
-    "list": [
-      {
-        "from": "2014-09-24",
-        "to": "2014-09-25",
-        "days": 2,
-        "avg_move_pct": -8.63,
-        "as_predicted": false
-      },
-      {
-        "from": "2014-10-12",
-        "to": "2014-10-13",
-        "days": 2,
-        "avg_move_pct": 0.82,
-        "as_predicted": false
-      },
-      {
-        "from": "2014-11-07",
-        "to": "2014-11-07",
-        "days": 1,
-        "avg_move_pct": 23.7,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-07-31",
-        "to": "2015-07-31",
-        "days": 1,
-        "avg_move_pct": -0.97,
-        "as_predicted": false
-      },
-      {
-        "from": "2015-10-31",
-        "to": "2015-11-01",
-        "days": 2,
-        "avg_move_pct": 19.02,
-        "as_predicted": true
-      },
-      {
-        "from": "2016-07-22",
-        "to": "2016-07-22",
-        "days": 1,
-        "avg_move_pct": 0.57,
-        "as_predicted": false
-      },
-      {
-        "from": "2016-10-23",
-        "to": "2016-10-23",
-        "days": 1,
-        "avg_move_pct": 4.96,
-        "as_predicted": true
-      },
-      {
-        "from": "2017-07-15",
-        "to": "2017-07-15",
-        "days": 1,
-        "avg_move_pct": 40.96,
-        "as_predicted": true
-      },
-      {
-        "from": "2017-10-15",
-        "to": "2017-10-16",
-        "days": 2,
-        "avg_move_pct": 5.61,
-        "as_predicted": true
-      },
-      {
-        "from": "2018-07-11",
-        "to": "2018-07-12",
-        "days": 2,
-        "avg_move_pct": 11.48,
-        "as_predicted": true
-      },
-      {
-        "from": "2018-08-09",
-        "to": "2018-08-10",
-        "days": 2,
-        "avg_move_pct": -1.8,
-        "as_predicted": false
-      },
-      {
-        "from": "2018-08-26",
-        "to": "2018-08-27",
-        "days": 2,
-        "avg_move_pct": 4.7,
-        "as_predicted": true
-      },
-      {
-        "from": "2018-10-08",
-        "to": "2018-10-08",
-        "days": 1,
-        "avg_move_pct": -5.51,
-        "as_predicted": false
-      },
-      {
-        "from": "2019-08-22",
-        "to": "2019-08-22",
-        "days": 1,
-        "avg_move_pct": 0.54,
-        "as_predicted": false
-      },
-      {
-        "from": "2019-10-01",
-        "to": "2019-10-02",
-        "days": 2,
-        "avg_move_pct": -3.01,
-        "as_predicted": false
-      },
-      {
-        "from": "2020-08-13",
-        "to": "2020-08-13",
-        "days": 1,
-        "avg_move_pct": 1.76,
-        "as_predicted": true
-      },
-      {
-        "from": "2020-09-25",
-        "to": "2020-09-25",
-        "days": 1,
-        "avg_move_pct": 0.86,
-        "as_predicted": false
-      },
-      {
-        "from": "2020-10-29",
-        "to": "2020-10-31",
-        "days": 3,
-        "avg_move_pct": 7.07,
-        "as_predicted": true
-      },
-      {
-        "from": "2020-11-07",
-        "to": "2020-11-09",
-        "days": 3,
-        "avg_move_pct": 6.65,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-08-04",
-        "to": "2021-08-04",
-        "days": 1,
-        "avg_move_pct": 16.65,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-11-04",
-        "to": "2021-11-04",
-        "days": 1,
-        "avg_move_pct": 8.98,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-07-27",
-        "to": "2022-07-27",
-        "days": 1,
-        "avg_move_pct": 1.67,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-10-28",
-        "to": "2022-10-28",
-        "days": 1,
-        "avg_move_pct": -2.12,
-        "as_predicted": false
-      },
-      {
-        "from": "2023-07-19",
-        "to": "2023-07-19",
-        "days": 1,
-        "avg_move_pct": -2.46,
-        "as_predicted": false
-      },
-      {
-        "from": "2023-10-20",
-        "to": "2023-10-21",
-        "days": 2,
-        "avg_move_pct": 15.2,
-        "as_predicted": true
-      },
-      {
-        "from": "2024-07-12",
-        "to": "2024-07-13",
-        "days": 2,
-        "avg_move_pct": 9.37,
-        "as_predicted": true
-      },
-      {
-        "from": "2024-10-12",
-        "to": "2024-10-12",
-        "days": 1,
-        "avg_move_pct": 6.66,
-        "as_predicted": true
-      },
-      {
-        "from": "2025-07-14",
-        "to": "2025-07-21",
-        "days": 8,
-        "avg_move_pct": -0.1,
-        "as_predicted": false
-      },
-      {
-        "from": "2025-08-25",
-        "to": "2025-08-25",
-        "days": 1,
-        "avg_move_pct": -1.2,
-        "as_predicted": false
-      },
-      {
-        "from": "2025-10-05",
-        "to": "2025-10-05",
-        "days": 1,
-        "avg_move_pct": -8.34,
-        "as_predicted": false
-      },
-      {
-        "from": "2026-08-18",
-        "to": "2026-08-18",
-        "days": 1,
-        "avg_move_pct": 20.21,
-        "as_predicted": true
-      },
-      {
-        "from": "2026-09-28",
-        "to": "2026-09-29",
-        "days": 2,
-        "avg_move_pct": 2.46,
-        "as_predicted": true
-      }
-    ],
-    "next": [
-      {
-        "from": "2027-08-10",
-        "to": "2027-08-10"
-      },
-      {
-        "from": "2027-09-24",
-        "to": "2027-09-25"
-      },
-      {
-        "from": "2027-10-17",
-        "to": "2027-10-18"
       }
     ]
   },
@@ -19806,224 +20054,6 @@
       }
     ],
     "next": []
-  },
-  {
-    "market": "bitcoin",
-    "factor": "t_strategy_venus_quintile_mercury",
-    "block": "strategy",
-    "horizon_days": 5,
-    "expects": "down",
-    "effect_pct": -2.209,
-    "occasions": 27,
-    "as_predicted": 15,
-    "as_predicted_since_split": 9,
-    "occasions_since_split": 13,
-    "paper_eligible": false,
-    "list": [
-      {
-        "from": "2014-10-19",
-        "to": "2014-10-20",
-        "days": 2,
-        "avg_move_pct": -8.65,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-04-12",
-        "to": "2015-04-12",
-        "days": 1,
-        "avg_move_pct": -5.62,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-11-30",
-        "to": "2015-12-01",
-        "days": 2,
-        "avg_move_pct": 5.17,
-        "as_predicted": false
-      },
-      {
-        "from": "2016-05-24",
-        "to": "2016-05-25",
-        "days": 2,
-        "avg_move_pct": 18.37,
-        "as_predicted": false
-      },
-      {
-        "from": "2016-09-19",
-        "to": "2016-09-19",
-        "days": 1,
-        "avg_move_pct": -1.08,
-        "as_predicted": true
-      },
-      {
-        "from": "2017-07-05",
-        "to": "2017-07-06",
-        "days": 2,
-        "avg_move_pct": -9.6,
-        "as_predicted": true
-      },
-      {
-        "from": "2017-11-03",
-        "to": "2017-11-03",
-        "days": 1,
-        "avg_move_pct": 3.5,
-        "as_predicted": false
-      },
-      {
-        "from": "2018-04-25",
-        "to": "2018-04-25",
-        "days": 1,
-        "avg_move_pct": 4.46,
-        "as_predicted": false
-      },
-      {
-        "from": "2018-09-02",
-        "to": "2018-09-03",
-        "days": 2,
-        "avg_move_pct": -12.66,
-        "as_predicted": true
-      },
-      {
-        "from": "2018-11-10",
-        "to": "2018-11-22",
-        "days": 13,
-        "avg_move_pct": -15.98,
-        "as_predicted": true
-      },
-      {
-        "from": "2019-06-09",
-        "to": "2019-06-10",
-        "days": 2,
-        "avg_move_pct": 11.78,
-        "as_predicted": false
-      },
-      {
-        "from": "2019-10-04",
-        "to": "2019-10-05",
-        "days": 2,
-        "avg_move_pct": 5.04,
-        "as_predicted": false
-      },
-      {
-        "from": "2020-04-04",
-        "to": "2020-04-05",
-        "days": 2,
-        "avg_move_pct": 3.71,
-        "as_predicted": false
-      },
-      {
-        "from": "2020-11-17",
-        "to": "2020-11-17",
-        "days": 1,
-        "avg_move_pct": 4.11,
-        "as_predicted": false
-      },
-      {
-        "from": "2021-05-09",
-        "to": "2021-05-10",
-        "days": 2,
-        "avg_move_pct": -15.32,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-09-06",
-        "to": "2021-09-06",
-        "days": 1,
-        "avg_move_pct": -14.12,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-06-23",
-        "to": "2022-06-24",
-        "days": 2,
-        "avg_move_pct": -4.56,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-10-19",
-        "to": "2022-10-19",
-        "days": 1,
-        "avg_move_pct": 1.08,
-        "as_predicted": false
-      },
-      {
-        "from": "2023-04-11",
-        "to": "2023-04-12",
-        "days": 2,
-        "avg_move_pct": -1.02,
-        "as_predicted": true
-      },
-      {
-        "from": "2023-11-30",
-        "to": "2023-11-30",
-        "days": 1,
-        "avg_move_pct": 16.89,
-        "as_predicted": false
-      },
-      {
-        "from": "2024-05-24",
-        "to": "2024-05-25",
-        "days": 2,
-        "avg_move_pct": -1.34,
-        "as_predicted": true
-      },
-      {
-        "from": "2024-09-18",
-        "to": "2024-09-19",
-        "days": 2,
-        "avg_move_pct": 2.44,
-        "as_predicted": false
-      },
-      {
-        "from": "2025-07-05",
-        "to": "2025-07-06",
-        "days": 2,
-        "avg_move_pct": 7.38,
-        "as_predicted": false
-      },
-      {
-        "from": "2025-11-02",
-        "to": "2025-11-03",
-        "days": 2,
-        "avg_move_pct": -5.29,
-        "as_predicted": true
-      },
-      {
-        "from": "2026-04-24",
-        "to": "2026-04-25",
-        "days": 2,
-        "avg_move_pct": -1.93,
-        "as_predicted": true
-      },
-      {
-        "from": "2026-09-02",
-        "to": "2026-09-04",
-        "days": 3,
-        "avg_move_pct": -0.97,
-        "as_predicted": true
-      },
-      {
-        "from": "2026-11-01",
-        "to": "2026-11-05",
-        "days": 5,
-        "avg_move_pct": -3.47,
-        "as_predicted": true
-      }
-    ],
-    "next": [
-      {
-        "from": "2026-11-24",
-        "to": "2026-11-26"
-      },
-      {
-        "from": "2027-06-09",
-        "to": "2027-06-09"
-      },
-      {
-        "from": "2027-10-03",
-        "to": "2027-10-04"
-      }
-    ]
   },
   {
     "market": "bitcoin",
@@ -20945,10 +20975,10 @@
     "horizon_days": 1,
     "expects": "down",
     "effect_pct": -0.303,
-    "occasions": 650,
-    "as_predicted": 350,
-    "as_predicted_since_split": 176,
-    "occasions_since_split": 314,
+    "occasions": 652,
+    "as_predicted": 351,
+    "as_predicted_since_split": 177,
+    "occasions_since_split": 316,
     "paper_eligible": false,
     "list": [
       {
@@ -25500,13 +25530,23 @@
         "days": 1,
         "avg_move_pct": -4.34,
         "as_predicted": true
+      },
+      {
+        "from": "2026-11-23",
+        "to": "2026-11-23",
+        "days": 1,
+        "avg_move_pct": -2.39,
+        "as_predicted": true
+      },
+      {
+        "from": "2026-11-25",
+        "to": "2026-11-25",
+        "days": 1,
+        "avg_move_pct": 0.19,
+        "as_predicted": false
       }
     ],
     "next": [
-      {
-        "from": "2026-11-25",
-        "to": "2026-11-25"
-      },
       {
         "from": "2026-12-06",
         "to": "2026-12-06"
@@ -25514,6 +25554,10 @@
       {
         "from": "2026-12-09",
         "to": "2026-12-09"
+      },
+      {
+        "from": "2026-12-20",
+        "to": "2026-12-20"
       }
     ]
   },
@@ -25814,7 +25858,7 @@
         "from": "2026-11-16",
         "to": "2026-11-20",
         "days": 5,
-        "avg_move_pct": -1.24,
+        "avg_move_pct": -1.31,
         "as_predicted": true
       }
     ],
@@ -25832,10 +25876,10 @@
     "horizon_days": 1,
     "expects": "up",
     "effect_pct": 2.978,
-    "occasions": 255,
+    "occasions": 256,
     "as_predicted": 136,
     "as_predicted_since_split": 35,
-    "occasions_since_split": 69,
+    "occasions_since_split": 70,
     "paper_eligible": false,
     "list": [
       {
@@ -27622,13 +27666,16 @@
         "days": 1,
         "avg_move_pct": 8.91,
         "as_predicted": true
+      },
+      {
+        "from": "2026-11-26",
+        "to": "2026-11-27",
+        "days": 2,
+        "avg_move_pct": -9.46,
+        "as_predicted": false
       }
     ],
     "next": [
-      {
-        "from": "2026-11-26",
-        "to": "2026-11-27"
-      },
       {
         "from": "2026-12-24",
         "to": "2026-12-25"
@@ -27636,6 +27683,10 @@
       {
         "from": "2027-01-20",
         "to": "2027-01-21"
+      },
+      {
+        "from": "2027-02-17",
+        "to": "2027-02-18"
       }
     ]
   },
@@ -32602,6 +32653,353 @@
     ]
   },
   {
+    "market": "vix",
+    "factor": "venus_tri_uranus",
+    "block": "sky",
+    "horizon_days": 5,
+    "expects": "up",
+    "effect_pct": 4.094,
+    "occasions": 46,
+    "as_predicted": 22,
+    "as_predicted_since_split": 8,
+    "occasions_since_split": 13,
+    "paper_eligible": false,
+    "list": [
+      {
+        "from": "2005-06-10",
+        "to": "2005-06-14",
+        "days": 3,
+        "avg_move_pct": -3.86,
+        "as_predicted": false
+      },
+      {
+        "from": "2005-09-16",
+        "to": "2005-09-20",
+        "days": 3,
+        "avg_move_pct": 7.96,
+        "as_predicted": true
+      },
+      {
+        "from": "2006-07-28",
+        "to": "2006-08-01",
+        "days": 3,
+        "avg_move_pct": 1.05,
+        "as_predicted": false
+      },
+      {
+        "from": "2006-10-31",
+        "to": "2006-11-03",
+        "days": 4,
+        "avg_move_pct": -3.4,
+        "as_predicted": false
+      },
+      {
+        "from": "2007-05-22",
+        "to": "2007-05-25",
+        "days": 4,
+        "avg_move_pct": -3.2,
+        "as_predicted": false
+      },
+      {
+        "from": "2007-12-17",
+        "to": "2007-12-20",
+        "days": 4,
+        "avg_move_pct": -11.87,
+        "as_predicted": false
+      },
+      {
+        "from": "2008-07-07",
+        "to": "2008-07-08",
+        "days": 2,
+        "avg_move_pct": 16.88,
+        "as_predicted": true
+      },
+      {
+        "from": "2008-10-08",
+        "to": "2008-10-10",
+        "days": 3,
+        "avg_move_pct": 8.9,
+        "as_predicted": true
+      },
+      {
+        "from": "2009-08-21",
+        "to": "2009-08-24",
+        "days": 2,
+        "avg_move_pct": 1.23,
+        "as_predicted": true
+      },
+      {
+        "from": "2009-11-24",
+        "to": "2009-11-27",
+        "days": 3,
+        "avg_move_pct": -0.42,
+        "as_predicted": false
+      },
+      {
+        "from": "2010-06-14",
+        "to": "2010-06-16",
+        "days": 3,
+        "avg_move_pct": -1.52,
+        "as_predicted": false
+      },
+      {
+        "from": "2011-01-03",
+        "to": "2011-01-07",
+        "days": 5,
+        "avg_move_pct": -4.68,
+        "as_predicted": false
+      },
+      {
+        "from": "2011-08-01",
+        "to": "2011-08-03",
+        "days": 3,
+        "avg_move_pct": 76.06,
+        "as_predicted": true
+      },
+      {
+        "from": "2011-11-01",
+        "to": "2011-11-04",
+        "days": 4,
+        "avg_move_pct": -0.84,
+        "as_predicted": false
+      },
+      {
+        "from": "2012-09-11",
+        "to": "2012-09-14",
+        "days": 4,
+        "avg_move_pct": -7.31,
+        "as_predicted": false
+      },
+      {
+        "from": "2012-12-17",
+        "to": "2012-12-21",
+        "days": 5,
+        "avg_move_pct": 15.21,
+        "as_predicted": true
+      },
+      {
+        "from": "2013-07-08",
+        "to": "2013-07-10",
+        "days": 3,
+        "avg_move_pct": -3.08,
+        "as_predicted": false
+      },
+      {
+        "from": "2013-10-14",
+        "to": "2013-10-18",
+        "days": 5,
+        "avg_move_pct": -11.43,
+        "as_predicted": false
+      },
+      {
+        "from": "2014-08-25",
+        "to": "2014-08-27",
+        "days": 3,
+        "avg_move_pct": 6.09,
+        "as_predicted": true
+      },
+      {
+        "from": "2014-11-25",
+        "to": "2014-11-28",
+        "days": 3,
+        "avg_move_pct": -2.06,
+        "as_predicted": false
+      },
+      {
+        "from": "2015-06-25",
+        "to": "2015-07-02",
+        "days": 6,
+        "avg_move_pct": 9.79,
+        "as_predicted": true
+      },
+      {
+        "from": "2015-08-17",
+        "to": "2015-08-25",
+        "days": 7,
+        "avg_move_pct": 65.6,
+        "as_predicted": true
+      },
+      {
+        "from": "2015-09-17",
+        "to": "2015-09-25",
+        "days": 7,
+        "avg_move_pct": 9.89,
+        "as_predicted": true
+      },
+      {
+        "from": "2016-01-11",
+        "to": "2016-01-14",
+        "days": 4,
+        "avg_move_pct": 7.27,
+        "as_predicted": true
+      },
+      {
+        "from": "2016-08-01",
+        "to": "2016-08-03",
+        "days": 3,
+        "avg_move_pct": -8.88,
+        "as_predicted": false
+      },
+      {
+        "from": "2016-11-03",
+        "to": "2016-11-07",
+        "days": 3,
+        "avg_move_pct": -30.97,
+        "as_predicted": false
+      },
+      {
+        "from": "2017-09-18",
+        "to": "2017-09-20",
+        "days": 3,
+        "avg_move_pct": 0.47,
+        "as_predicted": false
+      },
+      {
+        "from": "2017-12-19",
+        "to": "2017-12-22",
+        "days": 4,
+        "avg_move_pct": 5.64,
+        "as_predicted": true
+      },
+      {
+        "from": "2018-07-09",
+        "to": "2018-07-13",
+        "days": 5,
+        "avg_move_pct": -1.36,
+        "as_predicted": false
+      },
+      {
+        "from": "2019-01-31",
+        "to": "2019-02-05",
+        "days": 4,
+        "avg_move_pct": -0.8,
+        "as_predicted": false
+      },
+      {
+        "from": "2019-08-26",
+        "to": "2019-08-28",
+        "days": 3,
+        "avg_move_pct": -9.61,
+        "as_predicted": false
+      },
+      {
+        "from": "2019-11-26",
+        "to": "2019-11-29",
+        "days": 3,
+        "avg_move_pct": 19.92,
+        "as_predicted": true
+      },
+      {
+        "from": "2020-10-09",
+        "to": "2020-10-12",
+        "days": 2,
+        "avg_move_pct": 13.02,
+        "as_predicted": true
+      },
+      {
+        "from": "2021-01-12",
+        "to": "2021-01-15",
+        "days": 4,
+        "avg_move_pct": -5.5,
+        "as_predicted": false
+      },
+      {
+        "from": "2021-08-02",
+        "to": "2021-08-05",
+        "days": 4,
+        "avg_move_pct": -10.2,
+        "as_predicted": false
+      },
+      {
+        "from": "2021-11-16",
+        "to": "2021-11-22",
+        "days": 5,
+        "avg_move_pct": 31.94,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-01-18",
+        "to": "2022-02-10",
+        "days": 18,
+        "avg_move_pct": 2.85,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-09-19",
+        "to": "2022-09-22",
+        "days": 4,
+        "avg_move_pct": 17.38,
+        "as_predicted": true
+      },
+      {
+        "from": "2022-12-20",
+        "to": "2022-12-23",
+        "days": 4,
+        "avg_move_pct": 4.57,
+        "as_predicted": true
+      },
+      {
+        "from": "2023-10-30",
+        "to": "2023-11-02",
+        "days": 4,
+        "avg_move_pct": -14.92,
+        "as_predicted": false
+      },
+      {
+        "from": "2024-02-05",
+        "to": "2024-02-09",
+        "days": 5,
+        "avg_move_pct": 11.0,
+        "as_predicted": true
+      },
+      {
+        "from": "2024-08-26",
+        "to": "2024-08-29",
+        "days": 4,
+        "avg_move_pct": 31.44,
+        "as_predicted": true
+      },
+      {
+        "from": "2024-12-02",
+        "to": "2024-12-04",
+        "days": 3,
+        "avg_move_pct": 4.65,
+        "as_predicted": true
+      },
+      {
+        "from": "2025-10-13",
+        "to": "2025-10-16",
+        "days": 4,
+        "avg_move_pct": -14.97,
+        "as_predicted": false
+      },
+      {
+        "from": "2026-01-13",
+        "to": "2026-01-16",
+        "days": 4,
+        "avg_move_pct": 0.63,
+        "as_predicted": false
+      },
+      {
+        "from": "2026-08-10",
+        "to": "2026-08-14",
+        "days": 5,
+        "avg_move_pct": 3.97,
+        "as_predicted": true
+      }
+    ],
+    "next": [
+      {
+        "from": "2027-02-28",
+        "to": "2027-03-04"
+      },
+      {
+        "from": "2027-09-20",
+        "to": "2027-09-23"
+      }
+    ]
+  },
+  {
     "market": "ethereum",
     "factor": "venus_sq_neptune",
     "block": "sky",
@@ -32756,6 +33154,10 @@
       {
         "from": "2027-07-06",
         "to": "2027-07-10"
+      },
+      {
+        "from": "2027-11-26",
+        "to": "2027-11-30"
       }
     ]
   },
@@ -33054,9 +33456,9 @@
       },
       {
         "from": "2026-11-16",
-        "to": "2026-11-16",
-        "days": 1,
-        "avg_move_pct": -6.14,
+        "to": "2026-11-20",
+        "days": 5,
+        "avg_move_pct": -2.52,
         "as_predicted": true
       }
     ],
@@ -33064,353 +33466,6 @@
       {
         "from": "2027-05-05",
         "to": "2027-05-11"
-      }
-    ]
-  },
-  {
-    "market": "vix",
-    "factor": "venus_tri_uranus",
-    "block": "sky",
-    "horizon_days": 5,
-    "expects": "up",
-    "effect_pct": 4.094,
-    "occasions": 46,
-    "as_predicted": 21,
-    "as_predicted_since_split": 8,
-    "occasions_since_split": 13,
-    "paper_eligible": false,
-    "list": [
-      {
-        "from": "2005-06-10",
-        "to": "2005-06-14",
-        "days": 3,
-        "avg_move_pct": -3.86,
-        "as_predicted": false
-      },
-      {
-        "from": "2005-09-16",
-        "to": "2005-09-20",
-        "days": 3,
-        "avg_move_pct": 7.96,
-        "as_predicted": true
-      },
-      {
-        "from": "2006-07-28",
-        "to": "2006-08-01",
-        "days": 3,
-        "avg_move_pct": 1.05,
-        "as_predicted": false
-      },
-      {
-        "from": "2006-10-31",
-        "to": "2006-11-03",
-        "days": 4,
-        "avg_move_pct": -3.4,
-        "as_predicted": false
-      },
-      {
-        "from": "2007-05-22",
-        "to": "2007-05-25",
-        "days": 4,
-        "avg_move_pct": -3.2,
-        "as_predicted": false
-      },
-      {
-        "from": "2007-12-17",
-        "to": "2007-12-20",
-        "days": 4,
-        "avg_move_pct": -11.87,
-        "as_predicted": false
-      },
-      {
-        "from": "2008-07-07",
-        "to": "2008-07-08",
-        "days": 2,
-        "avg_move_pct": 16.88,
-        "as_predicted": true
-      },
-      {
-        "from": "2008-10-08",
-        "to": "2008-10-10",
-        "days": 3,
-        "avg_move_pct": 8.9,
-        "as_predicted": true
-      },
-      {
-        "from": "2009-08-21",
-        "to": "2009-08-24",
-        "days": 2,
-        "avg_move_pct": 1.23,
-        "as_predicted": false
-      },
-      {
-        "from": "2009-11-24",
-        "to": "2009-11-27",
-        "days": 3,
-        "avg_move_pct": -0.42,
-        "as_predicted": false
-      },
-      {
-        "from": "2010-06-14",
-        "to": "2010-06-16",
-        "days": 3,
-        "avg_move_pct": -1.52,
-        "as_predicted": false
-      },
-      {
-        "from": "2011-01-03",
-        "to": "2011-01-07",
-        "days": 5,
-        "avg_move_pct": -4.68,
-        "as_predicted": false
-      },
-      {
-        "from": "2011-08-01",
-        "to": "2011-08-03",
-        "days": 3,
-        "avg_move_pct": 76.06,
-        "as_predicted": true
-      },
-      {
-        "from": "2011-11-01",
-        "to": "2011-11-04",
-        "days": 4,
-        "avg_move_pct": -0.84,
-        "as_predicted": false
-      },
-      {
-        "from": "2012-09-11",
-        "to": "2012-09-14",
-        "days": 4,
-        "avg_move_pct": -7.31,
-        "as_predicted": false
-      },
-      {
-        "from": "2012-12-17",
-        "to": "2012-12-21",
-        "days": 5,
-        "avg_move_pct": 15.21,
-        "as_predicted": true
-      },
-      {
-        "from": "2013-07-08",
-        "to": "2013-07-10",
-        "days": 3,
-        "avg_move_pct": -3.08,
-        "as_predicted": false
-      },
-      {
-        "from": "2013-10-14",
-        "to": "2013-10-18",
-        "days": 5,
-        "avg_move_pct": -11.43,
-        "as_predicted": false
-      },
-      {
-        "from": "2014-08-25",
-        "to": "2014-08-27",
-        "days": 3,
-        "avg_move_pct": 6.09,
-        "as_predicted": true
-      },
-      {
-        "from": "2014-11-25",
-        "to": "2014-11-28",
-        "days": 3,
-        "avg_move_pct": -2.06,
-        "as_predicted": false
-      },
-      {
-        "from": "2015-06-25",
-        "to": "2015-07-02",
-        "days": 6,
-        "avg_move_pct": 9.79,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-08-17",
-        "to": "2015-08-25",
-        "days": 7,
-        "avg_move_pct": 65.6,
-        "as_predicted": true
-      },
-      {
-        "from": "2015-09-17",
-        "to": "2015-09-25",
-        "days": 7,
-        "avg_move_pct": 9.89,
-        "as_predicted": true
-      },
-      {
-        "from": "2016-01-11",
-        "to": "2016-01-14",
-        "days": 4,
-        "avg_move_pct": 7.27,
-        "as_predicted": true
-      },
-      {
-        "from": "2016-08-01",
-        "to": "2016-08-03",
-        "days": 3,
-        "avg_move_pct": -8.88,
-        "as_predicted": false
-      },
-      {
-        "from": "2016-11-03",
-        "to": "2016-11-07",
-        "days": 3,
-        "avg_move_pct": -30.97,
-        "as_predicted": false
-      },
-      {
-        "from": "2017-09-18",
-        "to": "2017-09-20",
-        "days": 3,
-        "avg_move_pct": 0.47,
-        "as_predicted": false
-      },
-      {
-        "from": "2017-12-19",
-        "to": "2017-12-22",
-        "days": 4,
-        "avg_move_pct": 5.64,
-        "as_predicted": true
-      },
-      {
-        "from": "2018-07-09",
-        "to": "2018-07-13",
-        "days": 5,
-        "avg_move_pct": -1.36,
-        "as_predicted": false
-      },
-      {
-        "from": "2019-01-31",
-        "to": "2019-02-05",
-        "days": 4,
-        "avg_move_pct": -0.8,
-        "as_predicted": false
-      },
-      {
-        "from": "2019-08-26",
-        "to": "2019-08-28",
-        "days": 3,
-        "avg_move_pct": -9.61,
-        "as_predicted": false
-      },
-      {
-        "from": "2019-11-26",
-        "to": "2019-11-29",
-        "days": 3,
-        "avg_move_pct": 19.92,
-        "as_predicted": true
-      },
-      {
-        "from": "2020-10-09",
-        "to": "2020-10-12",
-        "days": 2,
-        "avg_move_pct": 13.02,
-        "as_predicted": true
-      },
-      {
-        "from": "2021-01-12",
-        "to": "2021-01-15",
-        "days": 4,
-        "avg_move_pct": -5.5,
-        "as_predicted": false
-      },
-      {
-        "from": "2021-08-02",
-        "to": "2021-08-05",
-        "days": 4,
-        "avg_move_pct": -10.2,
-        "as_predicted": false
-      },
-      {
-        "from": "2021-11-16",
-        "to": "2021-11-22",
-        "days": 5,
-        "avg_move_pct": 31.94,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-01-18",
-        "to": "2022-02-10",
-        "days": 18,
-        "avg_move_pct": 2.85,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-09-19",
-        "to": "2022-09-22",
-        "days": 4,
-        "avg_move_pct": 17.38,
-        "as_predicted": true
-      },
-      {
-        "from": "2022-12-20",
-        "to": "2022-12-23",
-        "days": 4,
-        "avg_move_pct": 4.57,
-        "as_predicted": true
-      },
-      {
-        "from": "2023-10-30",
-        "to": "2023-11-02",
-        "days": 4,
-        "avg_move_pct": -14.92,
-        "as_predicted": false
-      },
-      {
-        "from": "2024-02-05",
-        "to": "2024-02-09",
-        "days": 5,
-        "avg_move_pct": 11.0,
-        "as_predicted": true
-      },
-      {
-        "from": "2024-08-26",
-        "to": "2024-08-29",
-        "days": 4,
-        "avg_move_pct": 31.44,
-        "as_predicted": true
-      },
-      {
-        "from": "2024-12-02",
-        "to": "2024-12-04",
-        "days": 3,
-        "avg_move_pct": 4.65,
-        "as_predicted": true
-      },
-      {
-        "from": "2025-10-13",
-        "to": "2025-10-16",
-        "days": 4,
-        "avg_move_pct": -14.97,
-        "as_predicted": false
-      },
-      {
-        "from": "2026-01-13",
-        "to": "2026-01-16",
-        "days": 4,
-        "avg_move_pct": 0.63,
-        "as_predicted": false
-      },
-      {
-        "from": "2026-08-10",
-        "to": "2026-08-14",
-        "days": 5,
-        "avg_move_pct": 3.97,
-        "as_predicted": true
-      }
-    ],
-    "next": [
-      {
-        "from": "2027-02-28",
-        "to": "2027-03-04"
-      },
-      {
-        "from": "2027-09-20",
-        "to": "2027-09-23"
       }
     ]
   },
