@@ -214,7 +214,13 @@
    "entry_date": "2026-11-24",
    "entry_price": 3628.10009765625,
    "stake": 100.0,
-   "opened_at": "2026-11-24T00:16:41+00:00"
+   "opened_at": "2026-11-24T00:16:41+00:00",
+   "exit_date": "2026-12-03",
+   "exit_price": 3668.0,
+   "move_pct": 1.1,
+   "pnl": 1.1,
+   "right": true,
+   "closed_at": "2026-12-03T00:15:09+00:00"
   },
   {
    "market": "vix",
@@ -249,13 +255,55 @@
    "entry_price": 26.360000610351562,
    "stake": 100.0,
    "opened_at": "2026-11-26T00:15:17+00:00"
+  },
+  {
+   "market": "bitcoin",
+   "alpaca_symbol": "BTC/USD",
+   "factor": "t_musk_elon_mercury_binovile_moon",
+   "horizon_days": 5,
+   "side": "short",
+   "from": "2026-12-05",
+   "to": "2026-12-05",
+   "record_at_entry": "24 of 28",
+   "entry_date": "2026-12-05",
+   "entry_price": 44686.9609375,
+   "stake": 100.0,
+   "opened_at": "2026-12-05T00:15:11+00:00"
+  },
+  {
+   "market": "bitcoin",
+   "alpaca_symbol": "BTC/USD",
+   "factor": "t_musk_elon_mercury_sesq_mercury",
+   "horizon_days": 1,
+   "side": "short",
+   "from": "2026-12-05",
+   "to": "2026-12-05",
+   "record_at_entry": "22 of 29",
+   "entry_date": "2026-12-05",
+   "entry_price": 44686.9609375,
+   "stake": 100.0,
+   "opened_at": "2026-12-05T00:15:11+00:00"
+  },
+  {
+   "market": "vix",
+   "alpaca_symbol": "VIXY",
+   "factor": "t_federal_reserve_mars_tri_sun",
+   "horizon_days": 5,
+   "side": "short",
+   "from": "2026-12-02",
+   "to": "2026-12-04",
+   "record_at_entry": "18 of 24",
+   "entry_date": "2026-12-02",
+   "entry_price": 18.3799991607666,
+   "stake": 100.0,
+   "opened_at": "2026-12-05T00:15:11+00:00"
   }
  ],
  "summary": {
-  "open": 2,
-  "closed": 11,
-  "right": 5,
-  "pnl": -45.65,
-  "as_of": "2026-12-02"
+  "open": 4,
+  "closed": 12,
+  "right": 6,
+  "pnl": -44.55,
+  "as_of": "2026-12-05"
  }
 }
