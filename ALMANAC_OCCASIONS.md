@@ -5,7 +5,7 @@ happened, and whether the market went the way the pattern says. Days inside one 
 move together, so the occurrence is the honest unit. Then the dates each one comes round
 again, written down before they happen.
 
-Written 2026-12-02 by `almanac.py --occasions`. The paper book rule is registered in
+Written 2026-12-10 by `almanac.py --occasions`. The paper book rule is registered in
 `registry/2026-10-12-family-2-occasions.md`: at least 7 occurrences, 70% as expected, half of
 those since 2021. Patterns meeting it are marked.
 
@@ -18,8 +18,7 @@ those since 2021. Patterns meeting it are marked.
 | bitcoin | t bitcoin jupiter tri uranus | down 5d | 6 | 6 (100%) | 3 of 3 | no | not within a year |
 | ethereum | t coinbase jupiter tri neptune | down 5d | 5 | 5 (100%) | 3 of 3 | no | not within a year |
 | sp500 | t dalio ray jupiter tri venus | down 5d | 8 | 7 (88%) | 2 of 2 | yes | not within a year |
-| bitcoin | t musk elon mercury binovile moon | down 5d | 28 | 24 (86%) | 13 of 14 | yes | 2026-12-05 |
-| bitcoin | t strategy mars sext uranus | down 5d | 14 | 12 (86%) | 6 of 7 | yes | not within a year |
+| bitcoin | t musk elon mercury binovile moon | down 5d | 28 | 24 (86%) | 13 of 14 | yes | 2027-05-19 |
 | bitcoin | t strategy mars sext neptune | up 5d | 14 | 12 (86%) | 5 of 7 | yes | not within a year |
 | bitcoin | venus in leo | down 5d | 13 | 11 (85%) | 6 of 6 | yes | 2027-07-28 |
 | bitcoin | t bitcoin mars sext sun | down 1d | 13 | 11 (85%) | 5 of 6 | yes | 2027-09-19 |
@@ -30,21 +29,22 @@ those since 2021. Patterns meeting it are marked.
 | bitcoin | t strategy mars binovile mars | down 5d | 16 | 13 (81%) | 6 of 7 | yes | not within a year |
 | bitcoin | t strategy jupiter sext sun | up 5d | 5 | 4 (80%) | 2 of 2 | no | not within a year |
 | bitcoin | t strategy jupiter semisext pluto | up 5d | 5 | 4 (80%) | 2 of 2 | no | not within a year |
+| bitcoin | t strategy mars sext uranus | down 5d | 14 | 11 (79%) | 5 of 7 | yes | not within a year |
 | sp500 | sun in cancer | up 5d | 22 | 17 (77%) | 4 of 6 | yes | 2027-06-22 |
+| gold | sun opp uranus | up 5d | 22 | 17 (77%) | 6 of 6 | yes | 2027-11-28 |
 | gold | t federal reserve mercury conj jupiter | up 5d | 26 | 20 (77%) | 5 of 8 | yes | 2027-01-08 |
 | bitcoin | mars tri uranus | down 5d | 13 | 10 (77%) | 5 of 6 | yes | 2027-07-25 |
 | gold | t federal reserve mars sq mercury | down 5d | 25 | 19 (76%) | 3 of 6 | yes | 2027-06-11 |
 | gold | t federal reserve mars sq saturn | down 5d | 25 | 19 (76%) | 3 of 6 | yes | 2027-06-10 |
 | vix | t federal reserve mars sext pluto | down 5d | 25 | 19 (76%) | 8 of 8 | yes | 2027-02-16 |
-| bitcoin | t musk elon mercury sesq mercury | down 1d | 29 | 22 (76%) | 11 of 13 | yes | 2026-12-05 |
-| vix | t federal reserve mars tri sun | down 5d | 24 | 18 (75%) | 7 of 8 | yes | 2026-12-02 |
+| vix | t federal reserve mars tri sun | down 5d | 24 | 18 (75%) | 7 of 8 | yes | 2027-02-13 |
 | vix | mars sext jupiter | down 5d | 20 | 15 (75%) | 4 of 5 | yes | 2027-09-13 |
 | bitcoin | sun conj pluto | down 5d | 12 | 9 (75%) | 5 of 6 | yes | 2027-01-22 |
 | sp500 | t dalio ray jupiter sesq sun | up 5d | 8 | 6 (75%) | 2 of 3 | yes | not within a year |
 | sp500 | t buffett warren jupiter biseptile jupiter | up 5d | 8 | 6 (75%) | 2 of 3 | yes | not within a year |
 | gold | t federal reserve jupiter quintile jupiter | down 5d | 8 | 6 (75%) | 3 of 3 | yes | not within a year |
 | gold | t federal reserve mars tri pluto | up 5d | 23 | 17 (74%) | 4 of 6 | yes | 2027-08-30 |
-| gold | sun opp uranus | up 5d | 22 | 16 (73%) | 5 of 6 | yes | 2027-11-28 |
+| bitcoin | t musk elon mercury sesq mercury | down 1d | 30 | 22 (73%) | 11 of 14 | yes | 2027-01-31 |
 | gold | sun in capricorn | up 5d | 22 | 16 (73%) | 4 of 5 | yes | 2026-12-22 |
 | vix | sun in scorpio | down 5d | 22 | 16 (73%) | 3 of 6 | yes | 2027-10-24 |
 | bitcoin | venus opp jupiter | up 1d | 11 | 8 (73%) | 3 of 5 | yes | 2027-03-14 |
@@ -58,19 +58,19 @@ those since 2021. Patterns meeting it are marked.
 | ethereum | t buterin vitalik venus tri venus | up 5d | 20 | 14 (70%) | 7 of 12 | yes | 2027-06-19 |
 | sp500 | t fink larry jupiter biquintile pluto | down 5d | 10 | 7 (70%) | 2 of 2 | yes | not within a year |
 | sp500 | t sp500 venus tri saturn | up 5d | 49 | 34 (69%) | 10 of 14 | no | 2027-01-30 |
-| bitcoin | venus sq pluto | up 5d | 26 | 18 (69%) | 8 of 13 | no | 2026-12-05 |
+| bitcoin | venus sq pluto | up 5d | 26 | 18 (69%) | 8 of 13 | no | 2026-12-10 |
 | ethereum | t coinbase mercury sext venus | down 5d | 19 | 13 (68%) | 9 of 12 | no | 2027-01-30 |
-| vix | sun tri saturn | down 5d | 42 | 28 (67%) | 8 of 11 | no | 2026-12-02 |
 | bitcoin | t coinbase mercury sq venus | down 5d | 30 | 20 (67%) | 11 of 14 | no | 2027-01-12 |
 | vix | t federal reserve mars sext jupiter | down 5d | 24 | 16 (67%) | 4 of 6 | no | 2027-10-04 |
 | ethereum | venus tri neptune | up 5d | 18 | 12 (67%) | 6 of 11 | no | 2027-01-06 |
 | bitcoin | t federal reserve mars sq mars | up 5d | 15 | 10 (67%) | 5 of 6 | no | 2027-08-14 |
 | bitcoin | t strategy jupiter biseptile saturn | up 5d | 6 | 4 (67%) | 2 of 3 | no | not within a year |
 | sp500 | t trump donald venus semisext venus | up 5d | 38 | 25 (66%) | 8 of 11 | no | 2027-06-29 |
+| vix | sun tri saturn | down 5d | 43 | 28 (65%) | 8 of 12 | no | 2027-08-18 |
 | ethereum | venus sext neptune | up 5d | 20 | 13 (65%) | 10 of 14 | no | 2027-03-01 |
 | ethereum | t ethereum venus sext mercury | up 5d | 20 | 13 (65%) | 6 of 12 | no | 2027-06-19 |
 | sp500 | mercury sext uranus | up 5d | 54 | 35 (65%) | 11 of 13 | no | 2027-04-09 |
-| sp500 | t dalio ray mercury sesq mars | up 5d | 45 | 29 (64%) | 8 of 13 | no | 2026-12-03 |
+| sp500 | t dalio ray mercury sesq mars | up 5d | 45 | 29 (64%) | 8 of 13 | no | 2027-01-28 |
 | gold | t federal reserve mars quincunx sun | down 5d | 28 | 18 (64%) | 7 of 10 | no | not within a year |
 | bitcoin | t bitcoin mercury opp neptune | down 5d | 14 | 9 (64%) | 3 of 7 | no | 2027-08-12 |
 | gold | t federal reserve mars opp sun | up 5d | 14 | 9 (64%) | 3 of 4 | no | not within a year |
@@ -84,6 +84,7 @@ those since 2021. Patterns meeting it are marked.
 | sp500 | venus in gemini | up 5d | 22 | 14 (64%) | 5 of 6 | no | 2027-06-09 |
 | vix | mars tri jupiter | up 5d | 22 | 14 (64%) | 6 of 6 | no | not within a year |
 | bitcoin | t musk elon mercury sq mc | down 5d | 30 | 19 (63%) | 10 of 14 | no | 2027-01-11 |
+| gold | t federal reserve mercury sesq uranus | down 5d | 40 | 25 (62%) | 7 of 13 | no | 2027-05-20 |
 | sp500 | t dalio ray mercury tri neptune | down 5d | 45 | 28 (62%) | 6 of 10 | no | 2027-01-20 |
 | bitcoin | t federal reserve mars tri saturn | up 5d | 13 | 8 (62%) | 3 of 6 | no | 2027-08-04 |
 | bitcoin | t federal reserve mars sext mercury | up 5d | 13 | 8 (62%) | 3 of 6 | no | 2027-08-04 |
@@ -93,8 +94,6 @@ those since 2021. Patterns meeting it are marked.
 | gold | t federal reserve sun sext neptune | down 5d | 44 | 27 (61%) | 7 of 12 | no | 2027-05-17 |
 | sp500 | t fink larry mercury sext jupiter | up 5d | 49 | 30 (61%) | 10 of 12 | no | 2027-03-30 |
 | sp500 | t trump donald venus sq saturn | up 5d | 45 | 27 (60%) | 8 of 12 | no | 2027-05-08 |
-| gold | t federal reserve mercury sesq uranus | down 5d | 40 | 24 (60%) | 7 of 13 | no | 2027-05-20 |
-| bitcoin | t coinbase mercury tri neptune | up 5d | 30 | 18 (60%) | 8 of 15 | no | 2027-07-28 |
 | bitcoin | t musk elon mars sext neptune | down 5d | 15 | 9 (60%) | 4 of 6 | no | 2027-07-13 |
 | bitcoin | t coinbase jupiter sq saturn | up 5d | 5 | 3 (60%) | 2 of 3 | no | not within a year |
 | gold | t federal reserve venus sext saturn | down 5d | 47 | 28 (60%) | 7 of 13 | no | 2027-04-30 |
@@ -105,10 +104,10 @@ those since 2021. Patterns meeting it are marked.
 | bitcoin | t strategy venus sext mercury | up 5d | 27 | 16 (59%) | 6 of 12 | no | 2027-06-18 |
 | sp500 | t dalio ray sun sq mercury | up 5d | 44 | 26 (59%) | 8 of 12 | no | 2027-05-18 |
 | gold | t federal reserve mercury semisq jupiter | down 5d | 44 | 26 (59%) | 7 of 13 | no | 2026-12-11 |
-| ethereum | sun tri saturn | up 5d | 17 | 10 (59%) | 5 of 11 | no | 2026-12-02 |
 | sp500 | t federal reserve venus sq jupiter | up 5d | 46 | 27 (59%) | 8 of 13 | no | 2027-05-08 |
 | sp500 | t federal reserve venus sq uranus | down 5d | 48 | 28 (58%) | 8 of 12 | no | 2026-12-10 |
 | gold | t federal reserve venus tri mercury | down 5d | 48 | 28 (58%) | 7 of 13 | no | 2027-04-30 |
+| bitcoin | t coinbase mercury tri neptune | up 5d | 31 | 18 (58%) | 8 of 16 | no | 2027-07-28 |
 | ethereum | venus sext saturn | up 5d | 19 | 11 (58%) | 7 of 11 | no | 2027-03-11 |
 | gold | t federal reserve mars semisext pluto | down 5d | 26 | 15 (58%) | 6 of 9 | no | not within a year |
 | sp500 | t dimon jamie venus sq mars | down 5d | 49 | 28 (57%) | 6 of 13 | no | 2027-04-26 |
@@ -117,19 +116,20 @@ those since 2021. Patterns meeting it are marked.
 | oil | sun sq pluto | down 5d | 44 | 25 (57%) | 9 of 12 | no | 2027-04-25 |
 | bitcoin | t strategy mercury sq saturn | up 5d | 32 | 18 (56%) | 7 of 14 | no | 2027-04-23 |
 | sp500 | t trump donald mars sq jupiter | down 5d | 25 | 14 (56%) | 4 of 8 | no | not within a year |
+| ethereum | sun tri saturn | up 5d | 18 | 10 (56%) | 5 of 12 | no | 2027-08-18 |
+| bitcoin | t trump donald mercury sext jupiter | up 5d | 31 | 17 (55%) | 8 of 14 | no | 2026-12-16 |
 | bitcoin | t trump donald mercury sq saturn | up 5d | 31 | 17 (55%) | 8 of 15 | no | 2027-04-21 |
 | bitcoin | t trump donald mercury sq venus | up 5d | 31 | 17 (55%) | 7 of 14 | no | 2027-04-22 |
 | bitcoin | t trump donald mercury triseptile venus | up 5d | 31 | 17 (55%) | 8 of 15 | no | 2026-12-25 |
 | sp500 | sun in pisces | down 5d | 22 | 12 (55%) | 4 of 6 | no | 2027-02-19 |
-| bitcoin | t musk elon moon quintile moon | down 1d | 652 | 351 (54%) | 177 of 316 | no | 2026-12-06 |
+| bitcoin | t musk elon moon quintile moon | down 1d | 653 | 351 (54%) | 177 of 317 | no | 2026-12-20 |
 | oil | sun sq jupiter | down 1d | 41 | 22 (54%) | 6 of 11 | no | 2027-05-05 |
 | vix | moon in cancer | up 1d | 256 | 136 (53%) | 35 of 70 | no | 2026-12-24 |
 | sp500 | t dalio ray venus sq mars | down 5d | 49 | 26 (53%) | 8 of 13 | no | 2027-04-28 |
 | sp500 | t trump donald venus sq mercury | down 5d | 49 | 26 (53%) | 5 of 13 | no | 2027-04-26 |
 | sp500 | mercury sext venus | down 5d | 49 | 26 (53%) | 7 of 14 | no | 2027-01-19 |
 | sp500 | mercury conj venus | down 5d | 52 | 27 (52%) | 10 of 17 | no | 2027-06-29 |
-| bitcoin | t trump donald mercury sext jupiter | up 5d | 31 | 16 (52%) | 8 of 14 | no | 2026-12-16 |
-| sp500 | moon new moon | down 5d | 270 | 136 (50%) | 36 of 73 | no | 2026-12-09 |
+| sp500 | moon new moon | down 5d | 270 | 136 (50%) | 36 of 73 | no | 2026-12-10 |
 | sp500 | t buffett warren mercury triseptile sun | down 5d | 46 | 23 (50%) | 7 of 14 | no | 2027-01-19 |
 | sp500 | t trump donald mercury tri neptune | down 5d | 44 | 22 (50%) | 8 of 14 | no | 2027-01-16 |
 | sp500 | mercury in aquarius | down 5d | 28 | 14 (50%) | 4 of 7 | no | 2027-01-13 |
@@ -147,27 +147,21 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 
 | from | to | market | factor | expects | record |
 |---|---|---|---|---|---|
-| 2026-12-02 | 2026-12-04 | vix | t federal reserve mars tri sun | down over 5d | 18 of 24 |
-| 2026-12-02 | 2026-12-02 | vix | sun tri saturn | down over 5d | 28 of 42 |
-| 2026-12-02 | 2026-12-02 | ethereum | sun tri saturn | up over 5d | 10 of 17 |
-| 2026-12-03 | 2026-12-03 | sp500 | t dalio ray mercury sesq mars | up over 5d | 29 of 45 |
-| 2026-12-05 | 2026-12-05 | bitcoin | t musk elon mercury binovile moon | down over 5d | 24 of 28 |
-| 2026-12-05 | 2026-12-05 | bitcoin | t musk elon mercury sesq mercury | down over 1d | 22 of 29 |
-| 2026-12-05 | 2026-12-13 | bitcoin | venus sq pluto | up over 5d | 18 of 26 |
-| 2026-12-06 | 2026-12-06 | bitcoin | t musk elon moon quintile moon | down over 1d | 351 of 652 |
-| 2026-12-09 | 2026-12-09 | bitcoin | t musk elon moon quintile moon | down over 1d | 351 of 652 |
-| 2026-12-09 | 2026-12-12 | sp500 | moon new moon | down over 5d | 136 of 270 |
+| 2026-12-10 | 2026-12-13 | bitcoin | venus sq pluto | up over 5d | 18 of 26 |
 | 2026-12-10 | 2026-12-14 | sp500 | t federal reserve venus sq uranus | down over 5d | 28 of 48 |
+| 2026-12-10 | 2026-12-12 | sp500 | moon new moon | down over 5d | 136 of 270 |
 | 2026-12-11 | 2026-12-11 | gold | t federal reserve mercury semisq jupiter | down over 5d | 26 of 44 |
-| 2026-12-16 | 2026-12-18 | bitcoin | t trump donald mercury sext jupiter | up over 5d | 16 of 31 |
+| 2026-12-16 | 2026-12-18 | bitcoin | t trump donald mercury sext jupiter | up over 5d | 17 of 31 |
 | 2026-12-19 | 2026-12-19 | bitcoin | t trump donald mercury triseptile mc | up over 5d | 21 of 33 |
-| 2026-12-20 | 2026-12-20 | bitcoin | t musk elon moon quintile moon | down over 1d | 351 of 652 |
+| 2026-12-20 | 2026-12-20 | bitcoin | t musk elon moon quintile moon | down over 1d | 351 of 653 |
 | 2026-12-22 | 2027-01-19 | gold | sun in capricorn | up over 5d | 16 of 22 |
+| 2026-12-23 | 2026-12-23 | bitcoin | t musk elon moon quintile moon | down over 1d | 351 of 653 |
 | 2026-12-24 | 2026-12-25 | vix | moon in cancer | up over 1d | 136 of 256 |
 | 2026-12-25 | 2026-12-25 | bitcoin | t musk elon mercury binovile uranus | up over 5d | 16 of 28 |
 | 2026-12-25 | 2026-12-25 | bitcoin | t trump donald mercury triseptile venus | up over 5d | 17 of 31 |
 | 2026-12-26 | 2027-01-12 | gold | mercury in capricorn | up over 5d | 20 of 28 |
 | 2026-12-26 | 2026-12-29 | bitcoin | t federal reserve venus tri mars | up over 5d | 12 of 24 |
+| 2027-01-02 | 2027-01-02 | bitcoin | t musk elon moon quintile moon | down over 1d | 351 of 653 |
 | 2027-01-06 | 2027-01-11 | ethereum | venus tri neptune | up over 5d | 12 of 18 |
 | 2027-01-08 | 2027-01-09 | gold | t federal reserve mercury conj jupiter | up over 5d | 20 of 26 |
 | 2027-01-08 | 2027-01-11 | sp500 | moon new moon | down over 5d | 136 of 270 |
@@ -185,7 +179,7 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2027-01-28 | 2027-01-29 | sp500 | t dalio ray mercury sesq mars | up over 5d | 29 of 45 |
 | 2027-01-30 | 2027-02-01 | sp500 | t sp500 venus tri saturn | up over 5d | 34 of 49 |
 | 2027-01-30 | 2027-02-02 | ethereum | t coinbase mercury sext venus | down over 5d | 13 of 19 |
-| 2027-01-31 | 2027-01-31 | bitcoin | t musk elon mercury sesq mercury | down over 1d | 22 of 29 |
+| 2027-01-31 | 2027-01-31 | bitcoin | t musk elon mercury sesq mercury | down over 1d | 22 of 30 |
 | 2027-02-03 | 2027-02-07 | ethereum | venus sq neptune | up over 5d | 9 of 19 |
 | 2027-02-06 | 2027-02-09 | sp500 | venus tri mars | up over 5d | 19 of 27 |
 | 2027-02-07 | 2027-02-10 | sp500 | moon new moon | down over 5d | 136 of 270 |
@@ -195,7 +189,7 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2027-02-16 | 2027-02-25 | vix | t federal reserve mars sext pluto | down over 5d | 19 of 25 |
 | 2027-02-17 | 2027-02-19 | ethereum | t coinbase mercury sext venus | down over 5d | 13 of 19 |
 | 2027-02-17 | 2027-02-18 | vix | moon in cancer | up over 1d | 136 of 256 |
-| 2027-02-18 | 2027-02-19 | bitcoin | t musk elon mercury sesq mercury | down over 1d | 22 of 29 |
+| 2027-02-18 | 2027-02-19 | bitcoin | t musk elon mercury sesq mercury | down over 1d | 22 of 30 |
 | 2027-02-19 | 2027-03-20 | sp500 | sun in pisces | down over 5d | 12 of 22 |
 | 2027-02-19 | 2027-03-17 | sp500 | mercury in aquarius | down over 5d | 14 of 28 |
 | 2027-02-21 | 2027-02-22 | sp500 | t dalio ray mercury sesq mars | up over 5d | 29 of 45 |
@@ -305,27 +299,6 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2025-11-20 | 2025-11-20 | 1 | +0.82% | yes |
 | 2025-12-10 | 2025-12-10 | 1 | -6.09% | yes |
 | 2026-05-26 | 2026-05-26 | 1 | -2.96% | yes |
-
-</details>
-
-<details><summary>bitcoin: t strategy mars sext uranus, expects down (12 of 14)</summary>
-
-| from | to | days | average move | as expected |
-|---|---|---|---|---|
-| 2015-01-24 | 2015-01-28 | 5 | -9.81% | yes |
-| 2015-07-08 | 2015-07-13 | 6 | -1.02% | yes |
-| 2016-12-31 | 2017-01-04 | 5 | -10.02% | yes |
-| 2017-06-18 | 2017-06-23 | 6 | -2.68% | yes |
-| 2018-11-30 | 2018-12-05 | 6 | -11.08% | yes |
-| 2019-05-30 | 2019-06-04 | 6 | -6.02% | yes |
-| 2020-05-26 | 2020-05-31 | 6 | +3.89% | no |
-| 2021-05-08 | 2021-05-13 | 6 | -14.88% | yes |
-| 2022-04-27 | 2022-05-01 | 5 | -2.68% | yes |
-| 2023-04-12 | 2023-04-18 | 7 | -5.63% | yes |
-| 2024-04-03 | 2024-04-07 | 5 | +2.42% | no |
-| 2024-09-20 | 2024-09-26 | 7 | +0.84% | yes |
-| 2026-03-14 | 2026-03-18 | 5 | -4.37% | yes |
-| 2026-08-25 | 2026-08-30 | 6 | +0.08% | yes |
 
 </details>
 
@@ -506,6 +479,27 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 
 </details>
 
+<details><summary>bitcoin: t strategy mars sext uranus, expects down (11 of 14)</summary>
+
+| from | to | days | average move | as expected |
+|---|---|---|---|---|
+| 2015-01-24 | 2015-01-28 | 5 | -9.81% | yes |
+| 2015-07-08 | 2015-07-13 | 6 | -1.02% | yes |
+| 2016-12-31 | 2017-01-04 | 5 | -10.02% | yes |
+| 2017-06-18 | 2017-06-23 | 6 | -2.68% | yes |
+| 2018-11-30 | 2018-12-05 | 6 | -11.08% | yes |
+| 2019-05-30 | 2019-06-04 | 6 | -6.02% | yes |
+| 2020-05-26 | 2020-05-31 | 6 | +3.89% | no |
+| 2021-05-08 | 2021-05-13 | 6 | -14.88% | yes |
+| 2022-04-27 | 2022-05-01 | 5 | -2.68% | yes |
+| 2023-04-12 | 2023-04-18 | 7 | -5.63% | yes |
+| 2024-04-03 | 2024-04-07 | 5 | +2.42% | no |
+| 2024-09-20 | 2024-09-26 | 7 | +0.84% | no |
+| 2026-03-14 | 2026-03-18 | 5 | -4.37% | yes |
+| 2026-08-25 | 2026-08-30 | 6 | +0.08% | yes |
+
+</details>
+
 <details><summary>sp500: sun in cancer, expects up (17 of 22)</summary>
 
 | from | to | days | average move | as expected |
@@ -532,6 +526,35 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2024-06-21 | 2024-07-19 | 20 | +0.07% | no |
 | 2025-06-23 | 2025-07-22 | 21 | +1.04% | yes |
 | 2026-06-22 | 2026-07-22 | 22 | +0.05% | no |
+
+</details>
+
+<details><summary>gold: sun opp uranus, expects up (17 of 22)</summary>
+
+| from | to | days | average move | as expected |
+|---|---|---|---|---|
+| 2005-08-29 | 2005-09-02 | 5 | +2.12% | yes |
+| 2006-09-04 | 2006-09-07 | 4 | -6.68% | no |
+| 2007-09-07 | 2007-09-12 | 4 | +1.24% | yes |
+| 2008-09-10 | 2008-09-15 | 4 | +15.19% | yes |
+| 2009-09-14 | 2009-09-18 | 5 | -0.53% | no |
+| 2010-09-20 | 2010-09-24 | 5 | +1.62% | yes |
+| 2011-09-23 | 2011-09-28 | 4 | +0.56% | yes |
+| 2012-09-26 | 2012-10-01 | 4 | +0.62% | yes |
+| 2013-10-01 | 2013-10-04 | 4 | -0.71% | no |
+| 2014-10-06 | 2014-10-10 | 5 | +1.92% | yes |
+| 2015-10-09 | 2015-10-14 | 4 | +0.77% | yes |
+| 2016-10-13 | 2016-10-17 | 3 | +0.82% | yes |
+| 2017-10-17 | 2017-10-20 | 4 | -0.82% | no |
+| 2018-10-22 | 2018-10-26 | 5 | -0.29% | no |
+| 2019-10-25 | 2019-10-30 | 4 | +0.29% | yes |
+| 2020-10-29 | 2020-11-03 | 4 | +1.06% | yes |
+| 2021-11-02 | 2021-11-05 | 4 | +3.47% | yes |
+| 2022-11-07 | 2022-11-11 | 5 | +2.52% | yes |
+| 2023-11-13 | 2023-11-16 | 4 | +1.27% | yes |
+| 2024-11-14 | 2024-11-19 | 4 | +2.32% | yes |
+| 2025-11-19 | 2025-11-21 | 3 | +3.87% | yes |
+| 2026-11-23 | 2026-11-27 | 4 | +3.31% | yes |
 
 </details>
 
@@ -680,43 +703,7 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2024-06-07 | 2024-06-11 | 3 | -0.20% | yes |
 | 2025-06-16 | 2025-06-20 | 4 | -17.35% | yes |
 | 2026-05-18 | 2026-05-21 | 4 | -6.35% | yes |
-| 2026-11-23 | 2026-11-24 | 2 | -22.22% | yes |
-
-</details>
-
-<details><summary>bitcoin: t musk elon mercury sesq mercury, expects down (22 of 29)</summary>
-
-| from | to | days | average move | as expected |
-|---|---|---|---|---|
-| 2014-11-27 | 2014-11-27 | 1 | +1.83% | no |
-| 2015-03-12 | 2015-03-12 | 1 | -3.06% | yes |
-| 2015-11-20 | 2015-11-20 | 1 | +1.52% | no |
-| 2016-03-04 | 2016-03-04 | 1 | -2.52% | yes |
-| 2016-11-11 | 2016-11-12 | 2 | -1.01% | yes |
-| 2017-02-25 | 2017-02-25 | 1 | +1.87% | no |
-| 2017-11-04 | 2017-11-05 | 2 | -2.41% | yes |
-| 2018-02-17 | 2018-02-17 | 1 | -5.05% | yes |
-| 2018-10-30 | 2018-10-30 | 1 | -0.26% | yes |
-| 2018-12-01 | 2018-12-03 | 3 | -2.03% | yes |
-| 2018-12-10 | 2018-12-12 | 3 | -1.79% | yes |
-| 2019-02-09 | 2019-02-09 | 1 | +0.52% | no |
-| 2019-12-08 | 2019-12-08 | 1 | -2.16% | yes |
-| 2020-02-02 | 2020-02-03 | 2 | -0.88% | yes |
-| 2020-03-04 | 2020-03-15 | 12 | -3.72% | yes |
-| 2020-12-01 | 2020-12-01 | 1 | +2.12% | no |
-| 2021-03-14 | 2021-03-15 | 2 | -2.06% | yes |
-| 2021-11-23 | 2021-11-24 | 2 | -0.24% | yes |
-| 2022-03-09 | 2022-03-09 | 1 | -6.06% | yes |
-| 2022-11-16 | 2022-11-16 | 1 | +0.11% | yes |
-| 2023-03-02 | 2023-03-02 | 1 | -4.74% | yes |
-| 2023-11-09 | 2023-11-09 | 1 | +1.69% | no |
-| 2024-02-22 | 2024-02-22 | 1 | -1.12% | yes |
-| 2024-11-01 | 2024-11-02 | 2 | -0.53% | yes |
-| 2025-02-13 | 2025-02-14 | 2 | +0.49% | no |
-| 2025-10-28 | 2025-10-29 | 2 | -2.08% | yes |
-| 2025-11-19 | 2025-11-20 | 2 | -3.53% | yes |
-| 2025-12-10 | 2025-12-11 | 2 | -0.94% | yes |
-| 2026-02-06 | 2026-02-06 | 1 | -1.80% | yes |
+| 2026-11-23 | 2026-11-30 | 6 | -18.94% | yes |
 
 </details>
 
@@ -747,7 +734,7 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2024-06-10 | 2024-06-13 | 4 | +4.16% | no |
 | 2025-06-16 | 2025-06-20 | 4 | -17.35% | yes |
 | 2026-05-18 | 2026-05-22 | 5 | -6.73% | yes |
-| 2026-11-24 | 2026-11-24 | 1 | -26.93% | yes |
+| 2026-11-24 | 2026-12-02 | 7 | -10.00% | yes |
 
 </details>
 
@@ -872,32 +859,40 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 
 </details>
 
-<details><summary>gold: sun opp uranus, expects up (16 of 22)</summary>
+<details><summary>bitcoin: t musk elon mercury sesq mercury, expects down (22 of 30)</summary>
 
 | from | to | days | average move | as expected |
 |---|---|---|---|---|
-| 2005-08-29 | 2005-09-02 | 5 | +2.12% | yes |
-| 2006-09-04 | 2006-09-07 | 4 | -6.68% | no |
-| 2007-09-07 | 2007-09-12 | 4 | +1.24% | yes |
-| 2008-09-10 | 2008-09-15 | 4 | +15.19% | yes |
-| 2009-09-14 | 2009-09-18 | 5 | -0.53% | no |
-| 2010-09-20 | 2010-09-24 | 5 | +1.62% | yes |
-| 2011-09-23 | 2011-09-28 | 4 | +0.56% | yes |
-| 2012-09-26 | 2012-10-01 | 4 | +0.62% | yes |
-| 2013-10-01 | 2013-10-04 | 4 | -0.71% | no |
-| 2014-10-06 | 2014-10-10 | 5 | +1.92% | yes |
-| 2015-10-09 | 2015-10-14 | 4 | +0.77% | yes |
-| 2016-10-13 | 2016-10-17 | 3 | +0.82% | yes |
-| 2017-10-17 | 2017-10-20 | 4 | -0.82% | no |
-| 2018-10-22 | 2018-10-26 | 5 | -0.29% | no |
-| 2019-10-25 | 2019-10-30 | 4 | +0.29% | yes |
-| 2020-10-29 | 2020-11-03 | 4 | +1.06% | yes |
-| 2021-11-02 | 2021-11-05 | 4 | +3.47% | yes |
-| 2022-11-07 | 2022-11-11 | 5 | +2.52% | yes |
-| 2023-11-13 | 2023-11-16 | 4 | +1.27% | yes |
-| 2024-11-14 | 2024-11-19 | 4 | +2.32% | yes |
-| 2025-11-19 | 2025-11-21 | 3 | +3.87% | yes |
-| 2026-11-23 | 2026-11-23 | 1 | -0.74% | no |
+| 2014-11-27 | 2014-11-27 | 1 | +1.83% | no |
+| 2015-03-12 | 2015-03-12 | 1 | -3.06% | yes |
+| 2015-11-20 | 2015-11-20 | 1 | +1.52% | no |
+| 2016-03-04 | 2016-03-04 | 1 | -2.52% | yes |
+| 2016-11-11 | 2016-11-12 | 2 | -1.01% | yes |
+| 2017-02-25 | 2017-02-25 | 1 | +1.87% | no |
+| 2017-11-04 | 2017-11-05 | 2 | -2.41% | yes |
+| 2018-02-17 | 2018-02-17 | 1 | -5.05% | yes |
+| 2018-10-30 | 2018-10-30 | 1 | -0.26% | yes |
+| 2018-12-01 | 2018-12-03 | 3 | -2.03% | yes |
+| 2018-12-10 | 2018-12-12 | 3 | -1.79% | yes |
+| 2019-02-09 | 2019-02-09 | 1 | +0.52% | no |
+| 2019-12-08 | 2019-12-08 | 1 | -2.16% | yes |
+| 2020-02-02 | 2020-02-03 | 2 | -0.88% | yes |
+| 2020-03-04 | 2020-03-15 | 12 | -3.72% | yes |
+| 2020-12-01 | 2020-12-01 | 1 | +2.12% | no |
+| 2021-03-14 | 2021-03-15 | 2 | -2.06% | yes |
+| 2021-11-23 | 2021-11-24 | 2 | -0.24% | yes |
+| 2022-03-09 | 2022-03-09 | 1 | -6.06% | yes |
+| 2022-11-16 | 2022-11-16 | 1 | +0.11% | yes |
+| 2023-03-02 | 2023-03-02 | 1 | -4.74% | yes |
+| 2023-11-09 | 2023-11-09 | 1 | +1.69% | no |
+| 2024-02-22 | 2024-02-22 | 1 | -1.12% | yes |
+| 2024-11-01 | 2024-11-02 | 2 | -0.53% | yes |
+| 2025-02-13 | 2025-02-14 | 2 | +0.49% | no |
+| 2025-10-28 | 2025-10-29 | 2 | -2.08% | yes |
+| 2025-11-19 | 2025-11-20 | 2 | -3.53% | yes |
+| 2025-12-10 | 2025-12-11 | 2 | -0.94% | yes |
+| 2026-02-06 | 2026-02-06 | 1 | -1.80% | yes |
+| 2026-12-05 | 2026-12-05 | 1 | +7.88% | no |
 
 </details>
 
@@ -1339,55 +1334,6 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 
 </details>
 
-<details><summary>vix: sun tri saturn, expects down (28 of 42)</summary>
-
-| from | to | days | average move | as expected |
-|---|---|---|---|---|
-| 2005-03-08 | 2005-03-11 | 4 | +5.33% | no |
-| 2005-11-30 | 2005-12-05 | 4 | +3.67% | no |
-| 2006-03-22 | 2006-03-27 | 4 | +1.00% | yes |
-| 2006-12-14 | 2006-12-19 | 4 | +7.04% | no |
-| 2007-04-09 | 2007-04-10 | 2 | -6.54% | yes |
-| 2007-12-28 | 2007-12-31 | 2 | +13.86% | no |
-| 2008-04-21 | 2008-04-24 | 4 | -2.62% | yes |
-| 2009-01-09 | 2009-01-14 | 4 | +8.70% | no |
-| 2009-05-04 | 2009-05-07 | 4 | -2.99% | yes |
-| 2010-01-22 | 2010-01-27 | 4 | -10.03% | yes |
-| 2010-05-17 | 2010-05-21 | 5 | -5.73% | yes |
-| 2011-02-03 | 2011-02-08 | 4 | -0.90% | yes |
-| 2011-05-31 | 2011-06-03 | 4 | +5.73% | no |
-| 2012-02-16 | 2012-02-21 | 3 | -2.97% | yes |
-| 2012-06-11 | 2012-06-15 | 5 | -17.92% | yes |
-| 2013-02-27 | 2013-03-04 | 4 | -14.87% | yes |
-| 2013-06-24 | 2013-06-28 | 5 | -11.90% | yes |
-| 2014-03-11 | 2014-03-14 | 4 | -5.93% | yes |
-| 2014-07-07 | 2014-07-11 | 5 | +2.78% | no |
-| 2015-03-23 | 2015-03-27 | 5 | +1.80% | no |
-| 2015-07-20 | 2015-07-24 | 5 | +4.93% | no |
-| 2016-04-04 | 2016-04-08 | 5 | -3.35% | yes |
-| 2016-08-01 | 2016-08-04 | 4 | -8.15% | yes |
-| 2017-04-17 | 2017-04-20 | 4 | -26.39% | yes |
-| 2017-08-11 | 2017-08-16 | 4 | -0.62% | yes |
-| 2018-04-26 | 2018-05-01 | 4 | -4.67% | yes |
-| 2018-08-23 | 2018-08-28 | 4 | +8.95% | no |
-| 2019-05-08 | 2019-05-13 | 4 | -14.08% | yes |
-| 2019-09-04 | 2019-09-09 | 4 | -10.16% | yes |
-| 2020-05-19 | 2020-05-22 | 4 | -3.49% | yes |
-| 2020-09-15 | 2020-09-18 | 4 | +6.15% | no |
-| 2021-06-01 | 2021-06-04 | 4 | -4.43% | yes |
-| 2021-09-27 | 2021-10-01 | 5 | -3.90% | yes |
-| 2022-06-13 | 2022-06-17 | 5 | -11.08% | yes |
-| 2022-10-10 | 2022-10-14 | 5 | -6.88% | yes |
-| 2023-06-26 | 2023-06-30 | 5 | +6.76% | no |
-| 2023-10-23 | 2023-10-26 | 4 | -12.03% | yes |
-| 2024-07-08 | 2024-07-12 | 5 | +16.01% | no |
-| 2024-11-04 | 2024-11-07 | 4 | -19.95% | yes |
-| 2025-07-21 | 2025-07-25 | 5 | +6.60% | no |
-| 2025-11-14 | 2025-11-19 | 4 | -10.58% | yes |
-| 2026-08-04 | 2026-08-07 | 4 | -5.79% | yes |
-
-</details>
-
 <details><summary>bitcoin: t coinbase mercury sq venus, expects down (20 of 30)</summary>
 
 | from | to | days | average move | as expected |
@@ -1558,6 +1504,56 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2025-09-15 | 2025-09-16 | 2 | +0.97% | yes |
 | 2026-05-15 | 2026-05-15 | 1 | +0.88% | yes |
 | 2026-07-06 | 2026-07-06 | 1 | -0.29% | no |
+
+</details>
+
+<details><summary>vix: sun tri saturn, expects down (28 of 43)</summary>
+
+| from | to | days | average move | as expected |
+|---|---|---|---|---|
+| 2005-03-08 | 2005-03-11 | 4 | +5.33% | no |
+| 2005-11-30 | 2005-12-05 | 4 | +3.67% | no |
+| 2006-03-22 | 2006-03-27 | 4 | +1.00% | yes |
+| 2006-12-14 | 2006-12-19 | 4 | +7.04% | no |
+| 2007-04-09 | 2007-04-10 | 2 | -6.54% | yes |
+| 2007-12-28 | 2007-12-31 | 2 | +13.86% | no |
+| 2008-04-21 | 2008-04-24 | 4 | -2.62% | yes |
+| 2009-01-09 | 2009-01-14 | 4 | +8.70% | no |
+| 2009-05-04 | 2009-05-07 | 4 | -2.99% | yes |
+| 2010-01-22 | 2010-01-27 | 4 | -10.03% | yes |
+| 2010-05-17 | 2010-05-21 | 5 | -5.73% | yes |
+| 2011-02-03 | 2011-02-08 | 4 | -0.90% | yes |
+| 2011-05-31 | 2011-06-03 | 4 | +5.73% | no |
+| 2012-02-16 | 2012-02-21 | 3 | -2.97% | yes |
+| 2012-06-11 | 2012-06-15 | 5 | -17.92% | yes |
+| 2013-02-27 | 2013-03-04 | 4 | -14.87% | yes |
+| 2013-06-24 | 2013-06-28 | 5 | -11.90% | yes |
+| 2014-03-11 | 2014-03-14 | 4 | -5.93% | yes |
+| 2014-07-07 | 2014-07-11 | 5 | +2.78% | no |
+| 2015-03-23 | 2015-03-27 | 5 | +1.80% | no |
+| 2015-07-20 | 2015-07-24 | 5 | +4.93% | no |
+| 2016-04-04 | 2016-04-08 | 5 | -3.35% | yes |
+| 2016-08-01 | 2016-08-04 | 4 | -8.15% | yes |
+| 2017-04-17 | 2017-04-20 | 4 | -26.39% | yes |
+| 2017-08-11 | 2017-08-16 | 4 | -0.62% | yes |
+| 2018-04-26 | 2018-05-01 | 4 | -4.67% | yes |
+| 2018-08-23 | 2018-08-28 | 4 | +8.95% | no |
+| 2019-05-08 | 2019-05-13 | 4 | -14.08% | yes |
+| 2019-09-04 | 2019-09-09 | 4 | -10.16% | yes |
+| 2020-05-19 | 2020-05-22 | 4 | -3.49% | yes |
+| 2020-09-15 | 2020-09-18 | 4 | +6.15% | no |
+| 2021-06-01 | 2021-06-04 | 4 | -4.43% | yes |
+| 2021-09-27 | 2021-10-01 | 5 | -3.90% | yes |
+| 2022-06-13 | 2022-06-17 | 5 | -11.08% | yes |
+| 2022-10-10 | 2022-10-14 | 5 | -6.88% | yes |
+| 2023-06-26 | 2023-06-30 | 5 | +6.76% | no |
+| 2023-10-23 | 2023-10-26 | 4 | -12.03% | yes |
+| 2024-07-08 | 2024-07-12 | 5 | +16.01% | no |
+| 2024-11-04 | 2024-11-07 | 4 | -19.95% | yes |
+| 2025-07-21 | 2025-07-25 | 5 | +6.60% | no |
+| 2025-11-14 | 2025-11-19 | 4 | -10.58% | yes |
+| 2026-08-04 | 2026-08-07 | 4 | -5.79% | yes |
+| 2026-11-27 | 2026-12-02 | 4 | +5.77% | no |
 
 </details>
 
@@ -2148,6 +2144,53 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 
 </details>
 
+<details><summary>gold: t federal reserve mercury sesq uranus, expects down (25 of 40)</summary>
+
+| from | to | days | average move | as expected |
+|---|---|---|---|---|
+| 2005-06-06 | 2005-06-06 | 1 | +0.66% | no |
+| 2005-09-15 | 2005-09-15 | 1 | +2.44% | no |
+| 2006-09-07 | 2006-09-07 | 1 | -6.11% | yes |
+| 2007-05-22 | 2007-05-22 | 1 | -0.91% | yes |
+| 2007-08-30 | 2007-08-30 | 1 | +5.38% | no |
+| 2008-05-20 | 2008-06-02 | 9 | -2.12% | yes |
+| 2008-07-03 | 2008-07-03 | 1 | +2.96% | no |
+| 2008-08-22 | 2008-08-22 | 1 | +0.23% | yes |
+| 2009-08-17 | 2009-08-17 | 1 | +0.86% | no |
+| 2010-06-21 | 2010-06-21 | 1 | -0.12% | yes |
+| 2010-09-28 | 2010-09-28 | 1 | +2.47% | no |
+| 2011-09-20 | 2011-09-20 | 1 | -8.64% | yes |
+| 2012-09-11 | 2012-09-11 | 1 | +2.11% | no |
+| 2013-09-03 | 2013-09-03 | 1 | -3.39% | yes |
+| 2014-05-19 | 2014-05-20 | 2 | -2.45% | yes |
+| 2014-08-27 | 2014-08-27 | 1 | -1.31% | yes |
+| 2015-07-02 | 2015-07-02 | 1 | -0.46% | yes |
+| 2015-08-20 | 2015-08-20 | 1 | -2.65% | yes |
+| 2016-08-15 | 2016-08-16 | 2 | -0.46% | yes |
+| 2016-09-12 | 2016-09-13 | 2 | -0.48% | yes |
+| 2016-09-30 | 2016-09-30 | 1 | -4.90% | yes |
+| 2018-06-08 | 2018-06-08 | 1 | -1.81% | yes |
+| 2018-09-17 | 2018-09-17 | 1 | -0.03% | yes |
+| 2019-05-31 | 2019-05-31 | 1 | +2.71% | no |
+| 2019-09-09 | 2019-09-09 | 1 | +0.06% | yes |
+| 2020-05-22 | 2020-05-22 | 1 | +0.91% | no |
+| 2020-08-31 | 2020-08-31 | 1 | -1.79% | yes |
+| 2021-05-18 | 2021-05-20 | 3 | +1.13% | no |
+| 2021-06-09 | 2021-06-11 | 3 | -4.70% | yes |
+| 2021-07-02 | 2021-07-02 | 1 | +1.27% | no |
+| 2021-08-23 | 2021-08-24 | 2 | +0.43% | no |
+| 2022-06-30 | 2022-06-30 | 1 | -3.60% | yes |
+| 2022-08-17 | 2022-08-18 | 2 | -0.42% | yes |
+| 2023-06-22 | 2023-06-22 | 1 | -0.30% | yes |
+| 2023-08-17 | 2023-08-18 | 2 | +1.44% | no |
+| 2023-08-28 | 2023-08-30 | 3 | -0.77% | yes |
+| 2023-09-29 | 2023-09-29 | 1 | -1.12% | yes |
+| 2024-06-13 | 2024-06-13 | 1 | +0.57% | no |
+| 2025-06-04 | 2025-06-04 | 1 | -1.63% | yes |
+| 2026-05-27 | 2026-05-27 | 1 | +0.42% | no |
+
+</details>
+
 <details><summary>sp500: t dalio ray mercury tri neptune, expects down (28 of 45)</summary>
 
 | from | to | days | average move | as expected |
@@ -2486,91 +2529,7 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2025-10-31 | 2025-11-03 | 2 | -0.96% | no |
 | 2026-03-24 | 2026-03-26 | 3 | +0.32% | yes |
 | 2026-08-31 | 2026-09-03 | 4 | -0.56% | no |
-| 2026-11-02 | 2026-11-23 | 16 | -0.86% | no |
-
-</details>
-
-<details><summary>gold: t federal reserve mercury sesq uranus, expects down (24 of 40)</summary>
-
-| from | to | days | average move | as expected |
-|---|---|---|---|---|
-| 2005-06-06 | 2005-06-06 | 1 | +0.66% | no |
-| 2005-09-15 | 2005-09-15 | 1 | +2.44% | no |
-| 2006-09-07 | 2006-09-07 | 1 | -6.11% | yes |
-| 2007-05-22 | 2007-05-22 | 1 | -0.91% | yes |
-| 2007-08-30 | 2007-08-30 | 1 | +5.38% | no |
-| 2008-05-20 | 2008-06-02 | 9 | -2.12% | yes |
-| 2008-07-03 | 2008-07-03 | 1 | +2.96% | no |
-| 2008-08-22 | 2008-08-22 | 1 | +0.23% | no |
-| 2009-08-17 | 2009-08-17 | 1 | +0.86% | no |
-| 2010-06-21 | 2010-06-21 | 1 | -0.12% | yes |
-| 2010-09-28 | 2010-09-28 | 1 | +2.47% | no |
-| 2011-09-20 | 2011-09-20 | 1 | -8.64% | yes |
-| 2012-09-11 | 2012-09-11 | 1 | +2.11% | no |
-| 2013-09-03 | 2013-09-03 | 1 | -3.39% | yes |
-| 2014-05-19 | 2014-05-20 | 2 | -2.45% | yes |
-| 2014-08-27 | 2014-08-27 | 1 | -1.31% | yes |
-| 2015-07-02 | 2015-07-02 | 1 | -0.46% | yes |
-| 2015-08-20 | 2015-08-20 | 1 | -2.65% | yes |
-| 2016-08-15 | 2016-08-16 | 2 | -0.46% | yes |
-| 2016-09-12 | 2016-09-13 | 2 | -0.48% | yes |
-| 2016-09-30 | 2016-09-30 | 1 | -4.90% | yes |
-| 2018-06-08 | 2018-06-08 | 1 | -1.81% | yes |
-| 2018-09-17 | 2018-09-17 | 1 | -0.03% | yes |
-| 2019-05-31 | 2019-05-31 | 1 | +2.71% | no |
-| 2019-09-09 | 2019-09-09 | 1 | +0.06% | yes |
-| 2020-05-22 | 2020-05-22 | 1 | +0.91% | no |
-| 2020-08-31 | 2020-08-31 | 1 | -1.79% | yes |
-| 2021-05-18 | 2021-05-20 | 3 | +1.13% | no |
-| 2021-06-09 | 2021-06-11 | 3 | -4.70% | yes |
-| 2021-07-02 | 2021-07-02 | 1 | +1.27% | no |
-| 2021-08-23 | 2021-08-24 | 2 | +0.43% | no |
-| 2022-06-30 | 2022-06-30 | 1 | -3.60% | yes |
-| 2022-08-17 | 2022-08-18 | 2 | -0.42% | yes |
-| 2023-06-22 | 2023-06-22 | 1 | -0.30% | yes |
-| 2023-08-17 | 2023-08-18 | 2 | +1.44% | no |
-| 2023-08-28 | 2023-08-30 | 3 | -0.77% | yes |
-| 2023-09-29 | 2023-09-29 | 1 | -1.12% | yes |
-| 2024-06-13 | 2024-06-13 | 1 | +0.57% | no |
-| 2025-06-04 | 2025-06-04 | 1 | -1.63% | yes |
-| 2026-05-27 | 2026-05-27 | 1 | +0.42% | no |
-
-</details>
-
-<details><summary>bitcoin: t coinbase mercury tri neptune, expects up (18 of 30)</summary>
-
-| from | to | days | average move | as expected |
-|---|---|---|---|---|
-| 2014-11-22 | 2014-11-23 | 2 | +3.58% | yes |
-| 2015-07-19 | 2015-07-20 | 2 | +4.42% | yes |
-| 2015-11-14 | 2015-11-16 | 3 | -0.87% | no |
-| 2016-07-09 | 2016-07-10 | 2 | +1.62% | yes |
-| 2016-11-06 | 2016-11-08 | 3 | -0.05% | no |
-| 2017-07-01 | 2017-07-02 | 2 | +3.82% | yes |
-| 2017-10-30 | 2017-11-01 | 3 | +12.89% | yes |
-| 2018-06-23 | 2018-06-24 | 2 | -1.74% | no |
-| 2018-10-24 | 2018-10-25 | 2 | -2.35% | no |
-| 2019-06-17 | 2019-06-20 | 4 | +19.21% | yes |
-| 2019-10-19 | 2019-10-22 | 4 | +7.38% | yes |
-| 2019-11-08 | 2019-11-10 | 3 | -2.46% | no |
-| 2019-12-02 | 2019-12-04 | 3 | +2.86% | yes |
-| 2020-07-30 | 2020-08-01 | 3 | +1.59% | yes |
-| 2020-11-25 | 2020-11-27 | 3 | +8.88% | yes |
-| 2021-07-23 | 2021-07-24 | 2 | +17.88% | yes |
-| 2021-11-18 | 2021-11-20 | 3 | -2.04% | no |
-| 2022-07-15 | 2022-07-16 | 2 | +10.41% | yes |
-| 2022-11-11 | 2022-11-12 | 2 | -1.40% | no |
-| 2023-07-06 | 2023-07-07 | 2 | +1.27% | yes |
-| 2023-11-04 | 2023-11-05 | 2 | +5.53% | yes |
-| 2024-06-27 | 2024-06-28 | 2 | +0.22% | no |
-| 2024-10-27 | 2024-10-28 | 2 | +0.70% | no |
-| 2025-06-20 | 2025-06-21 | 2 | +4.26% | yes |
-| 2025-10-21 | 2025-10-23 | 3 | +4.71% | yes |
-| 2025-11-24 | 2025-12-05 | 12 | +0.66% | no |
-| 2026-06-17 | 2026-06-21 | 5 | -3.44% | no |
-| 2026-07-08 | 2026-07-13 | 6 | +1.33% | yes |
-| 2026-08-01 | 2026-08-04 | 4 | +2.02% | yes |
-| 2026-10-20 | 2026-10-27 | 8 | -2.79% | no |
+| 2026-11-02 | 2026-11-25 | 18 | -0.44% | no |
 
 </details>
 
@@ -2976,30 +2935,6 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 
 </details>
 
-<details><summary>ethereum: sun tri saturn, expects up (10 of 17)</summary>
-
-| from | to | days | average move | as expected |
-|---|---|---|---|---|
-| 2018-04-26 | 2018-05-01 | 6 | +12.56% | yes |
-| 2018-08-23 | 2018-08-28 | 6 | +2.73% | yes |
-| 2019-05-08 | 2019-05-13 | 6 | +28.43% | yes |
-| 2019-09-04 | 2019-09-09 | 6 | +2.76% | yes |
-| 2020-05-19 | 2020-05-25 | 7 | +3.83% | yes |
-| 2020-09-15 | 2020-09-20 | 6 | -7.87% | no |
-| 2021-06-01 | 2021-06-06 | 6 | -5.89% | no |
-| 2021-09-27 | 2021-10-02 | 6 | +14.52% | yes |
-| 2022-06-13 | 2022-06-18 | 6 | -2.64% | no |
-| 2022-10-09 | 2022-10-14 | 6 | +0.43% | no |
-| 2023-06-26 | 2023-07-01 | 6 | +2.07% | yes |
-| 2023-10-21 | 2023-10-26 | 6 | +3.49% | yes |
-| 2024-07-08 | 2024-07-13 | 6 | +8.44% | yes |
-| 2024-11-02 | 2024-11-07 | 6 | +22.53% | yes |
-| 2025-07-21 | 2025-07-27 | 7 | +0.06% | no |
-| 2025-11-14 | 2025-11-19 | 6 | -7.48% | no |
-| 2026-08-04 | 2026-08-09 | 6 | -0.96% | no |
-
-</details>
-
 <details><summary>sp500: t federal reserve venus sq jupiter, expects up (27 of 46)</summary>
 
 | from | to | days | average move | as expected |
@@ -3049,7 +2984,7 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2025-10-31 | 2025-10-31 | 1 | -1.63% | no |
 | 2026-03-24 | 2026-03-26 | 3 | +0.32% | yes |
 | 2026-08-31 | 2026-09-03 | 4 | -0.56% | no |
-| 2026-11-03 | 2026-11-23 | 15 | -0.93% | no |
+| 2026-11-03 | 2026-11-24 | 16 | -0.69% | no |
 
 </details>
 
@@ -3160,6 +3095,44 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2025-09-04 | 2025-09-05 | 2 | +1.38% | no |
 | 2026-03-16 | 2026-03-18 | 3 | -10.34% | yes |
 | 2026-06-23 | 2026-06-26 | 4 | +0.71% | no |
+
+</details>
+
+<details><summary>bitcoin: t coinbase mercury tri neptune, expects up (18 of 31)</summary>
+
+| from | to | days | average move | as expected |
+|---|---|---|---|---|
+| 2014-11-22 | 2014-11-23 | 2 | +3.58% | yes |
+| 2015-07-19 | 2015-07-20 | 2 | +4.42% | yes |
+| 2015-11-14 | 2015-11-16 | 3 | -0.87% | no |
+| 2016-07-09 | 2016-07-10 | 2 | +1.62% | yes |
+| 2016-11-06 | 2016-11-08 | 3 | -0.05% | no |
+| 2017-07-01 | 2017-07-02 | 2 | +3.82% | yes |
+| 2017-10-30 | 2017-11-01 | 3 | +12.89% | yes |
+| 2018-06-23 | 2018-06-24 | 2 | -1.74% | no |
+| 2018-10-24 | 2018-10-25 | 2 | -2.35% | no |
+| 2019-06-17 | 2019-06-20 | 4 | +19.21% | yes |
+| 2019-10-19 | 2019-10-22 | 4 | +7.38% | yes |
+| 2019-11-08 | 2019-11-10 | 3 | -2.46% | no |
+| 2019-12-02 | 2019-12-04 | 3 | +2.86% | yes |
+| 2020-07-30 | 2020-08-01 | 3 | +1.59% | yes |
+| 2020-11-25 | 2020-11-27 | 3 | +8.88% | yes |
+| 2021-07-23 | 2021-07-24 | 2 | +17.88% | yes |
+| 2021-11-18 | 2021-11-20 | 3 | -2.04% | no |
+| 2022-07-15 | 2022-07-16 | 2 | +10.41% | yes |
+| 2022-11-11 | 2022-11-12 | 2 | -1.40% | no |
+| 2023-07-06 | 2023-07-07 | 2 | +1.27% | yes |
+| 2023-11-04 | 2023-11-05 | 2 | +5.53% | yes |
+| 2024-06-27 | 2024-06-28 | 2 | +0.22% | no |
+| 2024-10-27 | 2024-10-28 | 2 | +0.70% | no |
+| 2025-06-20 | 2025-06-21 | 2 | +4.26% | yes |
+| 2025-10-21 | 2025-10-23 | 3 | +4.71% | yes |
+| 2025-11-24 | 2025-12-05 | 12 | +0.66% | no |
+| 2026-06-17 | 2026-06-21 | 5 | -3.44% | no |
+| 2026-07-08 | 2026-07-13 | 6 | +1.33% | yes |
+| 2026-08-01 | 2026-08-04 | 4 | +2.02% | yes |
+| 2026-10-20 | 2026-10-27 | 8 | -2.79% | no |
+| 2026-11-30 | 2026-12-01 | 2 | -24.95% | no |
 
 </details>
 
@@ -3344,7 +3317,7 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2026-04-24 | 2026-04-25 | 2 | -1.93% | yes |
 | 2026-09-02 | 2026-09-04 | 3 | -0.97% | yes |
 | 2026-11-01 | 2026-11-05 | 5 | -3.47% | yes |
-| 2026-11-22 | 2026-11-25 | 4 | -1.59% | yes |
+| 2026-11-22 | 2026-11-26 | 5 | -1.54% | yes |
 
 </details>
 
@@ -3467,6 +3440,69 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2025-02-05 | 2025-03-14 | 27 | -1.24% | yes |
 | 2026-01-05 | 2026-01-09 | 5 | +0.28% | no |
 | 2026-09-04 | 2026-09-10 | 4 | -0.73% | yes |
+
+</details>
+
+<details><summary>ethereum: sun tri saturn, expects up (10 of 18)</summary>
+
+| from | to | days | average move | as expected |
+|---|---|---|---|---|
+| 2018-04-26 | 2018-05-01 | 6 | +12.56% | yes |
+| 2018-08-23 | 2018-08-28 | 6 | +2.73% | yes |
+| 2019-05-08 | 2019-05-13 | 6 | +28.43% | yes |
+| 2019-09-04 | 2019-09-09 | 6 | +2.76% | yes |
+| 2020-05-19 | 2020-05-25 | 7 | +3.83% | yes |
+| 2020-09-15 | 2020-09-20 | 6 | -7.87% | no |
+| 2021-06-01 | 2021-06-06 | 6 | -5.89% | no |
+| 2021-09-27 | 2021-10-02 | 6 | +14.52% | yes |
+| 2022-06-13 | 2022-06-18 | 6 | -2.64% | no |
+| 2022-10-09 | 2022-10-14 | 6 | +0.43% | no |
+| 2023-06-26 | 2023-07-01 | 6 | +2.07% | yes |
+| 2023-10-21 | 2023-10-26 | 6 | +3.49% | yes |
+| 2024-07-08 | 2024-07-13 | 6 | +8.44% | yes |
+| 2024-11-02 | 2024-11-07 | 6 | +22.53% | yes |
+| 2025-07-21 | 2025-07-27 | 7 | +0.06% | no |
+| 2025-11-14 | 2025-11-19 | 6 | -7.48% | no |
+| 2026-08-04 | 2026-08-09 | 6 | -0.96% | no |
+| 2026-11-27 | 2026-12-02 | 6 | -10.68% | no |
+
+</details>
+
+<details><summary>bitcoin: t trump donald mercury sext jupiter, expects up (17 of 31)</summary>
+
+| from | to | days | average move | as expected |
+|---|---|---|---|---|
+| 2014-12-08 | 2014-12-09 | 2 | -2.09% | no |
+| 2015-07-31 | 2015-08-01 | 2 | -1.02% | no |
+| 2015-12-01 | 2015-12-02 | 2 | +8.69% | yes |
+| 2016-07-22 | 2016-07-23 | 2 | +0.25% | no |
+| 2016-11-23 | 2016-11-25 | 3 | -0.42% | no |
+| 2017-07-15 | 2017-07-17 | 3 | +35.10% | yes |
+| 2017-11-17 | 2017-11-19 | 3 | +4.32% | yes |
+| 2017-12-14 | 2017-12-17 | 4 | -11.37% | no |
+| 2017-12-29 | 2018-01-01 | 4 | +18.90% | yes |
+| 2018-07-11 | 2018-07-15 | 5 | +15.15% | yes |
+| 2018-08-05 | 2018-08-09 | 5 | -6.81% | no |
+| 2018-08-27 | 2018-08-29 | 3 | +3.33% | yes |
+| 2018-12-26 | 2018-12-28 | 3 | +0.90% | yes |
+| 2019-08-22 | 2019-08-23 | 2 | -2.87% | no |
+| 2019-12-20 | 2019-12-21 | 2 | +0.72% | no |
+| 2020-08-13 | 2020-08-14 | 2 | +0.83% | yes |
+| 2020-12-12 | 2020-12-13 | 2 | +21.08% | yes |
+| 2021-08-04 | 2021-08-05 | 2 | +14.09% | yes |
+| 2021-12-04 | 2021-12-06 | 3 | -3.27% | no |
+| 2022-07-27 | 2022-07-28 | 2 | -0.98% | no |
+| 2022-11-27 | 2022-11-29 | 3 | +4.12% | yes |
+| 2023-07-20 | 2023-07-21 | 2 | -1.87% | no |
+| 2023-11-21 | 2023-11-23 | 3 | +1.88% | yes |
+| 2024-07-12 | 2024-07-15 | 4 | +8.01% | yes |
+| 2024-11-15 | 2024-11-18 | 4 | +7.64% | yes |
+| 2024-12-02 | 2024-12-04 | 3 | +2.78% | yes |
+| 2024-12-28 | 2024-12-31 | 4 | +4.49% | yes |
+| 2025-07-16 | 2025-07-19 | 4 | +0.12% | no |
+| 2025-08-25 | 2025-08-27 | 3 | -2.05% | no |
+| 2025-12-23 | 2025-12-25 | 3 | +0.44% | no |
+| 2026-08-18 | 2026-08-19 | 2 | +17.11% | yes |
 
 </details>
 
@@ -3613,7 +3649,7 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 
 </details>
 
-<details><summary>bitcoin: t musk elon moon quintile moon, expects down (351 of 652)</summary>
+<details><summary>bitcoin: t musk elon moon quintile moon, expects down (351 of 653)</summary>
 
 | from | to | days | average move | as expected |
 |---|---|---|---|---|
@@ -4269,6 +4305,7 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2026-11-12 | 2026-11-12 | 1 | -4.34% | yes |
 | 2026-11-23 | 2026-11-23 | 1 | -2.39% | yes |
 | 2026-11-25 | 2026-11-25 | 1 | +0.19% | no |
+| 2026-12-06 | 2026-12-06 | 1 | +2.14% | no |
 
 </details>
 
@@ -4807,44 +4844,6 @@ What the surviving patterns expect, dated in advance. Scored after the fact, in 
 | 2026-01-23 | 2026-02-03 | 8 | -0.49% | yes |
 | 2026-02-26 | 2026-02-27 | 2 | -1.57% | yes |
 | 2026-10-05 | 2026-10-08 | 4 | -0.27% | yes |
-
-</details>
-
-<details><summary>bitcoin: t trump donald mercury sext jupiter, expects up (16 of 31)</summary>
-
-| from | to | days | average move | as expected |
-|---|---|---|---|---|
-| 2014-12-08 | 2014-12-09 | 2 | -2.09% | no |
-| 2015-07-31 | 2015-08-01 | 2 | -1.02% | no |
-| 2015-12-01 | 2015-12-02 | 2 | +8.69% | yes |
-| 2016-07-22 | 2016-07-23 | 2 | +0.25% | no |
-| 2016-11-23 | 2016-11-25 | 3 | -0.42% | no |
-| 2017-07-15 | 2017-07-17 | 3 | +35.10% | yes |
-| 2017-11-17 | 2017-11-19 | 3 | +4.32% | yes |
-| 2017-12-14 | 2017-12-17 | 4 | -11.37% | no |
-| 2017-12-29 | 2018-01-01 | 4 | +18.90% | yes |
-| 2018-07-11 | 2018-07-15 | 5 | +15.15% | yes |
-| 2018-08-05 | 2018-08-09 | 5 | -6.81% | no |
-| 2018-08-27 | 2018-08-29 | 3 | +3.33% | yes |
-| 2018-12-26 | 2018-12-28 | 3 | +0.90% | yes |
-| 2019-08-22 | 2019-08-23 | 2 | -2.87% | no |
-| 2019-12-20 | 2019-12-21 | 2 | +0.72% | no |
-| 2020-08-13 | 2020-08-14 | 2 | +0.83% | no |
-| 2020-12-12 | 2020-12-13 | 2 | +21.08% | yes |
-| 2021-08-04 | 2021-08-05 | 2 | +14.09% | yes |
-| 2021-12-04 | 2021-12-06 | 3 | -3.27% | no |
-| 2022-07-27 | 2022-07-28 | 2 | -0.98% | no |
-| 2022-11-27 | 2022-11-29 | 3 | +4.12% | yes |
-| 2023-07-20 | 2023-07-21 | 2 | -1.87% | no |
-| 2023-11-21 | 2023-11-23 | 3 | +1.88% | yes |
-| 2024-07-12 | 2024-07-15 | 4 | +8.01% | yes |
-| 2024-11-15 | 2024-11-18 | 4 | +7.64% | yes |
-| 2024-12-02 | 2024-12-04 | 3 | +2.78% | yes |
-| 2024-12-28 | 2024-12-31 | 4 | +4.49% | yes |
-| 2025-07-16 | 2025-07-19 | 4 | +0.12% | no |
-| 2025-08-25 | 2025-08-27 | 3 | -2.05% | no |
-| 2025-12-23 | 2025-12-25 | 3 | +0.44% | no |
-| 2026-08-18 | 2026-08-19 | 2 | +17.11% | yes |
 
 </details>
 
