@@ -1,22 +1,14 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "horizon_trading_days": 5,
   "markets": {
     "bitcoin": {
       "reading": "sky",
-      "expects": "up",
-      "forecast_vs_usual_pct": 0.09,
+      "expects": "down",
+      "forecast_vs_usual_pct": -0.13,
       "price_at_forecast": 47634.17,
       "price_date": "2026-12-13",
       "why": [
-        {
-          "factor": "venus_sq_pluto",
-          "pull_pct": 0.11
-        },
-        {
-          "factor": "mercury_tri_saturn",
-          "pull_pct": 0.1
-        },
         {
           "factor": "venus_sext_mars",
           "pull_pct": -0.05
@@ -28,23 +20,27 @@
         {
           "factor": "uranus_tri_pluto",
           "pull_pct": -0.05
+        },
+        {
+          "factor": "saturn_in_aries",
+          "pull_pct": -0.04
+        },
+        {
+          "factor": "uranus_sext_neptune",
+          "pull_pct": -0.04
         }
       ]
     },
     "ethereum": {
       "reading": "sky",
       "expects": "up",
-      "forecast_vs_usual_pct": 0.13,
+      "forecast_vs_usual_pct": 0.09,
       "price_at_forecast": 1459.11,
       "price_date": "2026-12-13",
       "why": [
         {
           "factor": "mercury_in_sagittarius",
           "pull_pct": 0.06
-        },
-        {
-          "factor": "venus_sq_pluto",
-          "pull_pct": 0.05
         },
         {
           "factor": "mars_in_virgo",
@@ -57,13 +53,17 @@
         {
           "factor": "uranus_sext_neptune",
           "pull_pct": -0.02
+        },
+        {
+          "factor": "venus_in_scorpio",
+          "pull_pct": 0.02
         }
       ]
     },
     "sp500": {
       "reading": "sky_and_chart",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.34,
+      "forecast_vs_usual_pct": -0.28,
       "price_at_forecast": 7066.17,
       "price_date": "2026-12-11",
       "why": [
@@ -92,7 +92,7 @@
     "gold": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.07,
+      "forecast_vs_usual_pct": -0.09,
       "price_at_forecast": 3743.7,
       "price_date": "2026-12-11",
       "why": [
@@ -105,15 +105,15 @@
           "pull_pct": -0.03
         },
         {
-          "factor": "mercury_tri_saturn",
-          "pull_pct": 0.03
-        },
-        {
           "factor": "jupiter_in_leo",
           "pull_pct": -0.03
         },
         {
           "factor": "uranus_tri_pluto",
+          "pull_pct": 0.01
+        },
+        {
+          "factor": "uranus_sext_neptune",
           "pull_pct": 0.01
         }
       ]
@@ -121,7 +121,7 @@
     "oil": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.16,
+      "forecast_vs_usual_pct": -0.15,
       "price_at_forecast": 77.2,
       "price_date": "2026-12-11",
       "why": [
@@ -134,23 +134,23 @@
           "pull_pct": 0.03
         },
         {
-          "factor": "venus_sq_pluto",
-          "pull_pct": -0.03
-        },
-        {
-          "factor": "mercury_tri_saturn",
-          "pull_pct": 0.03
-        },
-        {
           "factor": "mars_in_virgo",
           "pull_pct": -0.03
+        },
+        {
+          "factor": "neptune_sext_pluto",
+          "pull_pct": -0.02
+        },
+        {
+          "factor": "uranus_tri_pluto",
+          "pull_pct": -0.02
         }
       ]
     },
     "vix": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.13,
+      "forecast_vs_usual_pct": -0.16,
       "price_at_forecast": 23.25,
       "price_date": "2026-12-11",
       "why": [
@@ -167,24 +167,17 @@
           "pull_pct": 0.08
         },
         {
-          "factor": "venus_sq_pluto",
-          "pull_pct": 0.06
-        },
-        {
           "factor": "sun_in_sagittarius",
           "pull_pct": -0.04
+        },
+        {
+          "factor": "uranus_sext_neptune",
+          "pull_pct": 0.04
         }
       ]
     }
   },
   "patterns_active_today": [
-    {
-      "market": "bitcoin",
-      "factor": "venus_sq_pluto",
-      "expects": "up",
-      "record": "18 of 26",
-      "paper_eligible": false
-    },
     {
       "market": "sp500",
       "factor": "t_federal_reserve_venus_sq_uranus",
