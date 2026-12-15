@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "horizon_trading_days": 5,
   "markets": {
     "bitcoin": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.13,
-      "price_at_forecast": 47634.17,
-      "price_date": "2026-12-13",
+      "forecast_vs_usual_pct": -0.17,
+      "price_at_forecast": 47726.68,
+      "price_date": "2026-12-14",
       "why": [
         {
           "factor": "venus_sext_mars",
@@ -34,13 +34,17 @@
     "ethereum": {
       "reading": "sky",
       "expects": "up",
-      "forecast_vs_usual_pct": 0.09,
-      "price_at_forecast": 1459.11,
-      "price_date": "2026-12-13",
+      "forecast_vs_usual_pct": 0.05,
+      "price_at_forecast": 1473.2,
+      "price_date": "2026-12-14",
       "why": [
         {
           "factor": "mercury_in_sagittarius",
           "pull_pct": 0.06
+        },
+        {
+          "factor": "moon_in_pisces",
+          "pull_pct": -0.05
         },
         {
           "factor": "mars_in_virgo",
@@ -53,24 +57,16 @@
         {
           "factor": "uranus_sext_neptune",
           "pull_pct": -0.02
-        },
-        {
-          "factor": "venus_in_scorpio",
-          "pull_pct": 0.02
         }
       ]
     },
     "sp500": {
       "reading": "sky_and_chart",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.28,
-      "price_at_forecast": 7066.17,
-      "price_date": "2026-12-11",
+      "forecast_vs_usual_pct": -0.24,
+      "price_at_forecast": 6984.58,
+      "price_date": "2026-12-14",
       "why": [
-        {
-          "factor": "t_sp500_venus_conj_anti_pluto",
-          "pull_pct": -0.05
-        },
         {
           "factor": "t_sp500_venus_quadnovile_sun",
           "pull_pct": -0.04
@@ -86,6 +82,10 @@
         {
           "factor": "t_sp500_saturn_semisq_mercury",
           "pull_pct": -0.03
+        },
+        {
+          "factor": "t_sp500_saturn_quadnovile_mars",
+          "pull_pct": -0.03
         }
       ]
     },
@@ -93,8 +93,8 @@
       "reading": "sky",
       "expects": "down",
       "forecast_vs_usual_pct": -0.09,
-      "price_at_forecast": 3743.7,
-      "price_date": "2026-12-11",
+      "price_at_forecast": 3680.9,
+      "price_date": "2026-12-15",
       "why": [
         {
           "factor": "mars_in_virgo",
@@ -121,9 +121,9 @@
     "oil": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.15,
+      "forecast_vs_usual_pct": -0.16,
       "price_at_forecast": 77.2,
-      "price_date": "2026-12-11",
+      "price_date": "2026-12-15",
       "why": [
         {
           "factor": "jupiter_in_leo",
@@ -150,14 +150,10 @@
     "vix": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.16,
-      "price_at_forecast": 23.25,
-      "price_date": "2026-12-11",
+      "forecast_vs_usual_pct": -0.07,
+      "price_at_forecast": 24.61,
+      "price_date": "2026-12-14",
       "why": [
-        {
-          "factor": "moon_in_aquarius",
-          "pull_pct": -0.12
-        },
         {
           "factor": "mars_in_virgo",
           "pull_pct": -0.11
@@ -165,6 +161,10 @@
         {
           "factor": "moon_waxing_crescent",
           "pull_pct": 0.08
+        },
+        {
+          "factor": "moon_in_pisces",
+          "pull_pct": -0.05
         },
         {
           "factor": "sun_in_sagittarius",
@@ -177,13 +177,5 @@
       ]
     }
   },
-  "patterns_active_today": [
-    {
-      "market": "sp500",
-      "factor": "t_federal_reserve_venus_sq_uranus",
-      "expects": "down",
-      "record": "28 of 48",
-      "paper_eligible": false
-    }
-  ]
+  "patterns_active_today": []
 }
