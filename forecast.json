@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "horizon_trading_days": 5,
   "markets": {
     "bitcoin": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.18,
-      "price_at_forecast": 43968.9,
-      "price_date": "2026-12-17",
+      "forecast_vs_usual_pct": -0.19,
+      "price_at_forecast": 45235.1,
+      "price_date": "2026-12-18",
       "why": [
         {
           "factor": "jupiter_in_leo",
@@ -35,8 +35,8 @@
       "reading": "sky",
       "expects": "up",
       "forecast_vs_usual_pct": 0.06,
-      "price_at_forecast": 1357.35,
-      "price_date": "2026-12-17",
+      "price_at_forecast": 1451.5,
+      "price_date": "2026-12-18",
       "why": [
         {
           "factor": "mercury_in_sagittarius",
@@ -63,14 +63,10 @@
     "sp500": {
       "reading": "sky_and_chart",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.13,
-      "price_at_forecast": 6893.46,
-      "price_date": "2026-12-15",
+      "forecast_vs_usual_pct": -0.08,
+      "price_at_forecast": 7196.6,
+      "price_date": "2026-12-17",
       "why": [
-        {
-          "factor": "t_sp500_mercury_septile_neptune",
-          "pull_pct": 0.05
-        },
         {
           "factor": "t_sp500_uranus_biquintile_neptune",
           "pull_pct": -0.04
@@ -86,6 +82,10 @@
         {
           "factor": "t_sp500_saturn_quadnovile_mars",
           "pull_pct": -0.03
+        },
+        {
+          "factor": "t_sp500_jupiter_tri_saturn",
+          "pull_pct": -0.02
         }
       ]
     },
@@ -93,8 +93,8 @@
       "reading": "sky",
       "expects": "down",
       "forecast_vs_usual_pct": -0.11,
-      "price_at_forecast": 3676.2,
-      "price_date": "2026-12-17",
+      "price_at_forecast": 3712.7,
+      "price_date": "2026-12-18",
       "why": [
         {
           "factor": "mars_in_virgo",
@@ -122,8 +122,8 @@
       "reading": "sky",
       "expects": "down",
       "forecast_vs_usual_pct": -0.14,
-      "price_at_forecast": 78.83,
-      "price_date": "2026-12-17",
+      "price_at_forecast": 80.45,
+      "price_date": "2026-12-18",
       "why": [
         {
           "factor": "sun_tri_jupiter",
@@ -150,9 +150,9 @@
     "vix": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.22,
-      "price_at_forecast": 23.77,
-      "price_date": "2026-12-16",
+      "forecast_vs_usual_pct": -0.24,
+      "price_at_forecast": 20.38,
+      "price_date": "2026-12-17",
       "why": [
         {
           "factor": "sun_tri_jupiter",
@@ -180,9 +180,9 @@
   "patterns_active_today": [
     {
       "market": "bitcoin",
-      "factor": "t_trump_donald_mercury_sext_jupiter",
+      "factor": "t_trump_donald_mercury_triseptile_mc",
       "expects": "up",
-      "record": "17 of 31",
+      "record": "21 of 33",
       "paper_eligible": false
     }
   ]
