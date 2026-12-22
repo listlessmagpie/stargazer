@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "horizon_trading_days": 5,
   "markets": {
     "bitcoin": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.17,
+      "forecast_vs_usual_pct": -0.18,
       "price_at_forecast": 46224.3,
       "price_date": "2026-12-21",
       "why": [
@@ -26,15 +26,15 @@
           "pull_pct": -0.04
         },
         {
-          "factor": "moon_in_taurus",
-          "pull_pct": -0.04
+          "factor": "sun_sq_neptune",
+          "pull_pct": 0.03
         }
       ]
     },
     "ethereum": {
       "reading": "sky",
-      "expects": "down",
-      "forecast_vs_usual_pct": -0.25,
+      "expects": "up",
+      "forecast_vs_usual_pct": 0.4,
       "price_at_forecast": 1533.39,
       "price_date": "2026-12-21",
       "why": [
@@ -43,16 +43,16 @@
           "pull_pct": -0.58
         },
         {
-          "factor": "sun_tri_jupiter",
-          "pull_pct": -0.43
-        },
-        {
           "factor": "mercury_in_sagittarius",
           "pull_pct": 0.42
         },
         {
-          "factor": "moon_in_taurus",
-          "pull_pct": -0.3
+          "factor": "sun_in_capricorn",
+          "pull_pct": 0.38
+        },
+        {
+          "factor": "moon_in_gemini",
+          "pull_pct": -0.29
         },
         {
           "factor": "mars_in_virgo",
@@ -63,7 +63,7 @@
     "sp500": {
       "reading": "sky_and_chart",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.09,
+      "forecast_vs_usual_pct": -0.05,
       "price_at_forecast": 7301.33,
       "price_date": "2026-12-18",
       "why": [
@@ -92,10 +92,14 @@
     "gold": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.11,
+      "forecast_vs_usual_pct": -0.09,
       "price_at_forecast": 3688.7,
       "price_date": "2026-12-21",
       "why": [
+        {
+          "factor": "sun_in_capricorn",
+          "pull_pct": 0.04
+        },
         {
           "factor": "mars_in_virgo",
           "pull_pct": -0.03
@@ -109,11 +113,7 @@
           "pull_pct": -0.03
         },
         {
-          "factor": "sun_tri_jupiter",
-          "pull_pct": 0.01
-        },
-        {
-          "factor": "moon_in_taurus",
+          "factor": "moon_in_gemini",
           "pull_pct": -0.01
         }
       ]
@@ -121,14 +121,10 @@
     "oil": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.13,
+      "forecast_vs_usual_pct": -0.14,
       "price_at_forecast": 81.11,
       "price_date": "2026-12-21",
       "why": [
-        {
-          "factor": "sun_tri_jupiter",
-          "pull_pct": 0.05
-        },
         {
           "factor": "jupiter_in_leo",
           "pull_pct": -0.05
@@ -144,38 +140,50 @@
         {
           "factor": "sun_sq_neptune",
           "pull_pct": -0.03
+        },
+        {
+          "factor": "neptune_sext_pluto",
+          "pull_pct": -0.02
         }
       ]
     },
     "vix": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.19,
+      "forecast_vs_usual_pct": -0.1,
       "price_at_forecast": 17.39,
       "price_date": "2026-12-18",
       "why": [
-        {
-          "factor": "sun_tri_jupiter",
-          "pull_pct": -0.12
-        },
-        {
-          "factor": "moon_in_taurus",
-          "pull_pct": 0.12
-        },
         {
           "factor": "mars_in_virgo",
           "pull_pct": -0.11
         },
         {
-          "factor": "sun_in_sagittarius",
-          "pull_pct": -0.04
+          "factor": "sun_in_capricorn",
+          "pull_pct": 0.07
         },
         {
           "factor": "moon_waxing_gibbous",
           "pull_pct": -0.04
+        },
+        {
+          "factor": "mercury_in_sagittarius",
+          "pull_pct": -0.04
+        },
+        {
+          "factor": "uranus_sext_neptune",
+          "pull_pct": 0.04
         }
       ]
     }
   },
-  "patterns_active_today": []
+  "patterns_active_today": [
+    {
+      "market": "gold",
+      "factor": "sun_in_capricorn",
+      "expects": "up",
+      "record": "16 of 22",
+      "paper_eligible": true
+    }
+  ]
 }
