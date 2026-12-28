@@ -335,13 +335,41 @@
    "entry_price": 3642.60009765625,
    "stake": 100.0,
    "opened_at": "2026-12-22T00:15:15+00:00"
+  },
+  {
+   "market": "gold",
+   "alpaca_symbol": "GLD",
+   "factor": "sun_in_capricorn",
+   "horizon_days": 5,
+   "side": "long",
+   "from": "2026-12-26",
+   "to": "2027-01-19",
+   "record_at_entry": "16 of 22",
+   "entry_date": "2026-12-28",
+   "entry_price": 3632.699951171875,
+   "stake": 100.0,
+   "opened_at": "2026-12-28T00:15:11+00:00"
+  },
+  {
+   "market": "gold",
+   "alpaca_symbol": "GLD",
+   "factor": "mercury_in_capricorn",
+   "horizon_days": 5,
+   "side": "long",
+   "from": "2026-12-26",
+   "to": "2027-01-12",
+   "record_at_entry": "20 of 28",
+   "entry_date": "2026-12-28",
+   "entry_price": 3632.699951171875,
+   "stake": 100.0,
+   "opened_at": "2026-12-28T00:15:11+00:00"
   }
  ],
  "summary": {
-  "open": 1,
+  "open": 3,
   "closed": 16,
   "right": 7,
   "pnl": -54.33,
-  "as_of": "2026-12-27"
+  "as_of": "2026-12-28"
  }
 }

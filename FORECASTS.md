@@ -7,23 +7,29 @@ favoured: the sky alone, or the sky plus the market's own birth chart.
 
 Until 2026-10-12 only Bitcoin and Ethereum were forecast. From that date all six are.
 
-**Scored so far: 232 right of 426.**
+**Scored so far: 237 right of 435.**
 
 No real money follows these. The last column is what 100 pretend dollars would have made
 following each forecast for five days, long on up and short on down, fees ignored.
 
 | market | right | of | if followed, pretend dollars | standing |
 |---|---|---|---|---|
-| bitcoin | 60 | 86 | +269.39 | earning trust |
-| ethereum | 46 | 86 | -104.16 | not earned |
-| gold | 28 | 63 | -71.73 | not earned |
-| oil | 36 | 63 | +86.44 | earning trust |
+| bitcoin | 60 | 89 | +246.89 | earning trust |
+| ethereum | 47 | 88 | -104.16 | not earned |
+| gold | 30 | 65 | -68.35 | not earned |
+| oil | 38 | 65 | +87.97 | earning trust |
 | sp500 | 26 | 64 | -46.19 | not earned |
 | vix | 36 | 64 | +287.87 | earning trust |
-| all | 232 | 426 | +421.62 | |
+| all | 237 | 435 | +404.03 | |
 
 | written | market | expects | price then | five days on | move | right |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | bitcoin | down (-1.25% vs usual) | 49,044.26 | pending | | |
+| 2026-12-28 | ethereum | up (+0.58% vs usual) | 1,580.0 | pending | | |
+| 2026-12-28 | sp500 | up (+0.05% vs usual) | 7,430.93 | pending | | |
+| 2026-12-28 | gold | up (+0.02% vs usual) | 3,632.7 | pending | | |
+| 2026-12-28 | oil | down (-0.07% vs usual) | 80.23 | pending | | |
+| 2026-12-28 | vix | down (-0.28% vs usual) | 14.82 | pending | | |
 | 2026-12-27 | bitcoin | down (-1.13% vs usual) | 49,699.47 | pending | | |
 | 2026-12-27 | ethereum | up (+0.86% vs usual) | 1,581.57 | pending | | |
 | 2026-12-27 | sp500 | up (+0.02% vs usual) | 7,430.93 | pending | | |
@@ -48,20 +54,20 @@ following each forecast for five days, long on up and short on down, fees ignore
 | 2026-12-24 | gold | down (-0.08% vs usual) | 3,632.9 | pending | | |
 | 2026-12-24 | oil | down (-0.13% vs usual) | 81.27 | pending | | |
 | 2026-12-24 | vix | up (+0.01% vs usual) | 15.68 | pending | | |
-| 2026-12-23 | bitcoin | down (-0.18% vs usual) | 44,910.47 | pending | | |
+| 2026-12-23 | bitcoin | down (-0.18% vs usual) | 44,910.47 | 49,044.26 | +9.20% | no |
 | 2026-12-23 | ethereum | up (+0.44% vs usual) | 1,481.77 | pending | | |
 | 2026-12-23 | sp500 | down (-0.04% vs usual) | 7,349.16 | pending | | |
 | 2026-12-23 | gold | down (-0.09% vs usual) | 3,642.6 | pending | | |
 | 2026-12-23 | oil | down (-0.14% vs usual) | 81.8 | pending | | |
 | 2026-12-23 | vix | down (-0.17% vs usual) | 17.35 | pending | | |
-| 2026-12-22 | bitcoin | down (-0.18% vs usual) | 46,224.3 | pending | | |
-| 2026-12-22 | ethereum | up (+0.40% vs usual) | 1,533.39 | pending | | |
+| 2026-12-22 | bitcoin | down (-0.18% vs usual) | 46,224.3 | 49,297.64 | +6.65% | no |
+| 2026-12-22 | ethereum | up (+0.40% vs usual) | 1,533.39 | 1,580.0 | +3.04% | yes |
 | 2026-12-22 | sp500 | down (-0.05% vs usual) | 7,301.33 | pending | | |
 | 2026-12-22 | gold | down (-0.09% vs usual) | 3,688.7 | pending | | |
 | 2026-12-22 | oil | down (-0.14% vs usual) | 81.11 | pending | | |
 | 2026-12-22 | vix | down (-0.10% vs usual) | 17.39 | pending | | |
-| 2026-12-21 | bitcoin | down (-0.17% vs usual) | 46,224.3 | pending | | |
-| 2026-12-21 | ethereum | down (-0.25% vs usual) | 1,533.39 | pending | | |
+| 2026-12-21 | bitcoin | down (-0.17% vs usual) | 46,224.3 | 49,297.64 | +6.65% | no |
+| 2026-12-21 | ethereum | down (-0.25% vs usual) | 1,533.39 | 1,580.0 | +3.04% | no |
 | 2026-12-21 | sp500 | down (-0.09% vs usual) | 7,301.33 | pending | | |
 | 2026-12-21 | gold | down (-0.11% vs usual) | 3,688.7 | pending | | |
 | 2026-12-21 | oil | down (-0.13% vs usual) | 81.11 | pending | | |
@@ -69,14 +75,14 @@ following each forecast for five days, long on up and short on down, fees ignore
 | 2026-12-20 | bitcoin | down (-0.19% vs usual) | 46,898.52 | 49,699.47 | +5.97% | no |
 | 2026-12-20 | ethereum | up (+0.50% vs usual) | 1,559.51 | 1,581.57 | +1.41% | yes |
 | 2026-12-20 | sp500 | down (-0.09% vs usual) | 7,301.33 | pending | | |
-| 2026-12-20 | gold | down (-0.11% vs usual) | 3,677.9 | pending | | |
-| 2026-12-20 | oil | down (-0.10% vs usual) | 81.25 | pending | | |
+| 2026-12-20 | gold | down (-0.11% vs usual) | 3,677.9 | 3,632.7 | -1.23% | yes |
+| 2026-12-20 | oil | down (-0.10% vs usual) | 81.25 | 80.23 | -1.26% | yes |
 | 2026-12-20 | vix | down (-0.09% vs usual) | 17.39 | pending | | |
 | 2026-12-19 | bitcoin | down (-0.19% vs usual) | 45,235.1 | 46,958.26 | +3.81% | no |
 | 2026-12-19 | ethereum | up (+0.06% vs usual) | 1,451.5 | 1,525.08 | +5.07% | yes |
 | 2026-12-19 | sp500 | down (-0.08% vs usual) | 7,196.6 | 7,430.93 | +3.26% | no |
-| 2026-12-19 | gold | down (-0.11% vs usual) | 3,712.7 | pending | | |
-| 2026-12-19 | oil | down (-0.14% vs usual) | 80.45 | pending | | |
+| 2026-12-19 | gold | down (-0.11% vs usual) | 3,712.7 | 3,632.7 | -2.15% | yes |
+| 2026-12-19 | oil | down (-0.14% vs usual) | 80.45 | 80.23 | -0.27% | yes |
 | 2026-12-19 | vix | down (-0.24% vs usual) | 20.38 | 14.82 | -27.28% | yes |
 | 2026-12-18 | bitcoin | down (-0.18% vs usual) | 43,968.9 | 47,983.52 | +9.13% | no |
 | 2026-12-18 | ethereum | up (+0.06% vs usual) | 1,357.35 | 1,545.01 | +13.83% | yes |
@@ -490,5 +496,3 @@ following each forecast for five days, long on up and short on down, fees ignore
 | 2026-09-24 | bitcoin | down (-0.14% vs usual) | 86,342.69 | 83,502.61 | -3.29% | yes |
 | 2026-09-23 | ethereum | up (+2.20% vs usual) | 2,757.82 | 2,688.67 | -2.51% | no |
 | 2026-09-23 | bitcoin | down (-0.12% vs usual) | 86,342.69 | 83,502.61 | -3.29% | yes |
-| 2026-09-22 | ethereum | up (+1.21% vs usual) | 2,678.06 | 2,695.21 | +0.64% | yes |
-| 2026-09-22 | bitcoin | down (-0.18% vs usual) | 81,669.86 | 84,406.45 | +3.35% | no |
