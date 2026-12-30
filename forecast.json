@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "horizon_trading_days": 5,
   "markets": {
     "bitcoin": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -1.03,
-      "price_at_forecast": 49044.26,
-      "price_date": "2026-12-28",
+      "forecast_vs_usual_pct": -0.8,
+      "price_at_forecast": 48971.45,
+      "price_date": "2026-12-29",
       "why": [
         {
           "factor": "jupiter_in_leo",
@@ -15,7 +15,7 @@
         },
         {
           "factor": "sun_in_capricorn",
-          "pull_pct": -0.23
+          "pull_pct": -0.22
         },
         {
           "factor": "mercury_sq_saturn",
@@ -23,7 +23,7 @@
         },
         {
           "factor": "venus_in_scorpio",
-          "pull_pct": 0.17
+          "pull_pct": 0.18
         },
         {
           "factor": "uranus_tri_pluto",
@@ -34,9 +34,9 @@
     "ethereum": {
       "reading": "sky",
       "expects": "up",
-      "forecast_vs_usual_pct": 1.21,
-      "price_at_forecast": 1573.08,
-      "price_date": "2026-12-28",
+      "forecast_vs_usual_pct": 1.2,
+      "price_at_forecast": 1536.38,
+      "price_date": "2026-12-30",
       "why": [
         {
           "factor": "sun_in_capricorn",
@@ -64,8 +64,8 @@
       "reading": "sky_and_chart",
       "expects": "up",
       "forecast_vs_usual_pct": 0.01,
-      "price_at_forecast": 7430.93,
-      "price_date": "2026-12-24",
+      "price_at_forecast": 7393.4,
+      "price_date": "2026-12-29",
       "why": [
         {
           "factor": "t_sp500_saturn_semisq_pluto",
@@ -76,12 +76,12 @@
           "pull_pct": 0.02
         },
         {
-          "factor": "t_sp500_mars_biseptile_sun",
-          "pull_pct": -0.02
-        },
-        {
           "factor": "t_sp500_pluto_sq_venus",
           "pull_pct": 0.02
+        },
+        {
+          "factor": "t_sp500_mars_biseptile_sun",
+          "pull_pct": -0.02
         },
         {
           "factor": "mercury_sq_saturn",
@@ -92,9 +92,9 @@
     "gold": {
       "reading": "sky",
       "expects": "up",
-      "forecast_vs_usual_pct": 0.02,
-      "price_at_forecast": 3632.7,
-      "price_date": "2026-12-28",
+      "forecast_vs_usual_pct": 0.0,
+      "price_at_forecast": 3553.2,
+      "price_date": "2026-12-30",
       "why": [
         {
           "factor": "sun_in_capricorn",
@@ -121,9 +121,9 @@
     "oil": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.02,
-      "price_at_forecast": 80.23,
-      "price_date": "2026-12-28",
+      "forecast_vs_usual_pct": -0.06,
+      "price_at_forecast": 78.63,
+      "price_date": "2026-12-30",
       "why": [
         {
           "factor": "mercury_sq_saturn",
@@ -138,33 +138,33 @@
           "pull_pct": 0.03
         },
         {
-          "factor": "moon_in_virgo",
-          "pull_pct": 0.03
-        },
-        {
           "factor": "mars_in_virgo",
           "pull_pct": -0.03
+        },
+        {
+          "factor": "neptune_sext_pluto",
+          "pull_pct": -0.02
         }
       ]
     },
     "vix": {
       "reading": "sky",
       "expects": "down",
-      "forecast_vs_usual_pct": -0.18,
-      "price_at_forecast": 14.82,
-      "price_date": "2026-12-24",
+      "forecast_vs_usual_pct": -0.43,
+      "price_at_forecast": 15.55,
+      "price_date": "2026-12-29",
       "why": [
         {
+          "factor": "mercury_tri_mars",
+          "pull_pct": -0.13
+        },
+        {
           "factor": "mars_in_virgo",
-          "pull_pct": -0.12
+          "pull_pct": -0.13
         },
         {
           "factor": "sun_sq_saturn",
           "pull_pct": -0.08
-        },
-        {
-          "factor": "moon_in_virgo",
-          "pull_pct": 0.08
         },
         {
           "factor": "moon_waning_gibbous",
@@ -191,13 +191,6 @@
       "expects": "up",
       "record": "20 of 28",
       "paper_eligible": true
-    },
-    {
-      "market": "bitcoin",
-      "factor": "t_federal_reserve_venus_tri_mars",
-      "expects": "up",
-      "record": "12 of 24",
-      "paper_eligible": false
     }
   ]
 }
