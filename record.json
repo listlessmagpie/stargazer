@@ -1,15 +1,19 @@
 {
- "written": "2026-12-31T00:15:09+00:00",
+ "written": "2027-01-01T00:15:12+00:00",
  "about": "Stargazer's record: forecasts dated before the fact and scored after, the sky factors that survived a luck test, what is active now, pretend money on the paper book, and the charts the study reads. Rules in registry/ were written before each test ran.",
  "forecasts": {
   "latest": {
    "bitcoin": {
     "reading": "sky",
     "expects": "down",
-    "forecast_vs_usual_pct": -0.8,
-    "price_at_forecast": 48046.31,
-    "price_date": "2026-12-30",
+    "forecast_vs_usual_pct": -0.11,
+    "price_at_forecast": 49368.66,
+    "price_date": "2027-01-01",
     "why": [
+     {
+      "factor": "venus_sq_jupiter",
+      "pull_pct": 0.56
+     },
      {
       "factor": "jupiter_in_leo",
       "pull_pct": -0.23
@@ -17,48 +21,44 @@
      {
       "factor": "sun_in_capricorn",
       "pull_pct": -0.22
-     },
-     {
-      "factor": "mercury_sq_saturn",
-      "pull_pct": -0.18
      }
     ]
    },
    "ethereum": {
     "reading": "sky",
     "expects": "up",
-    "forecast_vs_usual_pct": 0.87,
-    "price_at_forecast": 1536.38,
-    "price_date": "2026-12-30",
+    "forecast_vs_usual_pct": 1.4,
+    "price_at_forecast": 1595.4,
+    "price_date": "2026-12-31",
     "why": [
      {
       "factor": "sun_in_capricorn",
       "pull_pct": 0.37
      },
      {
-      "factor": "sun_sq_saturn",
-      "pull_pct": 0.25
+      "factor": "venus_sq_jupiter",
+      "pull_pct": 0.3
      },
      {
-      "factor": "sun_tri_mars",
-      "pull_pct": -0.25
+      "factor": "sun_sq_saturn",
+      "pull_pct": 0.25
      }
     ]
    },
    "sp500": {
     "reading": "sky_and_chart",
-    "expects": "up",
-    "forecast_vs_usual_pct": 0.04,
-    "price_at_forecast": 7393.4,
-    "price_date": "2026-12-29",
+    "expects": "down",
+    "forecast_vs_usual_pct": -0.02,
+    "price_at_forecast": 7331.44,
+    "price_date": "2026-12-30",
     "why": [
-     {
-      "factor": "t_sp500_mercury_semisq_pluto",
-      "pull_pct": 0.03
-     },
      {
       "factor": "t_sp500_saturn_semisq_pluto",
       "pull_pct": -0.03
+     },
+     {
+      "factor": "t_sp500_mars_biseptile_sun",
+      "pull_pct": -0.02
      },
      {
       "factor": "t_sp500_pluto_sq_venus",
@@ -69,9 +69,9 @@
    "gold": {
     "reading": "sky",
     "expects": "down",
-    "forecast_vs_usual_pct": -0.0,
-    "price_at_forecast": 3553.2,
-    "price_date": "2026-12-30",
+    "forecast_vs_usual_pct": -0.01,
+    "price_at_forecast": 3588.9,
+    "price_date": "2026-12-31",
     "why": [
      {
       "factor": "sun_in_capricorn",
@@ -90,9 +90,9 @@
    "oil": {
     "reading": "sky",
     "expects": "down",
-    "forecast_vs_usual_pct": -0.03,
-    "price_at_forecast": 78.63,
-    "price_date": "2026-12-30",
+    "forecast_vs_usual_pct": -0.04,
+    "price_at_forecast": 80.64,
+    "price_date": "2026-12-31",
     "why": [
      {
       "factor": "mercury_sq_saturn",
@@ -100,7 +100,7 @@
      },
      {
       "factor": "jupiter_in_leo",
-      "pull_pct": -0.04
+      "pull_pct": -0.05
      },
      {
       "factor": "saturn_in_aries",
@@ -111,30 +111,30 @@
    "vix": {
     "reading": "sky",
     "expects": "down",
-    "forecast_vs_usual_pct": -0.42,
-    "price_at_forecast": 15.55,
-    "price_date": "2026-12-29",
+    "forecast_vs_usual_pct": -0.22,
+    "price_at_forecast": 17.69,
+    "price_date": "2026-12-31",
     "why": [
+     {
+      "factor": "venus_sq_jupiter",
+      "pull_pct": 0.15
+     },
      {
       "factor": "mercury_tri_mars",
       "pull_pct": -0.13
      },
      {
       "factor": "mars_in_virgo",
-      "pull_pct": -0.13
-     },
-     {
-      "factor": "sun_sq_saturn",
-      "pull_pct": -0.08
+      "pull_pct": -0.12
      }
     ]
    }
   },
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "scored": {
-   "right": 247,
-   "of": 451,
-   "if_followed": 448.87,
+   "right": 252,
+   "of": 458,
+   "if_followed": 460.55,
    "stake_per_forecast": 100.0,
    "no_real_money": true,
    "by_market": {
@@ -145,9 +145,9 @@
      "trust": "not earned"
     },
     "bitcoin": {
-     "right": 60,
-     "of": 91,
-     "if_followed": 242.25,
+     "right": 61,
+     "of": 93,
+     "if_followed": 241.24,
      "trust": "earning"
     },
     "sp500": {
@@ -157,21 +157,21 @@
      "trust": "not earned"
     },
     "gold": {
-     "right": 32,
-     "of": 67,
-     "if_followed": -61.01,
+     "right": 33,
+     "of": 68,
+     "if_followed": -58.02,
      "trust": "not earned"
     },
     "oil": {
-     "right": 40,
-     "of": 67,
-     "if_followed": 94.09,
+     "right": 41,
+     "of": 68,
+     "if_followed": 100.74,
      "trust": "earning"
     },
     "vix": {
-     "right": 39,
-     "of": 67,
-     "if_followed": 321.68,
+     "right": 41,
+     "of": 70,
+     "if_followed": 324.73,
      "trust": "earning"
     }
    }
@@ -5988,19 +5988,37 @@
       "expects": "down",
       "forecast_vs_usual_pct": -0.09,
       "price_at_forecast": 3642.6,
-      "price_date": "2026-12-22"
+      "price_date": "2026-12-22",
+      "outcome": {
+       "date": "2026-12-30",
+       "price": 3533.6,
+       "move_pct": -2.99,
+       "right": true
+      }
      },
      "oil": {
       "expects": "down",
       "forecast_vs_usual_pct": -0.14,
       "price_at_forecast": 81.8,
-      "price_date": "2026-12-22"
+      "price_date": "2026-12-22",
+      "outcome": {
+       "date": "2026-12-30",
+       "price": 76.36,
+       "move_pct": -6.65,
+       "right": true
+      }
      },
      "vix": {
       "expects": "down",
       "forecast_vs_usual_pct": -0.17,
       "price_at_forecast": 17.35,
-      "price_date": "2026-12-22"
+      "price_date": "2026-12-22",
+      "outcome": {
+       "date": "2026-12-30",
+       "price": 16.82,
+       "move_pct": -3.05,
+       "right": true
+      }
      }
     }
    },
@@ -6053,7 +6071,13 @@
       "expects": "up",
       "forecast_vs_usual_pct": 0.01,
       "price_at_forecast": 15.68,
-      "price_date": "2026-12-23"
+      "price_date": "2026-12-23",
+      "outcome": {
+       "date": "2026-12-31",
+       "price": 17.69,
+       "move_pct": 12.82,
+       "right": true
+      }
      }
     }
    },
@@ -6106,7 +6130,13 @@
       "expects": "down",
       "forecast_vs_usual_pct": -0.03,
       "price_at_forecast": 15.68,
-      "price_date": "2026-12-23"
+      "price_date": "2026-12-23",
+      "outcome": {
+       "date": "2026-12-31",
+       "price": 17.69,
+       "move_pct": 12.82,
+       "right": false
+      }
      }
     }
    },
@@ -6117,7 +6147,13 @@
       "expects": "down",
       "forecast_vs_usual_pct": -0.25,
       "price_at_forecast": 49113.08,
-      "price_date": "2026-12-25"
+      "price_date": "2026-12-25",
+      "outcome": {
+       "date": "2026-12-30",
+       "price": 49938.2,
+       "move_pct": 1.68,
+       "right": false
+      }
      },
      "ethereum": {
       "expects": "up",
@@ -6158,7 +6194,13 @@
       "expects": "down",
       "forecast_vs_usual_pct": -1.13,
       "price_at_forecast": 49699.47,
-      "price_date": "2026-12-26"
+      "price_date": "2026-12-26",
+      "outcome": {
+       "date": "2027-01-01",
+       "price": 49368.66,
+       "move_pct": -0.67,
+       "right": true
+      }
      },
      "ethereum": {
       "expects": "up",
@@ -6353,6 +6395,47 @@
       "forecast_vs_usual_pct": -0.42,
       "price_at_forecast": 15.55,
       "price_date": "2026-12-29"
+     }
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "markets": {
+     "bitcoin": {
+      "expects": "down",
+      "forecast_vs_usual_pct": -0.11,
+      "price_at_forecast": 49368.66,
+      "price_date": "2027-01-01"
+     },
+     "ethereum": {
+      "expects": "up",
+      "forecast_vs_usual_pct": 1.4,
+      "price_at_forecast": 1595.4,
+      "price_date": "2026-12-31"
+     },
+     "sp500": {
+      "expects": "down",
+      "forecast_vs_usual_pct": -0.02,
+      "price_at_forecast": 7331.44,
+      "price_date": "2026-12-30"
+     },
+     "gold": {
+      "expects": "down",
+      "forecast_vs_usual_pct": -0.01,
+      "price_at_forecast": 3588.9,
+      "price_date": "2026-12-31"
+     },
+     "oil": {
+      "expects": "down",
+      "forecast_vs_usual_pct": -0.04,
+      "price_at_forecast": 80.64,
+      "price_date": "2026-12-31"
+     },
+     "vix": {
+      "expects": "down",
+      "forecast_vs_usual_pct": -0.22,
+      "price_at_forecast": 17.69,
+      "price_date": "2026-12-31"
      }
     }
    }
@@ -9462,7 +9545,7 @@
    "closed": 16,
    "right": 7,
    "pnl": -54.33,
-   "as_of": "2026-12-31"
+   "as_of": "2027-01-01"
   }
  },
  "library": {
